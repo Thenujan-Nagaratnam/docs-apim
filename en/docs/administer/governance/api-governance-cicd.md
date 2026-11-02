@@ -1,8 +1,8 @@
 # CI/CD-Driven API Governance
 
-## API Governance with WSO2 APICTL
+## API Governance with Choreo APICTL
 
-WSO2 APICTL is a command-line tool that enables you to manage APIs and microservices within the Choreo API Manager.  
+Choreo APICTL is a command-line tool that enables you to manage APIs and microservices within the Choreo API Manager.  
 It provides a mechanism to automate governance validations as part of your CI/CD pipeline, 
 helping enforce API governance policies consistently.
 
@@ -26,6 +26,6 @@ The results will be displayed in the console as shown in the example below:
 Integrating this step into your CI/CD pipeline helps ensure that only compliant APIs are promoted across environments, 
 improving governance and reducing the risk of introducing faulty APIs.
 
-For more information on how to use WSO2 APICTL, refer to the 
-[WSO2 APICTL documentation]({{base_path}}/install-and-setup/setup/api-controller/getting-started-with-wso2-api-controller/).
+For more information on how to use Choreo APICTL, refer to the 
+[Choreo APICTL documentation]({{base_path}}/install-and-setup/setup/api-controller/getting-started-with-wso2-api-controller/).
 
