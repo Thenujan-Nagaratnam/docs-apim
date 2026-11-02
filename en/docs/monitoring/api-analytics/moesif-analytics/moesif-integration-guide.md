@@ -11,7 +11,7 @@ This guide outlines the steps required to integrate **Moesif Analytics** with **
 Before you begin, ensure you have:
 
 - Choreo API Manager 4.7.0
-- Administrative access to WSO2 APIM configuration files
+- Administrative access to Choreo APIM configuration files
 - A valid email address for Moesif account creation
 - Estimated setup time: 5-10 minutes
 
@@ -38,7 +38,7 @@ The Moesif integration captures both **successful** and **failed** API invocatio
 
 ## Step 2: Configure Choreo API Manager
 
-To enable Moesif analytics in WSO2 APIM, you need to update the `deployment.toml` configuration file.
+To enable Moesif analytics in Choreo APIM, you need to update the `deployment.toml` configuration file.
 
 ### 2.1 Configure the deployment.toml File
 
@@ -484,9 +484,9 @@ If you don't see data in your Moesif dashboard after configuration:
 
 1. **Verify the API Key**: Ensure the `moesifKey` in `deployment.toml` matches the key from your Moesif account
 2. **Check WSO2 Logs**: Review `<APIM-HOME>/repository/logs/wso2carbon.log` for analytics-related errors
-3. **Confirm Restart**: Ensure you restarted WSO2 APIM after making configuration changes
+3. **Confirm Restart**: Ensure you restarted Choreo APIM after making configuration changes
 4. **Test API Invocation**: Make a test API call and wait 2-3 minutes for data to appear in Moesif
-5. **Network Connectivity**: Verify that your WSO2 APIM server can reach `https://api.moesif.net`
+5. **Network Connectivity**: Verify that your Choreo APIM server can reach `https://api.moesif.net`
 
 ### Request or Response Bodies Not Appearing in Moesif
 

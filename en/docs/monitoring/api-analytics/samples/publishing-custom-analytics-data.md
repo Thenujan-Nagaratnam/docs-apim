@@ -94,7 +94,7 @@ Build the project using,
 
 ## Configuring the Sample
 
-This section will cover the steps required to configure Choreo API-M Gateway for the sample created above. The steps covered are adding the .jar file, configuring the deployment.toml file, and enabling the logs. `<APIM_HOME>` refers to the root folder of the extracted WSO2 APIM.
+This section will cover the steps required to configure Choreo API-M Gateway for the sample created above. The steps covered are adding the .jar file, configuring the deployment.toml file, and enabling the logs. `<APIM_HOME>` refers to the root folder of the extracted Choreo APIM.
 
 1. Add the .jar file created in the target directory after building the project.
 

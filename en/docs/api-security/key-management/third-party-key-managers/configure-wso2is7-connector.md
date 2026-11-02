@@ -73,11 +73,11 @@ Follow the steps given below to configure WSO2 IS 7.x as a Key Manager component
 ## Step 2 - Configure Choreo API Manager
 
 !!! Note
-    Configuration values given in this section are based on the assumption that, WSO2 IS 7.x runs on the same JVM as WSO2 APIM, with a port offset of 1 (i.e: `localhost:9444`).
+    Configuration values given in this section are based on the assumption that, WSO2 IS 7.x runs on the same JVM as Choreo APIM, with a port offset of 1 (i.e: `localhost:9444`).
 
 * Start Choreo API Manager.
 
-      `<APIM_HOME>` refers to the root folder of the extracted WSO2 APIM.
+      `<APIM_HOME>` refers to the root folder of the extracted Choreo APIM.
 
 * Sign in to the Admin Portal. 
  
@@ -145,7 +145,7 @@ The following property should be enabled in WSO2 Identity Server 7.x, to be able
 allow_system_prefix_for_role = true
 ```
 
-When enabled, the following naming conventions are followed when creating/accessing roles in WSO2 IS 7.x, corresponding to the types of WSO2 APIM roles.
+When enabled, the following naming conventions are followed when creating/accessing roles in WSO2 IS 7.x, corresponding to the types of Choreo APIM roles.
 
     | Type of role in Choreo API Manager             | Naming convention in WSO2 IS 7.x                           |
     |----------------------------------------------|------------------------------------------------------------|

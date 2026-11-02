@@ -69,7 +69,7 @@ For more information on Choreo API Manager, see the [overview]({{base_path}}/get
 
 ??? note "MCP Governance"
 
-    WSO2 APIM introduces governance support for MCP Servers, enabling users to define rulesets for MCP artifacts in addition to REST APIs and Async APIs.
+    Choreo APIM introduces governance support for MCP Servers, enabling users to define rulesets for MCP artifacts in addition to REST APIs and Async APIs.
     
     - Enforce ruleset-attached policies on MCP Servers in either synchronous or asynchronous mode.
 

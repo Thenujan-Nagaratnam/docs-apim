@@ -1,6 +1,6 @@
 # Monitoring APIM logs with OpenSearch
 
-WSO2 APIM facilitates integration with log management and analytics solutions for improved observability and monitoring. This guide details the procedure for configuring WSO2 APIM to monitor its logs with OpenSearch.
+Choreo APIM facilitates integration with log management and analytics solutions for improved observability and monitoring. This guide details the procedure for configuring Choreo APIM to monitor its logs with OpenSearch.
 
 OpenSearch based Choreo API Manager log monitoring setup is similar to the OpenSearch On-Premise Analytics deployment setup. The steps required to install OpenSearch and Fluent Bit can be found [here](../api-analytics/on-prem/opensearch-installation-guide.md).
 

@@ -35,7 +35,7 @@ In Solace PubSub+ Cloud, go to **Cluster Manager**, and choose your Service whic
 | Validate Access Token Type | False                                                                                                                                                                                                                                              |
 
 
-## Configure the Solace APIM API Endpoint in WSO2 APIM
+## Configure the Solace APIM API Endpoint in Choreo APIM
 
 Go to the `<WSO2_APIM_HOME>/repository/conf/deployment.toml` file and add the following configurations.
 
@@ -47,7 +47,7 @@ token = "<YOUR_SOLACE_API_TOKEN>"
 
 ## Create an API for the Solace Event API
 
-A **Solace Event API** corresponds to an API in Choreo API Manager. Follow the steps below to create an API in WSO2 APIM, for a Solace Event API which you have already created in Solace PubSub+ Cloud.
+A **Solace Event API** corresponds to an API in Choreo API Manager. Follow the steps below to create an API in Choreo APIM, for a Solace Event API which you have already created in Solace PubSub+ Cloud.
 
 1. Log in to the API Publisher via going to `https://<hostname>:9443/publisher`, and providing your username & password.
 2. Click on **CREATE API** and then click on **Import an AsyncAPI** under **Streaming API**.

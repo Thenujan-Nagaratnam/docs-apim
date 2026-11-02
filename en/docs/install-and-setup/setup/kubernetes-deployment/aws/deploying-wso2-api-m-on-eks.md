@@ -114,11 +114,11 @@ eksctl create cluster \
 Choreo API Manager requires external databases to store API metadata, user data, and other configurations. Navigate to Amazon Aurora or Amazon RDS to create your preferred database instance.
 
 !!! note
-    WSO2 APIM supports MySQL, Microsoft SQL Server, PostgreSQL, Oracle, and DB2. This guide uses MySQL for simplicity.
+    Choreo APIM supports MySQL, Microsoft SQL Server, PostgreSQL, Oracle, and DB2. This guide uses MySQL for simplicity.
 
 ### Create Database Instances
 
-WSO2 APIM requires two databases:
+Choreo APIM requires two databases:
 
 - **apim_db** – Main API-M database
 - **shared_db** – Common user and permission data
@@ -132,7 +132,7 @@ CREATE DATABASE shared_db;
 
 ### Initialize Database Schemas
 
-Download the WSO2 APIM distribution from the [official website](https://wso2.com/api-manager/). Once unzipped, you can find all the necessary SQL scripts within the `dbscripts` directory.
+Download the Choreo APIM distribution from the [official website](https://wso2.com/api-manager/). Once unzipped, you can find all the necessary SQL scripts within the `dbscripts` directory.
 
 Execute the database scripts using the following commands:
 
@@ -148,7 +148,7 @@ Replace `<DB_HOST>` with your RDS/Aurora endpoint.
 
 ## Step 3: Set Up Docker Images
 
-The official WSO2 APIM Docker image does not include JDBC drivers. You need to build a custom image containing the necessary driver and push it to Amazon Elastic Container Registry (ECR).
+The official Choreo APIM Docker image does not include JDBC drivers. You need to build a custom image containing the necessary driver and push it to Amazon Elastic Container Registry (ECR).
 
 ### Create a Custom Dockerfile
 
@@ -196,11 +196,11 @@ docker push <AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/wso2am-mysql:4.7.0
 
 ## Step 4: Generate Keystore and Truststore
 
-WSO2 APIM uses Java keystores for internal communication. While self-signed certificates are sufficient for internal traffic, you should use publicly trusted certificates for external communication (configured via Ingress).
+Choreo APIM uses Java keystores for internal communication. While self-signed certificates are sufficient for internal traffic, you should use publicly trusted certificates for external communication (configured via Ingress).
 
 ### Locate Default Keystores
 
-You can find the existing keystore and truststore in the WSO2 APIM distribution under the `/repository/resources/security/` directory.
+You can find the existing keystore and truststore in the Choreo APIM distribution under the `/repository/resources/security/` directory.
 
 ### Create a New Keystore
 
@@ -215,7 +215,7 @@ keytool -genkey -alias wso2carbon -keyalg RSA -keysize 2048 -validity 3650 \
 ```
 
 !!! important
-    WSO2 APIM currently only supports JKS keystores. Newer JDK versions default to PKCS12 format, so ensure you specify JKS explicitly when creating keystores.
+    Choreo APIM currently only supports JKS keystores. Newer JDK versions default to PKCS12 format, so ensure you specify JKS explicitly when creating keystores.
 
 ### Import Certificate to Truststore
 
@@ -320,7 +320,7 @@ wso2:
 ```
 
 !!! tip "Advanced Configuration"
-    WSO2 APIM offers extensive configuration options. You can review the full `values.yaml` file in the [WSO2 Helm APIM repository](https://github.com/wso2/helm-apim). For example:
+    Choreo APIM offers extensive configuration options. You can review the full `values.yaml` file in the [WSO2 Helm APIM repository](https://github.com/wso2/helm-apim). For example:
     
     - The chart uses NGINX Ingress by default. To switch to AWS ALB, update the `kubernetes.ingress` section
     - AWS-specific configurations can be found under the `aws` section

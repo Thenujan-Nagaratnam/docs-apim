@@ -119,7 +119,7 @@ When configuring the agent, update the following parameters in the `values.yaml`
     - HTTPRoute CRs (API resources) – Map API paths (e.g., /pets, /orders) to the backend service.
     - HTTPRoute CRs (OPTIONS) – Handle CORS preflight requests for browser-based clients.
     - ACL KongPlugin – Restricts access to specific consumers/applications.
-    - JWT KongPlugin – Enforces token validation against WSO2 APIM’s Key Manager.
+    - JWT KongPlugin – Enforces token validation against Choreo APIM’s Key Manager.
     - CORS KongPlugin - Enables cross-origin requests by configuring allowed origins, methods, and headers.
 
     !!!note

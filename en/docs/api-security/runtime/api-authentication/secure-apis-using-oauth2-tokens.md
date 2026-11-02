@@ -7,7 +7,7 @@ For more information, see [OAuth2 Grant Types]({{base_path}}/api-security/key-ma
 
 ## OAuth 2.0 access token types
 
-WSO2 APIM only allows creating applications of JWT token type. See [JWT Access Tokens]({{base_path}}/api-security/key-management/tokens/jwt-tokens).
+Choreo APIM only allows creating applications of JWT token type. See [JWT Access Tokens]({{base_path}}/api-security/key-management/tokens/jwt-tokens).
 Hence all the access tokens issued under any application are JWTs.
 
 ## Authentication via access tokens

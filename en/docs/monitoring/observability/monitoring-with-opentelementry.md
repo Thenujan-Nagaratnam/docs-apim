@@ -4,7 +4,7 @@ Choreo API Manager can export logs over the [OpenTelemetry Protocol (OTLP)](http
 
 ## Prerequisites
 
-- WSO2 APIM
+- Choreo APIM
 - Docker (for running the OpenTelemetry Collector)
 
 ## Step 1 - Configure the OpenTelemetry Collector
@@ -78,9 +78,9 @@ Once the configuration file is ready, start the OpenTelemetry Collector Contrib 
       --config /etc/otelcol-contrib/config.yaml
     ```
 
-    Replace `<APIM_HOME>` with the path to your WSO2 APIM installation directory.
+    Replace `<APIM_HOME>` with the path to your Choreo APIM installation directory.
 
-2. Start the WSO2 APIM server.
+2. Start the Choreo APIM server.
 
 3. Make some API requests to generate log entries.
 
@@ -88,6 +88,6 @@ Once the configuration file is ready, start the OpenTelemetry Collector Contrib 
     - Make sure the Collector has **read access** to the `wso2carbon.log` file specified in the `filelog` receiver.
     - The `file_storage` extension persists the read offset so that the Collector resumes from where it left off if restarted.
 
-Once both the WSO2 APIM server and the OpenTelemetry Collector are running, the Collector will begin tailing the log file and forwarding structured log records to your backend automatically.
+Once both the Choreo APIM server and the OpenTelemetry Collector are running, the Collector will begin tailing the log file and forwarding structured log records to your backend automatically.
 
 

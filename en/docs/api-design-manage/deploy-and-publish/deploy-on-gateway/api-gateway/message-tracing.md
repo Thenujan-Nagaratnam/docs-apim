@@ -14,11 +14,11 @@ and it is built into Choreo API Manager.
 
 ## Configuring message tracing
 
-Follow the steps below to configure the Message Tracer in API Manager to dump trace events to WSO2 APIM logs, which 
+Follow the steps below to configure the Message Tracer in API Manager to dump trace events to Choreo APIM logs, which 
 can be viewed via the terminal or the `wso2carbon` log file.
 
 1.  Start the Choreo API Manager server.
-2.  Sign in to the WSO2 APIM Management Console (<https://localhost:9443/carbon>).
+2.  Sign in to the Choreo APIM Management Console (<https://localhost:9443/carbon>).
 3.  Click **Message Tracing**, which is under the **Configure** tab, to navigate to the Message Tracing Configurations.
 4.  Select the following options to enable message tracing and click **Update**.
 

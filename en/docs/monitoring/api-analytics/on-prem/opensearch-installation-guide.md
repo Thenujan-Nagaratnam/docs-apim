@@ -202,7 +202,7 @@ Open the `wso2am-4.x.x/repository/conf` directory. To enable logging for a repor
     - If you are a Linux user, follow this [guide](https://docs.fluentbit.io/manual/installation/linux/ubuntu).
     - If you are a MacOS user, follow this [guide](https://docs.fluentbit.io/manual/installation/macos).
 
-2. After installing Fluent Bit and OpenSearch, create a Fluent Bit configuration file (fluent-bit.conf) with the following attributes to direct WSO2 APIM metrics logs in the `repository/logs` folder to the OpenSearch cluster.
+2. After installing Fluent Bit and OpenSearch, create a Fluent Bit configuration file (fluent-bit.conf) with the following attributes to direct Choreo APIM metrics logs in the `repository/logs` folder to the OpenSearch cluster.
 
 !!! note
     In the below configuration, update `<APIM_HOME>`, `<TAIL_FILE_PATH>`, `<PATH_TO_PARSER_CONFIG>`, and, `<PASSWORD>` to match your setup.

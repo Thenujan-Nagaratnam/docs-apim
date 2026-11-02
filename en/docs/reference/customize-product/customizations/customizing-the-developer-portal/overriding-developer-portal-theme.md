@@ -465,7 +465,7 @@ The following is the Devportal app theme object merging with the React Material 
     },
     "title": {
       "prefix": "[Devportal]",
-      "suffix": "- WSO2 APIM"
+      "suffix": "- Choreo APIM"
     },
     "languageSwitch": {
       "active": false,

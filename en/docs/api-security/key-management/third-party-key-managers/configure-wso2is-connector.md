@@ -104,7 +104,7 @@ Follow the steps given below to configure WSO2 IS 6.x as a Key Manager component
 
 1. Start Choreo API Manager.
 
-      `<APIM_HOME>` refers to the root folder of the extracted WSO2 APIM.
+      `<APIM_HOME>` refers to the root folder of the extracted Choreo APIM.
 
 2. Sign in to the Admin Portal. 
  

@@ -118,11 +118,11 @@ Choreo API Manager uses the Gateway API to route traffic to the cluster. You can
 Choreo API Manager requires external databases to store API metadata, user data, and other configurations. Navigate to Azure Database for MySQL or Azure Database for PostgreSQL to create your preferred database instance.
 
 !!! note
-    WSO2 APIM supports MySQL, Microsoft SQL Server, PostgreSQL, Oracle, and DB2. This guide uses MySQL for simplicity.
+    Choreo APIM supports MySQL, Microsoft SQL Server, PostgreSQL, Oracle, and DB2. This guide uses MySQL for simplicity.
 
 ### Create Database Instances
 
-WSO2 APIM requires two databases:
+Choreo APIM requires two databases:
 
 - **apim_db** – Main API-M database
 - **shared_db** – Common user and permission data
@@ -136,7 +136,7 @@ CREATE DATABASE shared_db;
 
 ### Initialize Database Schemas
 
-Download the WSO2 APIM distribution from the [official website](https://wso2.com/api-manager/). Once unzipped, you can find all the necessary SQL scripts within the `dbscripts` directory.
+Download the Choreo APIM distribution from the [official website](https://wso2.com/api-manager/). Once unzipped, you can find all the necessary SQL scripts within the `dbscripts` directory.
 
 Execute the database scripts using the following commands:
 
@@ -152,7 +152,7 @@ Replace `<DB_HOST>` with your Azure Database for MySQL/PostgreSQL endpoint.
 
 ## Step 4: Set Up Docker Images
 
-The official WSO2 APIM Docker image does not include JDBC drivers. You need to build a custom image containing the necessary driver and push it to Azure Container Registry (ACR).
+The official Choreo APIM Docker image does not include JDBC drivers. You need to build a custom image containing the necessary driver and push it to Azure Container Registry (ACR).
 
 ### Create a Custom Dockerfile
 
@@ -241,11 +241,11 @@ wso2:
 
 ## Step 5: Generate Keystore and Truststore
 
-WSO2 APIM uses Java keystores for internal communication. While self-signed certificates are sufficient for internal traffic, you should use publicly trusted certificates for external communication.
+Choreo APIM uses Java keystores for internal communication. While self-signed certificates are sufficient for internal traffic, you should use publicly trusted certificates for external communication.
 
 ### Locate Default Keystores
 
-You can find the existing keystore and truststore in the WSO2 APIM distribution under the `/repository/resources/security/` directory.
+You can find the existing keystore and truststore in the Choreo APIM distribution under the `/repository/resources/security/` directory.
 
 ### Create a New Keystore
 
@@ -260,7 +260,7 @@ keytool -genkey -alias wso2carbon -keyalg RSA -keysize 2048 -validity 3650 \
 ```
 
 !!! important
-    WSO2 APIM currently only supports JKS keystores. Newer JDK versions default to PKCS12 format, so ensure you specify JKS explicitly when creating keystores.
+    Choreo APIM currently only supports JKS keystores. Newer JDK versions default to PKCS12 format, so ensure you specify JKS explicitly when creating keystores.
 
 ### Import Certificate to Truststore
 
@@ -371,7 +371,7 @@ wso2:
 ```
 
 !!! tip "Advanced Configuration"
-    WSO2 APIM offers extensive configuration options. You can review the full `values.yaml` file in the [WSO2 Helm APIM repository](https://github.com/wso2/helm-apim). For example:
+    Choreo APIM offers extensive configuration options. You can review the full `values.yaml` file in the [WSO2 Helm APIM repository](https://github.com/wso2/helm-apim). For example:
 
       - The chart uses Gateway API by default. To switch to a different routing controller such as the Azure Application Gateway for Containers, the templated Gateway API resources can be disabled under `kubernetes.gatewayAPI`
       - Setting `azure.enabled: true` in the helm-chart enables Azure-specific Helm resources. It activates two optional sub-features:
