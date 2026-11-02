@@ -1,6 +1,6 @@
 # Getting Started with WSO2 API Controller (apictl)
 
-**WSO2 API Controller (apictl)** is a command-line tool providing the capability to move APIs, API Products, and Applications across environments and to perform CI/CD operations. It can also be used to perform these same tasks on a Kubernetes deployment. Furthermore, it can perform Choreo Micro Integrator (WSO2 MI) server specific operations such as monitoring Synapse artifacts and performing MI management/administrative tasks from the command line.
+**WSO2 API Controller (apictl)** is a command-line tool providing the capability to move APIs, API Products, and Applications across environments and to perform CI/CD operations. It can also be used to perform these same tasks on a Kubernetes deployment. Furthermore, it can perform Choreo Micro Integrator (Choreo MI) server specific operations such as monitoring Synapse artifacts and performing MI management/administrative tasks from the command line.
 
 ## Download and initialize the apictl
 
@@ -201,7 +201,7 @@ For more information, see [Download and Initialize the apictl](#download-and-ini
             -   Optional :     
                 `--token` : Token endpoint for the environment
 
-            **To add a WSO2 MI**
+            **To add a Choreo MI**
 
             -    Required :     
                 `--mi` : Management endpoint of the Micro Integrator
@@ -266,7 +266,7 @@ For more information, see [Download and Initialize the apictl](#download-and-ini
                 apictl add env production --registration https://idp.com:9444 --apim https://apim.com:9444 --token https://apim.com:9444/oauth2/token
                 ```  
 
-    -   Adding a WSO2 MI to an environment using `--mi` flag
+    -   Adding a Choreo MI to an environment using `--mi` flag
 
         !!! example
 
@@ -281,7 +281,7 @@ For more information, see [Download and Initialize the apictl](#download-and-ini
                 apictl add env dev --mi https://localhost:9164
                 ```
 
-    -   Adding both Choreo API-M and WSO2 MI to an environment
+    -   Adding both Choreo API-M and Choreo MI to an environment
 
         !!! example
 
