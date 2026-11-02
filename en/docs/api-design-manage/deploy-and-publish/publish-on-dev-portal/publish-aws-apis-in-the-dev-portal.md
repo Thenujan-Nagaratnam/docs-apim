@@ -1,6 +1,6 @@
-# Importing APIs from AWS API Gateway to WSO2 API Manager  
+# Importing APIs from AWS API Gateway to Choreo API Manager  
 
-You can publish an API that exists in the AWS API Gateway, on the WSO2 API Manager (WSO2 API-M) Developer Portal. These APIs will not be deployed into the WSO2 API Gateway and will not be managed by the WSO2 API Gateway.
+You can publish an API that exists in the AWS API Gateway, on the Choreo API Manager (WSO2 API-M) Developer Portal. These APIs will not be deployed into the WSO2 API Gateway and will not be managed by the WSO2 API Gateway.
 
 ## Before you begin 
 
@@ -30,7 +30,7 @@ You can publish an API that exists in the AWS API Gateway, on the WSO2 API Manag
 
 ## Step 1 - Import an API from AWS API gateway
 
-Import an API from the AWS API Gateway to WSO2 API Manager by executing the following command.
+Import an API from the AWS API Gateway to Choreo API Manager by executing the following command.
 
 Usage of the `aws init` command is quite simple. Two mandatory flags are associated with the `aws init` command, `name` and `stage`. `name` will be the name of the API that is in the AWS API gateway that the user wants to import and publish in the developer portal and `stage` will be the specific stage of that API.
 
@@ -60,14 +60,14 @@ Usage of the `aws init` command is quite simple. Two mandatory flags are associa
     
     === "Response Format"
         ``` bash
-        Initializing a new WSO2 API Manager project in /<path-to-api-manager-project>
+        Initializing a new Choreo API Manager project in /<path-to-api-manager-project>
         Project initialized
         Open README file to learn more
         ```
     
     === "Example Response"
         ``` bash
-        Initializing a new WSO2 API Manager project in /home/user/Documents/product-apim-tooling/import-export-cli/products
+        Initializing a new Choreo API Manager project in /home/user/Documents/product-apim-tooling/import-export-cli/products
         Project initialized
         Open README file to learn more
         ```

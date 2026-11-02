@@ -1,6 +1,6 @@
 # Migrating API Products (with or without Dependent APIs) to Different Environments
 
-**WSO2 API Controller (apictl)** allows you to maintain multiple environments running on the same WSO2 API Manager (WSO2 API-M) version. This allows you to import and export API Products between your environments. For example, if you have an API Product running in the development environment, you can export it and import it to the production environment. Thereby, API Products do not have to be created from scratch in different environments.
+**WSO2 API Controller (apictl)** allows you to maintain multiple environments running on the same Choreo API Manager (WSO2 API-M) version. This allows you to import and export API Products between your environments. For example, if you have an API Product running in the development environment, you can export it and import it to the production environment. Thereby, API Products do not have to be created from scratch in different environments.
 
 !!! info
     **Before you begin** 

@@ -8,15 +8,15 @@ The **Single Sign-On with SAML 2.0** feature in the API Manager is implemented a
 The topics below explain the configurations.
 
 - [Configuring Identity Server as IDP for SSO](#configuring-identity-server-as-idp-for-sso)
-  - [Configuring WSO2 API Manager as Service Provider for Identity Server](#configuring-choreo-api-manager-as-service-provider-for-identity-server)
+  - [Configuring Choreo API Manager as Service Provider for Identity Server](#configuring-choreo-api-manager-as-service-provider-for-identity-server)
   - [Configuring WSO2 Identity Server as a SAML 2.0 SSO Identity Provider](#configuring-choreo-identity-server-as-a-saml-20-sso-identity-provider)
-  - [Configuring WSO2 API Manager apps as SAML 2.0 SSO service providers](#configuring-choreo-api-manager-apps-as-saml-20-sso-service-providers)
+  - [Configuring Choreo API Manager apps as SAML 2.0 SSO service providers](#configuring-choreo-api-manager-apps-as-saml-20-sso-service-providers)
 
 !!! tip
-    In this documentation, MySQL is used as the database to configure WSO2 API Manager with WSO2 Identity Server. For instructions on replacing the default H2 database with MySQL, see [Setting up MySQL]({{base_path}}/install-and-setup/setup/setting-up-databases/changing-default-databases/changing-to-mysql/#setting-up-mysql).
+    In this documentation, MySQL is used as the database to configure Choreo API Manager with WSO2 Identity Server. For instructions on replacing the default H2 database with MySQL, see [Setting up MySQL]({{base_path}}/install-and-setup/setup/setting-up-databases/changing-default-databases/changing-to-mysql/#setting-up-mysql).
 
 
-## Configuring WSO2 API Manager as Service Provider for Identity Server
+## Configuring Choreo API Manager as Service Provider for Identity Server
 
 1.  Start WSO2 Identity Server.
 
@@ -177,16 +177,16 @@ Similarly, add the Identity Server as an identity provider configurations in `ht
    [![sample IDP]({{base_path}}/assets/img/learn/extensions/saml2-sso/sample-idp.png)]({{base_path}}/assets/img/learn/extensions/saml2-sso/sample-idp.png)
 
 !!! note
-    Make sure that your service provider configuration in WSO2 Identity Server and the identity provider configuration in WSO2 API Manager is similarly reflected on each other. 
+    Make sure that your service provider configuration in WSO2 Identity Server and the identity provider configuration in Choreo API Manager is similarly reflected on each other. 
     </br>Example:
     
-    -   If the **Response Signing Algorithm** in WSO2 Identity Server is rsa-sha256, then the **Signature Algorithm** in WSO2 API Manager should be RSA with SHA256.
-    -   If you select **Enable Single Logout** in Identity Server, then select **Single Logout Profile** in WSO2 API Manager.
+    -   If the **Response Signing Algorithm** in WSO2 Identity Server is rsa-sha256, then the **Signature Algorithm** in Choreo API Manager should be RSA with SHA256.
+    -   If you select **Enable Single Logout** in Identity Server, then select **Single Logout Profile** in Choreo API Manager.
 
-## Configuring WSO2 API Manager apps as SAML 2.0 SSO service providers
+## Configuring Choreo API Manager apps as SAML 2.0 SSO service providers
 
 !!! note
-    The Single Sign-On (SSO) with OpenID Connect (OIDC) is enabled by default in the portals of WSO2 API Manager, eliminating the need for additional configuration.</br>
+    The Single Sign-On (SSO) with OpenID Connect (OIDC) is enabled by default in the portals of Choreo API Manager, eliminating the need for additional configuration.</br>
     Configure SAML SSO with WSO2 Identity Server (WSO2 IS) only if you have specific requirements, such as integrating API Manager portals into an existing SAML SSO setup. This is applicable when you have other applications using SSO through WSO2 IS and SAML, and you need to include the API Manager portals as part of the same SAML SSO group. 
 
 1.  Sign in to the WSO2 API Management Console UI (`https://localhost:9443/carbon)`.

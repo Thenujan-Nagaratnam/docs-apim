@@ -1,6 +1,6 @@
 # B2B API Consumption
 
-Before API-M 4.5.0, WSO2 API Manager operated without a defined organizational structure, maintaining a flat hierarchy. This led to limitations, including a lack of control over API visibility, business-specific subscriptions, and business-level insights. With the introduction of B2B features, you can now achieve a more structured approach.
+Before API-M 4.5.0, Choreo API Manager operated without a defined organizational structure, maintaining a flat hierarchy. This led to limitations, including a lack of control over API visibility, business-specific subscriptions, and business-level insights. With the introduction of B2B features, you can now achieve a more structured approach.
 
 !!! note
     This release only provides support for organization-based restrictions in the Developer Portal.
@@ -9,14 +9,14 @@ Before API-M 4.5.0, WSO2 API Manager operated without a defined organizational s
 
 ## Set Up an Organization-Supported Identity Server
 
-The WSO2 API Manager B2B Organization feature is compatible with any Identity Server that supports organization hierarchies. To utilize the Identity Server's organization hierarchy within API Manager, we need to configure it as a federated identity provider. This documentation uses WSO2 Identity Server 7.1.0 as an example, due to its built-in organization support.
+The Choreo API Manager B2B Organization feature is compatible with any Identity Server that supports organization hierarchies. To utilize the Identity Server's organization hierarchy within API Manager, we need to configure it as a federated identity provider. This documentation uses WSO2 Identity Server 7.1.0 as an example, due to its built-in organization support.
 
 For more information on setting up WSO2 Identity Server 7.1.0, see [Setup WSO2 Identity Server as a federated authenticator]({{base_path}}/manage-apis/design/b2b-api-management/setup-identity-server/)
 
 
-## Set Up WSO2 API Manager
+## Set Up Choreo API Manager
 
-1. Import the Key Manager certificate into the WSO2 API Manager `client-truststore.jks` file.
+1. Import the Key Manager certificate into the Choreo API Manager `client-truststore.jks` file.
 
     Export the WSO2 Identity Server certificate.
     ``` bash

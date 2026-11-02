@@ -1,6 +1,6 @@
 # Configuring a Read-Only LDAP User Store
 
-It is assumed that you have already setup your read-only LDAP user store. Follow the given steps to configure it as the primary user store in WSO2 API Manager:
+It is assumed that you have already setup your read-only LDAP user store. Follow the given steps to configure it as the primary user store in Choreo API Manager:
 
 -   [Step 1: Setting up the read-only LDAP/AD user store manager](#step-1-setting-up-the-read-only-ldapad-user-store-manager)
 -   [Step 2: Updating the system administrator](#step-2-updating-the-system-administrator)
@@ -92,7 +92,7 @@ connection_url = "ldap://localhost:10389"
 connection_name = "uid=admin,ou=system"
 connection_password = "admin"
 ```
-Apart from the properties mentioned above, WSO2 API Manager also supports advanced LDAP configurations.
+Apart from the properties mentioned above, Choreo API Manager also supports advanced LDAP configurations.
 
 ---
 
@@ -363,8 +363,8 @@ PLAIN_TEXT - Plain text passwords.(Default)</p>
 <p>If you configure this as SHA, it is considered as SHA-1. It is always better to configure algorithm with a higher bit value as the digest bit size would be increased.<br />
 <br />
 Most of the LDAP servers (such as OpenLdap, OpenDJ, AD, ApacheDS and etc.) are supported to store passwords as salted hashed values (SSHA).<br />
-Therefore, WSO2 API Manager just wants to feed passwords into the connected userstore as a plain text value. Then LDAP userstore can store them as a salted hashed value. To feed the plain text into the LDAP server, you need to set PasswordHashMethod to “PLAIN_TEXT”<br />
-However, if your LDAP does not support storing user passwords as hashed values, you can configure the WSO2 API Manager to hash the password and then feed the hashed password into the LDAP server. For this, you need to configure the PasswordHashMethod property with SHA (SHA-1), SHA-256, or SHA-512. The WSO2 API Manager cannot create a salted hashed password (SSHA) to feed into the LDAP.</p></td>
+Therefore, Choreo API Manager just wants to feed passwords into the connected userstore as a plain text value. Then LDAP userstore can store them as a salted hashed value. To feed the plain text into the LDAP server, you need to set PasswordHashMethod to “PLAIN_TEXT”<br />
+However, if your LDAP does not support storing user passwords as hashed values, you can configure the Choreo API Manager to hash the password and then feed the hashed password into the LDAP server. For this, you need to configure the PasswordHashMethod property with SHA (SHA-1), SHA-256, or SHA-512. The Choreo API Manager cannot create a salted hashed password (SSHA) to feed into the LDAP.</p></td>
 </tr>
 <tr class="even">
 <td>MultiAttribute<br>Separator</td>
@@ -377,7 +377,7 @@ However, if your LDAP does not support storing user passwords as hashed values, 
 <td>MaxUserName<br>ListLength </td>
 <td>max_user_name<br>_list_length</td>
 <td>Maximum User List Length</td>
-<td>This controls the number of users listed in the userstore of WSO2 API Manager. This is useful when you have a large number of users and don't want to list them all. Setting this property to 0 displays all users.<br />
+<td>This controls the number of users listed in the userstore of Choreo API Manager. This is useful when you have a large number of users and don't want to list them all. Setting this property to 0 displays all users.<br />
 <p>Default: 100</p><br />
 In some userstores, there are policies to limit the number of records that can be returned from the query. Setting the value to 0 will list the maximum results returned by the userstore. If you need to increase this, you need to set it in the userstore level.<br />
 Eg : Active directory has the MaxPageSize property with the default value as 1000.</td>
@@ -386,7 +386,7 @@ Eg : Active directory has the MaxPageSize property with the default value as 100
 <td>MaxRoleName<br>ListLength</td>
 <td>max_role_name_<br>list_length</td>
 <td>Maximum Role List Length</td>
-<td><p>This controls the number of roles listed in the userstore of WSO2 API Manager. This is useful when you have a large number of roles and don't want to list them all. Setting this property to 0 displays all roles.<br />
+<td><p>This controls the number of roles listed in the userstore of Choreo API Manager. This is useful when you have a large number of roles and don't want to list them all. Setting this property to 0 displays all roles.<br />
 <p>Default: 100</p><br />
 In some userstores, there are policies to limit the number of records that can be returned from the query. Setting the value to 0 will list the maximum results returned by the userstore. If you need to increase this, you need to set it in the userstore level.</p>
 <p>Eg: Active directory has the MaxPageSize property with the default value as 1000.</p></td>

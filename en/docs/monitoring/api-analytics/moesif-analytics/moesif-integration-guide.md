@@ -4,20 +4,20 @@ Moesif-powered WSO2 Analytics replaces Choreo Analytics for enhanced insights an
 
 ## Overview
 
-This guide outlines the steps required to integrate **Moesif Analytics** with **WSO2 API Manager**. The integration enables you to collect and publish API analytics data to the **Moesif dashboard**, providing insights into API usage, traffic trends, and error tracking in near real-time.
+This guide outlines the steps required to integrate **Moesif Analytics** with **Choreo API Manager**. The integration enables you to collect and publish API analytics data to the **Moesif dashboard**, providing insights into API usage, traffic trends, and error tracking in near real-time.
 
 ### Prerequisites
 
 Before you begin, ensure you have:
 
-- WSO2 API Manager 4.7.0
+- Choreo API Manager 4.7.0
 - Administrative access to WSO2 APIM configuration files
 - A valid email address for Moesif account creation
 - Estimated setup time: 5-10 minutes
 
 ### Analytics Data Flow
 
-The Moesif integration captures both **successful** and **failed** API invocations in WSO2 API Manager and publishes them to your Moesif dashboard in near real-time. This allows for powerful analytics and monitoring capabilities.
+The Moesif integration captures both **successful** and **failed** API invocations in Choreo API Manager and publishes them to your Moesif dashboard in near real-time. This allows for powerful analytics and monitoring capabilities.
 
 <div style="text-align:center;">
   <a href="{{base_path}}/assets/img/analytics/moesif/moesif-data-flow.png">
@@ -29,14 +29,14 @@ The Moesif integration captures both **successful** and **failed** API invocatio
 
 ### 1.1 Create an Account and Log In
 
-1. Go to [Moesif's official website for WSO2 API Manager](https://www.moesif.com/wrap/basic?onboard=true)
+1. Go to [Moesif's official website for Choreo API Manager](https://www.moesif.com/wrap/basic?onboard=true)
 2. Sign up for a new account or log in to your existing account
 3. Follow the onboarding wizard to get the Moesif Key
 4. Copy the **Moesif API Key** from the **API Keys** section (you will need this in Step 2)
 
 > **Note:** For more detailed instructions and advanced configuration options, refer to the official [Moesif Documentation](https://www.moesif.com/docs).
 
-## Step 2: Configure WSO2 API Manager
+## Step 2: Configure Choreo API Manager
 
 To enable Moesif analytics in WSO2 APIM, you need to update the `deployment.toml` configuration file.
 
@@ -78,9 +78,9 @@ Replace `YOUR_MOESIF_API_KEY_HERE` with the actual API key you copied from Step 
 All of these properties are node-level: they apply to every API deployed on the gateway, and
 changing any of them requires a restart. There is no per-API or per-resource override.
 
-### 2.2 Restart WSO2 API Manager
+### 2.2 Restart Choreo API Manager
 
-After saving the configuration changes, restart WSO2 API Manager for the changes to take effect:
+After saving the configuration changes, restart Choreo API Manager for the changes to take effect:
 
 ```bash
 cd <APIM-HOME>/bin
@@ -133,7 +133,7 @@ To hide the value of any other header without removing the header itself, see
 
 ## Capturing Request and Response Bodies
 
-WSO2 API Manager can also publish the request and response **bodies** to Moesif, where they appear on
+Choreo API Manager can also publish the request and response **bodies** to Moesif, where they appear on
 the request and response of each event and can be searched, filtered and inspected alongside the
 rest of your analytics data.
 
@@ -355,7 +355,7 @@ header reaches the backend or the client with its real value intact. Header name
 
 ## Analytics Event Types
 
-WSO2 API Manager generates two types of analytics events that are sent to Moesif:
+Choreo API Manager generates two types of analytics events that are sent to Moesif:
 
 !!! note
     Captured request and response bodies are not published as custom event metadata. They are mapped
@@ -526,8 +526,8 @@ overhead, because each captured message is held in memory and re-serialized, see
 ## Additional Resources
 
 - [Moesif Documentation](https://www.moesif.com/docs)
-- [WSO2 API Manager Documentation](https://apim.docs.wso2.com/)
+- [Choreo API Manager Documentation](https://apim.docs.wso2.com/)
 - [Moesif Support](https://www.moesif.com/)
 - [WSO2 Support](https://wso2.com/support/)
 
-For questions or issues specific to WSO2 API Manager configuration, please refer to the WSO2 support channels.
+For questions or issues specific to Choreo API Manager configuration, please refer to the WSO2 support channels.

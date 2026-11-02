@@ -1,6 +1,6 @@
 # Pattern 2: Simple Scalable Setup
 
-WSO2 API-M can be deployed as an [all-in-one deployment]({{base_path}}/install-and-setup/setup/single-node/all-in-one-deployment-overview) or as a distributed deployment. In the distributed setup, the respective component distributions, namely WSO2 API Manager All-in-One, and WSO2 Classic Gateway (Universal) are deployed as separate nodes.
+WSO2 API-M can be deployed as an [all-in-one deployment]({{base_path}}/install-and-setup/setup/single-node/all-in-one-deployment-overview) or as a distributed deployment. In the distributed setup, the respective component distributions, namely Choreo API Manager All-in-One, and WSO2 Classic Gateway (Universal) are deployed as separate nodes.
 
 Given below are the API-M nodes you can have in a distributed deployment by default.
 
@@ -18,7 +18,7 @@ Given below are the API-M nodes you can have in a distributed deployment by defa
     </tr>
     <tr>
         <td>
-            WSO2 API Manager All-in-One
+            Choreo API Manager All-in-One
         </td>
         <td>
             API-M All-in-One nodes facilitate as Control plain, traffic manager and Key Manager which includes the Publisher Portal, Developer Portal and Admin Portal components.
@@ -40,7 +40,7 @@ Given below are the API-M nodes you can have in a distributed deployment by defa
 
 To install and set up the API-M servers:
 
-1.  Download the WSO2 API Manager All-in-One and WSO2 Classic Gateway (Universal) component distributions from the [WSO2 API Manager website](https://wso2.com/api-manager/).
+1.  Download the Choreo API Manager All-in-One and WSO2 Classic Gateway (Universal) component distributions from the [Choreo API Manager website](https://wso2.com/api-manager/).
 
 ### Step 2 - Install and configure the databases
 

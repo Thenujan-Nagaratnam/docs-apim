@@ -1,6 +1,6 @@
 # Endpoint Types
 
-An Endpoint is a specific destination for a message such as an address, WSDL, a failover group, a load-balance group etc. WSO2 API Manager supports a range of different endpoint types, allowing the API Gateway to connect with advanced types of backends.
+An Endpoint is a specific destination for a message such as an address, WSDL, a failover group, a load-balance group etc. Choreo API Manager supports a range of different endpoint types, allowing the API Gateway to connect with advanced types of backends.
 
 <table>
 <tr>

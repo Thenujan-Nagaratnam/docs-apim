@@ -1,8 +1,8 @@
 # Configure a Azure AD as a Key Manager
 
-WSO2 API Manager supports multiple Key Managers. As a result, WSO2 API Manager is prepacked with an inbuilt resident Key Manager and with the use of connectors it is capable of supporting any authorization server as a Key Manager.
+Choreo API Manager supports multiple Key Managers. As a result, Choreo API Manager is prepacked with an inbuilt resident Key Manager and with the use of connectors it is capable of supporting any authorization server as a Key Manager.
 
-Therefore, WSO2 API Manager can connect Azure AD out-of-the-box using the [WSO2 API-M KM Azure AD Connector](https://github.com/wso2-extensions/apim-km-azure-ad/).
+Therefore, Choreo API Manager can connect Azure AD out-of-the-box using the [WSO2 API-M KM Azure AD Connector](https://github.com/wso2-extensions/apim-km-azure-ad/).
 
 Follow the instructions given below to configure AzureAD as a third-party Key Manager. 
 
@@ -258,11 +258,11 @@ Start the API Manager server and log-in to the Admin portal to configure Azure A
 !!! note
     Microsoft Entra ID does not allow retrieving a previously generated `client_secret`. Therefore, when an application is mapped using **Provide Existing OAuth Keys**, the Developer Portal cannot display the client secret afterward.
 
-If you want to use existing OAuth keys created in Microsoft Entra ID with WSO2 API Manager, follow the steps below.
+If you want to use existing OAuth keys created in Microsoft Entra ID with Choreo API Manager, follow the steps below.
 
 Microsoft Entra ID supports **two versions of JWT tokens**, namely **V1** and **V2**.
 
-To validate both token types in WSO2 API Manager, you must configure **two separate Key Managers**.
+To validate both token types in Choreo API Manager, you must configure **two separate Key Managers**.
 
 ### APIM Configuration
 

@@ -28,7 +28,7 @@ Follow the instructions below to generate and download client-side SDKs via the 
     
 ##  Configuring supported languages for SDK generation
 
-By default, **Android, Java, JavaScript**, and **JMeter** the SDKs that are available to be downloaded via the Developer Portal in WSO2 API Manager (WSO2 API-M). In addition to the latter mentioned SDKs, WSO2 API Manager also supports SDK generation for the following languages. **C-Sharp (C#), Dart, Groovy, Perl, PHP, Python, Ruby, Clojure, Swift 5**.
+By default, **Android, Java, JavaScript**, and **JMeter** the SDKs that are available to be downloaded via the Developer Portal in Choreo API Manager (WSO2 API-M). In addition to the latter mentioned SDKs, Choreo API Manager also supports SDK generation for the following languages. **C-Sharp (C#), Dart, Groovy, Perl, PHP, Python, Ruby, Clojure, Swift 5**.
 
 Follow the instructions below to configure the languages available for SDK generation:
 

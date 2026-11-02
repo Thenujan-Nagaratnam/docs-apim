@@ -1,6 +1,6 @@
 # Administrative Capabilities
 
-WSO2 API Manager provides organization administrators the following administrative capabilities 
+Choreo API Manager provides organization administrators the following administrative capabilities 
 to manage rulesets and policies for governance.
 
 ## Create and Manage Rulesets
@@ -45,7 +45,7 @@ Please refer to the [WSO2 Rule Validator Documentation]({{base_path}}/governance
 
 ### Default Rulesets
 
-WSO2 API Manager comes with a set of default rulesets that cover common governance aspects such as security, compliance, and performance. These rulesets can be used as-is or customized to meet specific organizational requirements. These include,
+Choreo API Manager comes with a set of default rulesets that cover common governance aspects such as security, compliance, and performance. These rulesets can be used as-is or customized to meet specific organizational requirements. These include,
 
 
 1. **[WSO2 API Management Guidelines]({{base_path}}/reference/governance/wso2-api-management-guidelines)** - An API Metadata ruleset that applies to REST APIs and covers general API management guidelines.
@@ -120,7 +120,7 @@ The field is also available on the [Governance API]({{base_path}}/reference/prod
 
 ### Default Policies
 
-WSO2 API Manager comes with a default governance policy named **WSO2 API Management Best Practices**. This policy is a high-level policy that includes the **WSO2 API Management Guidelines** ruleset. This policy can be used as-is or customized to meet specific organizational requirements. 
+Choreo API Manager comes with a default governance policy named **WSO2 API Management Best Practices**. This policy is a high-level policy that includes the **WSO2 API Management Guidelines** ruleset. This policy can be used as-is or customized to meet specific organizational requirements. 
 
 It includes the following rulesets.
 

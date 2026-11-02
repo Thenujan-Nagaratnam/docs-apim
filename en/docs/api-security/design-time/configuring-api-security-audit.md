@@ -76,7 +76,7 @@ You need to add the API Token and Collection ID properties inside the configurat
     !!! tip
         Set the **global** property to **false** to disable the feature for all other tenants except the super tenant.
 
-3.  Restart the WSO2 API Manager server.
+3.  Restart the Choreo API Manager server.
 
 #### Enable Audit API for a single tenant
 
@@ -109,7 +109,7 @@ You need to add the API Token and Collection ID properties inside the configurat
 
      [![advanced conf properties]({{base_path}}/assets/img/learn/advanced-config.png)]({{base_path}}/assets/img/learn/advanced-config.png)
 
-4.  Restart the WSO2 API Manager server.
+4.  Restart the Choreo API Manager server.
 
     !!! note
         If you define a value for the **overrideGlobal** property, it will override the **global** property value, which is under the [security_audit] section in the `<API-M_HOME>/repository/conf/deployment.toml` file.  

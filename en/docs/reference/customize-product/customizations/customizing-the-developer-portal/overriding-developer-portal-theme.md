@@ -545,12 +545,12 @@ The following is the Devportal app theme object merging with the React Material 
 4. Apply changes to `login/loginTheme.json` file. A sample file would look like below.
 ```js
 {
-  "title" : "WSO2 API Manager",
+  "title" : "Choreo API Manager",
   "header" : {
     "title" : "API Manager" 	
   },
   "footer" : {
-    "name" : "WSO2 API Manager"
+    "name" : "Choreo API Manager"
   },  
   "favicon" : {
     "src" : "favicon.ico"

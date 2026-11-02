@@ -1,8 +1,8 @@
 # Install and Setup Overview
 
-The installation and the setup of API Manager involve installing the product, deploying it in the method that is best suited for your requirements, and setting it up to run in the production environment. If you already have an older version of WSO2 API Manager or one of its components, you can follow the upgrading instructions in this guide.
+The installation and the setup of API Manager involve installing the product, deploying it in the method that is best suited for your requirements, and setting it up to run in the production environment. If you already have an older version of Choreo API Manager or one of its components, you can follow the upgrading instructions in this guide.
 
-This section provides installation and setup instructions for the following three components of WSO2 API Manager that you need to operate as three separate runtimes.
+This section provides installation and setup instructions for the following three components of Choreo API Manager that you need to operate as three separate runtimes.
 
 ## API Manager
 
@@ -155,7 +155,7 @@ To set up the API Manager component, see the following topics.
                 <a href="{{base_path}}/install-and-setup/setup/security/enabling-hostname-verification">Enabling HostName Verification</a>
             </li>
             <li>
-                <a href="{{base_path}}/install-and-setup/setup/security/general-data-protection-regulation-gdpr-for-wso2-api-manager">General Data Protection Regulation (GDPR) for WSO2 API Manager</a>
+                <a href="{{base_path}}/install-and-setup/setup/security/general-data-protection-regulation-gdpr-for-wso2-api-manager">General Data Protection Regulation (GDPR) for Choreo API Manager</a>
             </li>
             <li>
                 <a href="{{base_path}}/install-and-setup/setup/security/configuring-transport-level-security">Configuring Transport Level Security</a>
@@ -243,7 +243,7 @@ To deploy the API Manager runtime, see the topics given below.
             <a href="{{base_path}}/install-and-setup/setup/deployment-overview">Deployment Patterns</a>
         </th>
         <td>
-            This explains all the deployment patterns you can follow when you deploy WSO2 API Manager. These patterns involve deploying the API Manager component together with Micro Integrator and Streaming Integrator components in clustered setups.
+            This explains all the deployment patterns you can follow when you deploy Choreo API Manager. These patterns involve deploying the API Manager component together with Micro Integrator and Streaming Integrator components in clustered setups.
         </td>
     </tr>
     <tr>
@@ -375,7 +375,7 @@ See the topics given below to manage APIs, API products, Apps, etc. in the API-M
 
 ### Upgrading
 
-To upgrade to the current API Manager component from a previous version refer [Upgrade WSO2 API Manager]({{base_path}}/install-and-setup/upgrading-wso2-api-manager/upgrading-api-manager/).
+To upgrade to the current API Manager component from a previous version refer [Upgrade Choreo API Manager]({{base_path}}/install-and-setup/upgrading-wso2-api-manager/upgrading-api-manager/).
 
 ## Reference
 

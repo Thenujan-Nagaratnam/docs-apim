@@ -1,6 +1,6 @@
 # Exporting Logs with OpenTelemetry
 
-WSO2 API Manager can export logs over the [OpenTelemetry Protocol (OTLP)](https://opentelemetry.io/docs/specs/otlp/), which lets you send structured log data to any compatible observability backend.
+Choreo API Manager can export logs over the [OpenTelemetry Protocol (OTLP)](https://opentelemetry.io/docs/specs/otlp/), which lets you send structured log data to any compatible observability backend.
 
 ## Prerequisites
 

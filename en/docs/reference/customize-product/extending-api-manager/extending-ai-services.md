@@ -1,6 +1,6 @@
 # Extending AI Services
 
-WSO2 API Manager (WSO2 API-M) provides extension points for integrating user-owned AI services with Marketplace Assistant, Design Assistant, and API Chat.
+Choreo API Manager (WSO2 API-M) provides extension points for integrating user-owned AI services with Marketplace Assistant, Design Assistant, and API Chat.
 
 You can use these extension points to:
 

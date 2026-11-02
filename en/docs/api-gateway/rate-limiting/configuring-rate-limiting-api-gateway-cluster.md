@@ -1,6 +1,6 @@
 # Configure Distributed Burst Control, Backend Rate Limiting for an API Gateway Cluster
 
-Typically, you need to have more than one Gateway node in your WSO2 API Manager (WSO2 API-M) deployment when either
+Typically, you need to have more than one Gateway node in your Choreo API Manager (WSO2 API-M) deployment when either
 having an all-in-one setup in a high availability (HA) deployment (i.e., 2 nodes) or when having a distributed setup
 with multiple Gateways. In such scenarios, for [Burst Control]({{base_path}}/api-design-manage/design/rate-limiting/assign-business-plans/#burst-control-spike-arrest) and [Backend Rate Limiting]({{base_path}}/api-design-manage/design/rate-limiting/protect-backend-services) to work properly, it requires maintaining
 distributed request counters across all gateway nodes.
@@ -39,7 +39,7 @@ Refer to the [official Redis documentation](https://redis.com/) to set up and st
 
 #### Step 2 - Configure the Redis server with WSO2 API-M
 
-Follow the instructions below to configure the Redis server with WSO2 API Manager.
+Follow the instructions below to configure the Redis server with Choreo API Manager.
 
 1.  Open the `<API-M_HOME>/repository/conf/deployment.toml` file of the Gateway node.
 
@@ -103,7 +103,7 @@ Refer to the [official Redis documentation](https://redis.com/) to set up and st
 
 #### Step 2 - Configure the Redis server with WSO2 API-M
 
-Follow the instructions below to configure the Redis server with WSO2 API Manager.
+Follow the instructions below to configure the Redis server with Choreo API Manager.
 
 1. Open the `<API-M_HOME>/repository/conf/deployment.toml` file of the Gateway node.
 

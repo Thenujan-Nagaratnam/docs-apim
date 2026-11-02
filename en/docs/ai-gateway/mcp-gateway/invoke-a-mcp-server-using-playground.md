@@ -1,8 +1,8 @@
 # Consume MCP Servers from MCP Hub
 
-WSO2 API Manager can act as an MCP Hub, providing centralized discovery, management, and reuse of MCP Servers across teams and environments. When running as an MCP Hub, the API Manager Developer Portal exclusively works with MCP Servers — no APIs are available in this mode.
+Choreo API Manager can act as an MCP Hub, providing centralized discovery, management, and reuse of MCP Servers across teams and environments. When running as an MCP Hub, the API Manager Developer Portal exclusively works with MCP Servers — no APIs are available in this mode.
 
-## Configure WSO2 API Manager Developer Portal as a MCP Hub
+## Configure Choreo API Manager Developer Portal as a MCP Hub
 
 To configure the Developer Portal to operate in MCP-ONLY mode, add or update the following in `deployment.toml` and restart the server:
 

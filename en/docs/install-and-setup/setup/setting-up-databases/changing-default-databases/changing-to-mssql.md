@@ -1,6 +1,6 @@
 # Changing to MSSQL
 
-By default, WSO2 API Manager uses the embedded H2 database as the database for storing user management and registry data. Given below are the steps you need to follow in order to use MSSQL for this purpose.
+By default, Choreo API Manager uses the embedded H2 database as the database for storing user management and registry data. Given below are the steps you need to follow in order to use MSSQL for this purpose.
 
 ## Setting up MSSQL
 
@@ -35,7 +35,7 @@ Follow the steps below to set up the Microsoft SQL database and users.
 1.  Click **New Database** from the **Database** menu and specify all the options to create a new database.
 
     !!! important "Case-Sensitive Collation Requirement"
-        WSO2 API Manager **requires** a case-sensitive database collation for correct operation. When creating the database, ensure you select a **case-sensitive (CS) collation**. The default MSSQL collation (`SQL_Latin1_General_CP1_CI_AS`) is case insensitive and **must not** be used.
+        Choreo API Manager **requires** a case-sensitive database collation for correct operation. When creating the database, ensure you select a **case-sensitive (CS) collation**. The default MSSQL collation (`SQL_Latin1_General_CP1_CI_AS`) is case insensitive and **must not** be used.
 
         For fresh setups, set the collation to a case-sensitive one such as `Latin1_General_CS_AS`:
 
@@ -44,7 +44,7 @@ Follow the steps below to set up the Microsoft SQL database and users.
         ```
 
     !!! note
-        UTF-8 encoding is **not supported** for MSSQL databases used with WSO2 API Manager.
+        UTF-8 encoding is **not supported** for MSSQL databases used with Choreo API Manager.
 
 1.  Click **New Login** from the **Logins** menu, and specify all the necessary options.
 
@@ -66,7 +66,7 @@ Assign newly created users the required grants/permissions to log in and create 
 
 ### Setting up the drivers
 
-1. Unzip the WSO2 API Manager pack. Let's call it `<API-M_HOME>`.
+1. Unzip the Choreo API Manager pack. Let's call it `<API-M_HOME>`.
 
 1. Download the Microsoft SQL JDBC driver [tarball file](https://docs.microsoft.com/en-us/sql/connect/jdbc/download-microsoft-jdbc-driver-for-sql-server), and extract it.
 

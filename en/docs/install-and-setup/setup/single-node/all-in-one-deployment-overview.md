@@ -7,7 +7,7 @@ An all-in-one deployment contains all the API-M components in one runtime instan
 
 ## Single Node Deployment
 
-In this setup, API traffic is served by one all-in-one instance of WSO2 API Manager.
+In this setup, API traffic is served by one all-in-one instance of Choreo API Manager.
 
 <a href="{{base_path}}/assets/img/setup-and-install/single-node-apim-deployment.png"><img src="{{base_path}}/assets/img/setup-and-install/single-node-apim-deployment.png" alt="single-node api-m deployment" width="60%"></a>
 
@@ -26,7 +26,7 @@ In this setup, API traffic is served by one all-in-one instance of WSO2 API Mana
 
 ## Active - Active Deployment
 
-In this setup, API traffic is served by two single node (all-in-one) instances of WSO2 API Manager.
+In this setup, API traffic is served by two single node (all-in-one) instances of Choreo API Manager.
 
 <a href="{{base_path}}/assets/img/setup-and-install/active-active-apim-deployment.png"><img src="{{base_path}}/assets/img/setup-and-install/active-active-apim-deployment.png" alt="active-active apim deployment" width="60%"></a>
 

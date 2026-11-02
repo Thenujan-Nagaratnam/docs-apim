@@ -1,6 +1,6 @@
 # Configuring a Read-Write LDAP User Store
 
-It is assumed that you have already setup your read-write LDAP user store. Follow the given steps to configure it as the primary user store in WSO2 API Manager:
+It is assumed that you have already setup your read-write LDAP user store. Follow the given steps to configure it as the primary user store in Choreo API Manager:
 
 -   [Step 1: Configure the read-write LDAP user store manager](#step-1-configure-the-read-write-ldap-user-store-manager)
 -   [Step 2: Updating the system administrator](#step-2-updating-the-system-administrator)
@@ -89,7 +89,7 @@ connection_url = "ldap://localhost:10389"
 connection_name = "uid=admin,ou=system"
 connection_password = "admin"
 ```
-Apart from above properties, WSO2 API Manager also supports advanced LDAP configurations.
+Apart from above properties, Choreo API Manager also supports advanced LDAP configurations.
 
 ---
 

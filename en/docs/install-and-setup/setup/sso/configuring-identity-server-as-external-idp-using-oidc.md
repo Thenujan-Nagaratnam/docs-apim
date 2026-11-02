@@ -1,6 +1,6 @@
 # Configuring Identity Server as External IDP using OIDC
 
-WSO2 API Manager uses the OIDC Single Sign-On feature by default. This document explains how to connect WSO2 Identity Server (or WSO2 Identity Server as a Keymanager) as a third party Identity provider to API-Manager.
+Choreo API Manager uses the OIDC Single Sign-On feature by default. This document explains how to connect WSO2 Identity Server (or WSO2 Identity Server as a Keymanager) as a third party Identity provider to API-Manager.
 
 ## prerequisites
 
@@ -8,7 +8,7 @@ WSO2 API Manager uses the OIDC Single Sign-On feature by default. This document 
 -   Download the Identity Server distribution from [https://wso2.com/identity-and-access-management/](https://wso2.com/identity-and-access-management/).
 
     !!! Tip
-        For **testing purposes** if you want to run both the WSO2 API Manager and WSO2 Identity Server on the same server, go to the `<IS_HOME>/repository/conf/deployment.toml` file and offset the port by 1 as by adding following configuration:
+        For **testing purposes** if you want to run both the Choreo API Manager and WSO2 Identity Server on the same server, go to the `<IS_HOME>/repository/conf/deployment.toml` file and offset the port by 1 as by adding following configuration:
 
         ``` toml
         [server]
@@ -93,9 +93,9 @@ WSO2 API Manager uses the OIDC Single Sign-On feature by default. This document 
 
 ## Configure the API Manager
 
-### Step - 1 Import the Identity Server Certificate to WSO2 API Manager
+### Step - 1 Import the Identity Server Certificate to Choreo API Manager
 
-Import the Keymanager certificate to the WSO2 API Manager `client-truststore.jks` using the following steps.
+Import the Keymanager certificate to the Choreo API Manager `client-truststore.jks` using the following steps.
 
 1.  Export the WSO2 IS certificate.
 

@@ -9,7 +9,7 @@
 ### Prerequisites
 
 -   Install JDK and set up the `JAVA_HOME` environment variable.
--   Download and install a service wrapper library to use for running WSO2 API Manager as a Windows service. WSO2 recommends Yet Another Java Service Wrapper ( YAJSW ) version [13.05](https://sourceforge.net/projects/yajsw/files/yajsw/yajsw-stable-13.05/yajsw-stable-13.05.zip/download) and several WSO2 products provide a default `wrapper.conf` file in their `<PRODUCT_HOME>/bin/yajsw/` directory. The instructions below describe how to set up this file.
+-   Download and install a service wrapper library to use for running Choreo API Manager as a Windows service. WSO2 recommends Yet Another Java Service Wrapper ( YAJSW ) version [13.05](https://sourceforge.net/projects/yajsw/files/yajsw/yajsw-stable-13.05/yajsw-stable-13.05.zip/download) and several WSO2 products provide a default `wrapper.conf` file in their `<PRODUCT_HOME>/bin/yajsw/` directory. The instructions below describe how to set up this file.
 
 !!! important
     Use YAJSW 13.05 for JDK 21 and JDK 25.
@@ -26,7 +26,7 @@ The configuration file used for wrapping Java Applications by YAJSW is `wrapper.
     
     **Manual Configurations in `wrapper.conf` file**
     
-    Add the following class path manually to avoid errors in the WSO2 API Manager Management Console:
+    Add the following class path manually to avoid errors in the Choreo API Manager Management Console:
     
     ``` bash
     wrapper.java.classpath.4 = ${carbon_home}/repository/components/plugins/commons-lang_2.6.0.wso2v1.jar 
@@ -168,11 +168,11 @@ The configuration file used for wrapping Java Applications by YAJSW is `wrapper.
 
 ### Setting up carbon\_home
 
-Extract WSO2 API Manager that you want to run as a Windows service, and then set the Windows environment variable `carbon_home` to the extracted product directory location.
+Extract Choreo API Manager that you want to run as a Windows service, and then set the Windows environment variable `carbon_home` to the extracted product directory location.
 
 ### Running the product in console mode
 
-You will now verify that YAJSW is configured correctly for running the WSO2 API Manager as a Windows service.
+You will now verify that YAJSW is configured correctly for running the Choreo API Manager as a Windows service.
 
 1.  Open a Windows command prompt with administrative privileges and go to the `<YAJSW_HOME>/bat/` directory. For example:
 
@@ -196,7 +196,7 @@ If the configurations are set properly for YAJSW, you will see console output si
 
 ### Working with the WSO2CARBON service
 
-To install the Carbon-based product WSO2 API Manager as a Windows service, execute the following command in a console with administrative privileges, in the `<YAJSW_HOME>/bat/` directory:
+To install the Carbon-based product Choreo API Manager as a Windows service, execute the following command in a console with administrative privileges, in the `<YAJSW_HOME>/bat/` directory:
 
 ``` java
 installService.bat

@@ -1,16 +1,16 @@
 # FAQ
 
-## About WSO2 API Manager
+## About Choreo API Manager
 
-### What is WSO2 API Manager?
+### What is Choreo API Manager?
 
-WSO2 API Manager is a complete solution for creating, publishing and managing all aspects of an API and its life cycle. For more information, see the [introduction]({{base_path}}/getting-started/overview/).
+Choreo API Manager is a complete solution for creating, publishing and managing all aspects of an API and its life cycle. For more information, see the [introduction]({{base_path}}/getting-started/overview/).
 
 ### What is the open source license of the API Manager?
 
 [Apache Software License Version 2.0](http://www.apache.org/licenses/LICENSE-2.0)
 
-### Is there commercial support available for WSO2 API Manager?
+### Is there commercial support available for Choreo API Manager?
 
 It is completely supported from evaluation to production. For more details, see [WSO2 Support](https://wso2.com/subscription/).
 
@@ -18,7 +18,7 @@ It is completely supported from evaluation to production. For more details, see 
 
 For a list of all default ports available, see [Default Ports of WSO2 Products]({{base_path}}/install-and-setup/setup/reference/default-product-ports/#api-manager).
 
-### What are the technologies used underneath WSO2 API Manager?
+### What are the technologies used underneath Choreo API Manager?
 
 The API Manager is built on top of [WSO2 Carbon](https://wso2.com/products/carbon/), an OSGi based components framework for SOA. For more details, see [API Manager components]({{base_path}}/getting-started/key-concepts/).
 
@@ -38,7 +38,7 @@ No, currently WSO2 API-M does not support [HTTP pipelining](https://en.wikipedia
 
 ## Installation and start up
 
-### What are the minimum requirements needed to run WSO2 API Manager?
+### What are the minimum requirements needed to run Choreo API Manager?
 
 For a list of system requirements, environment compatibility and required applications, see [Installation Prerequisites]({{base_path}}/install-and-setup/install/installation-prerequisites).
 
@@ -54,7 +54,7 @@ Yes, you can configure the API Manager with multiple user stores. For more detai
 
 Yes, you can extend the management console (default URL is <https://localhost:9443/carbon>) easily by writing a custom UI component and simply deploying the OSGi bundle.
 
-### I don't want some of the features that come with WSO2 API Manager. Can I remove them?
+### I don't want some of the features that come with Choreo API Manager. Can I remove them?
 
 Yes, you can do this using the **Features** menu under the **Configure** menu of the management console (default URL is <https://localhost:9443/carbon>).
 
@@ -68,7 +68,7 @@ The memory allocation settings are stored in the `<API-M_HOME>/bin/api-manager.s
 
 ### What are the different deployment patterns and clustering configurations of the API Manager?
 
-See [Deploying WSO2 API Manager]({{base_path}}/install-and-setup/setup/deployment-patterns/).
+See [Deploying Choreo API Manager]({{base_path}}/install-and-setup/setup/deployment-patterns/).
 
 ### What are the container technologies that are supported in API Manager?
 
@@ -432,7 +432,7 @@ The Gateway Failures UI error occurs when the `service_url`, `username`, `passwo
 
 ### How can I capture the state of a system?
 
-At the time of an error, you can use a tool called Carbon Dump (`carbondump.sh`) to collect all the necessary data (i.e., heap and thread dumps) from a running WSO2 API Manager instance in order to carryout a head dump and thread stack analysis. For more information on using this tool, see [Capturing the state of the system]({{base_path}}/reference/troubleshooting/admin-troubleshooting-in-production-environments/#capturing-the-state-of-the-system) in the Administration guide.
+At the time of an error, you can use a tool called Carbon Dump (`carbondump.sh`) to collect all the necessary data (i.e., heap and thread dumps) from a running Choreo API Manager instance in order to carryout a head dump and thread stack analysis. For more information on using this tool, see [Capturing the state of the system]({{base_path}}/reference/troubleshooting/admin-troubleshooting-in-production-environments/#capturing-the-state-of-the-system) in the Administration guide.
 
 ### How can I clean up the REG\_LOG table?
 

@@ -10,7 +10,7 @@ The following is a sample of how to customize the login page for SAML2 SSO.
 
 ### Customizing the login page for SAML SSO service providers
 
-Usually WSO2 API Manager displays a default login page for all the SAML SSO service providers that send authentication requests to it. The following steps indicate how to change the default login page into a customized one.
+Usually Choreo API Manager displays a default login page for all the SAML SSO service providers that send authentication requests to it. The following steps indicate how to change the default login page into a customized one.
 
 #### Registering the two service providers in the Identity Server
 
@@ -171,13 +171,13 @@ Follow the steps below to customize them.
 
 3. Customize those copied files with your content.
     
-    For example, if you want to customize the header, footer and title sections of the login and signup pages of WSO2 API Manager, change or edit the **headerTitle**, **pageTitle** and **footerText** in the following lines in `header.jsp` file with your content. If you are doing this, please make sure to add the `product-title.jsp` file to the extensions folder along with the `header.jsp` file.
+    For example, if you want to customize the header, footer and title sections of the login and signup pages of Choreo API Manager, change or edit the **headerTitle**, **pageTitle** and **footerText** in the following lines in `header.jsp` file with your content. If you are doing this, please make sure to add the `product-title.jsp` file to the extensions folder along with the `header.jsp` file.
 
     === "Example"
         ```
             String headerTitle = "API Manager";
-            String pageTitle = "WSO2 API Manager";
-            String footerText = "WSO2 API Manager";
+            String pageTitle = "Choreo API Manager";
+            String footerText = "Choreo API Manager";
             String faviconSrc = "libs/theme/assets/images/favicon.ico";
             String logoSrc = null;
             String logoHeight = "50";

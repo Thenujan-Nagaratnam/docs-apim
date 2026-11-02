@@ -1,6 +1,6 @@
 # Overview
 
-WSO2 API Manager is a comprehensive, fully open-source API management platform that provides complete API lifecycle management with enterprise-grade security, advanced gateway capabilities, and AI-powered features. It enables organizations to design, secure, publish, and analyze APIs while providing developers with a rich marketplace experience.
+Choreo API Manager is a comprehensive, fully open-source API management platform that provides complete API lifecycle management with enterprise-grade security, advanced gateway capabilities, and AI-powered features. It enables organizations to design, secure, publish, and analyze APIs while providing developers with a rich marketplace experience.
 
 ## Core Capabilities
 <hr style="border: 0; border-top: 1px solid #ccc; margin-top: -10px; margin-bottom: 20px;">

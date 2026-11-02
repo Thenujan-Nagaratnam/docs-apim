@@ -1,6 +1,6 @@
 # Azure AI Foundry
 
-Azure AI Foundry is a **default AI Service Provider** in WSO2 API Manager which has **Multi Model Provider** support that allows you to manage multiple AI models from various providers. This guide explains how to configure Azure AI Foundry by adding model families (providers) and their associated models within the API Manager. For more information about Azure AI Foundry, see the [Azure AI Foundry Documentation](https://learn.microsoft.com/azure/ai-studio/).
+Azure AI Foundry is a **default AI Service Provider** in Choreo API Manager which has **Multi Model Provider** support that allows you to manage multiple AI models from various providers. This guide explains how to configure Azure AI Foundry by adding model families (providers) and their associated models within the API Manager. For more information about Azure AI Foundry, see the [Azure AI Foundry Documentation](https://learn.microsoft.com/azure/ai-studio/).
 
 ## Configuring Azure AI Foundry
 
@@ -99,7 +99,7 @@ The default authentication method uses an Azure AI Foundry API key. Obtain an AP
 ### Azure Workload Identity (UMI)
 
 !!! note
-    From version 4.6.0 onwards (update level 30 for wso2am-4.6.0 and 31 for wso2am-acp-4.6.0, WSO2 API Manager supports **Azure Workload Identity (UMI)** authentication for AKS deployments.
+    From version 4.6.0 onwards (update level 30 for wso2am-4.6.0 and 31 for wso2am-acp-4.6.0, Choreo API Manager supports **Azure Workload Identity (UMI)** authentication for AKS deployments.
 
 Instead of an API key, you can authenticate using **Azure Workload Identity** with a **User-assigned Managed Identity (UMI)**, removing the need to manage and rotate API key secrets.
 
@@ -187,7 +187,7 @@ For Azure-side setup details, see the Microsoft documentation on [Azure Workload
     ```
 
 ??? example "Click to see Helm configuration example"
-    If you deploy WSO2 API Manager with Helm, make sure your `values.yaml` includes the Kubernetes service account name associated with the managed identity and the workload identity pod label:
+    If you deploy Choreo API Manager with Helm, make sure your `values.yaml` includes the Kubernetes service account name associated with the managed identity and the workload identity pod label:
 
     ```yaml
     azure:

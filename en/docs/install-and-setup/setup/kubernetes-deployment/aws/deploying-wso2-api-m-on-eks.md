@@ -1,20 +1,20 @@
-# Deploying WSO2 API Manager on AWS EKS
+# Deploying Choreo API Manager on AWS EKS
 
-This guide provides a step-by-step approach to deploying WSO2 API Manager on Amazon Elastic Kubernetes Service (EKS). This deployment follows the standard WSO2 Kubernetes architecture, extended to use AWS-specific services such as Amazon RDS/Aurora for databases and Application Load Balancer (ALB) for ingress.
+This guide provides a step-by-step approach to deploying Choreo API Manager on Amazon Elastic Kubernetes Service (EKS). This deployment follows the standard WSO2 Kubernetes architecture, extended to use AWS-specific services such as Amazon RDS/Aurora for databases and Application Load Balancer (ALB) for ingress.
 
 !!! info
-    This deployment aligns with the standard deployment models described in [WSO2 API Manager Deployment Patterns]({{base_path}}/install-and-setup/setup/kubernetes-deployment/kubernetes/kubernetes-overview/#deployment-patterns) and [API-M Deployment with All-in-One HA Setup]({{base_path}}/install-and-setup/setup/kubernetes-deployment/kubernetes/am-pattern-1-all-in-one-ha/).
+    This deployment aligns with the standard deployment models described in [Choreo API Manager Deployment Patterns]({{base_path}}/install-and-setup/setup/kubernetes-deployment/kubernetes/kubernetes-overview/#deployment-patterns) and [API-M Deployment with All-in-One HA Setup]({{base_path}}/install-and-setup/setup/kubernetes-deployment/kubernetes/am-pattern-1-all-in-one-ha/).
 
 ## Contents
 
-- [Deploying WSO2 API Manager on AWS EKS](#deploying-choreo-api-manager-on-aws-eks)
+- [Deploying Choreo API Manager on AWS EKS](#deploying-choreo-api-manager-on-aws-eks)
   - [Contents](#contents)
   - [Prerequisites](#prerequisites)
     - [AWS Requirements](#aws-requirements)
     - [WSO2 Requirements](#choreo-requirements)
   - [Architecture Overview](#architecture-overview)
     - [AWS Deployment Architecture](#aws-deployment-architecture)
-    - [WSO2 API Manager Deployment Architecture](#choreo-api-manager-deployment-architecture)
+    - [Choreo API Manager Deployment Architecture](#choreo-api-manager-deployment-architecture)
   - [Step 1: Create and Prepare the EKS Cluster](#step-1-create-and-prepare-the-eks-cluster)
   - [Step 2: Configure the Databases](#step-2-configure-the-databases)
     - [Create Database Instances](#create-database-instances)
@@ -46,7 +46,7 @@ This guide provides a step-by-step approach to deploying WSO2 API Manager on Ama
 
 ## Prerequisites
 
-Before deploying WSO2 API Manager on AWS EKS, ensure you have the following prerequisites in place:
+Before deploying Choreo API Manager on AWS EKS, ensure you have the following prerequisites in place:
 
 ### AWS Requirements
 
@@ -60,7 +60,7 @@ Before deploying WSO2 API Manager on AWS EKS, ensure you have the following prer
 
 ### WSO2 Requirements
 
-- Access to WSO2 API Manager (APIM) Docker images
+- Access to Choreo API Manager (APIM) Docker images
 - Kubernetes deployment artifacts (Helm charts or YAML manifests from the WSO2 docs repository)
 - Knowledge of:
     - API-M database schemas
@@ -81,9 +81,9 @@ This deployment follows the standard WSO2 Kubernetes architecture, extended to u
 
 <a href="{{base_path}}/assets/img/setup-and-install/aws-eks-deployment-architecture.png"><img src="{{base_path}}/assets/img/setup-and-install/aws-eks-deployment-architecture.png" alt="AWS deployment architecture overview" width="80%"></a>
 
-### WSO2 API Manager Deployment Architecture
+### Choreo API Manager Deployment Architecture
 
-<a href="{{base_path}}/assets/img/setup-and-install/active-active-apim-deployment.png"><img src="{{base_path}}/assets/img/setup-and-install/active-active-apim-deployment.png" alt="WSO2 API Manager deployment architecture" width="80%"></a>
+<a href="{{base_path}}/assets/img/setup-and-install/active-active-apim-deployment.png"><img src="{{base_path}}/assets/img/setup-and-install/active-active-apim-deployment.png" alt="Choreo API Manager deployment architecture" width="80%"></a>
 
 ## Step 1: Create and Prepare the EKS Cluster
 
@@ -111,7 +111,7 @@ eksctl create cluster \
 
 ## Step 2: Configure the Databases
 
-WSO2 API Manager requires external databases to store API metadata, user data, and other configurations. Navigate to Amazon Aurora or Amazon RDS to create your preferred database instance.
+Choreo API Manager requires external databases to store API metadata, user data, and other configurations. Navigate to Amazon Aurora or Amazon RDS to create your preferred database instance.
 
 !!! note
     WSO2 APIM supports MySQL, Microsoft SQL Server, PostgreSQL, Oracle, and DB2. This guide uses MySQL for simplicity.
@@ -328,7 +328,7 @@ wso2:
 
 ### Deploy the Helm Chart
 
-Deploy WSO2 API Manager using Helm:
+Deploy Choreo API Manager using Helm:
 
 ```bash
 kubectl create namespace wso2

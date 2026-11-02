@@ -1,9 +1,9 @@
-# Deploying WSO2 API Manager on Kubernetes
+# Deploying Choreo API Manager on Kubernetes
 
-WSO2 API Manager (WSO2 API-M) can be deployed on Kubernetes using Helm charts, making it easy to manage, scale, and maintain in cloud-native environments.
+Choreo API Manager (WSO2 API-M) can be deployed on Kubernetes using Helm charts, making it easy to manage, scale, and maintain in cloud-native environments.
 
 !!! tip "Just want to try it out?"
-    Follow the [Quick Start Guide](kubernetes-quick-start.md) to get WSO2 API Manager running on Kubernetes in minutes with zero configuration.
+    Follow the [Quick Start Guide](kubernetes-quick-start.md) to get Choreo API Manager running on Kubernetes in minutes with zero configuration.
 
 ## Deployment Patterns
 

@@ -1,6 +1,6 @@
 # Configuring Transport Level Security
 
-Given below are the various transport-level security configurations that are required for WSO2 API Manager. See the following topics for instructions.
+Given below are the various transport-level security configurations that are required for Choreo API Manager. See the following topics for instructions.
 
 -   [Disabling weak ciphers](#disabling-weak-ciphers)
 -   [Changing the server name in HTTP response headers](#changing-the-server-name-in-http-response-headers)
@@ -173,4 +173,4 @@ ResponseHeaderFilter com.sample.tomcat.filter.ResponseHeaderFilter Content-Secur
 
 ## What's Next?
 
-See the [Security Guidelines for Production Deployment]({{base_path}}/install-and-setup/setup/deployment-best-practices/security-guidelines-for-production-deployment) for the full list of security-related recommendations for WSO2 API Manager.
+See the [Security Guidelines for Production Deployment]({{base_path}}/install-and-setup/setup/deployment-best-practices/security-guidelines-for-production-deployment) for the full list of security-related recommendations for Choreo API Manager.

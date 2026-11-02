@@ -30,7 +30,7 @@ The steps of the above diagram are explained below:
 
 **Step \[3\]** :
 
--   The enterprise application (SP) wants to access an OAuth2 protected API resource through WSO2 API Manager.
+-   The enterprise application (SP) wants to access an OAuth2 protected API resource through Choreo API Manager.
 -   The application makes a request to the API Manager to exchange the SAML2 bearer token for an OAuth2.0 access token.
 -   The API Manager validates the assertion and returns the access token.
 
@@ -54,7 +54,7 @@ A sequence diagram explaining the above flow would be as follows:
     [apim.key_manager]
     configuration.ServerURL = "<key-manager-server-url>"
     ```
-    -   A valid SAML2 assertion. For instructions on how to configure WSO2 API Manager with SAML2, see [Configuring API Manager for SSO]({{base_path}}/reference/customize-product/extending-api-manager/saml2-sso/configuring-single-sign-on-with-saml2/)
+    -   A valid SAML2 assertion. For instructions on how to configure Choreo API Manager with SAML2, see [Configuring API Manager for SSO]({{base_path}}/reference/customize-product/extending-api-manager/saml2-sso/configuring-single-sign-on-with-saml2/)
 
 
 In this example, **WSO2 Identity Server 5.7.0** is used as the IdP to get a SAML token and the API Manager is used as the OAuth server.

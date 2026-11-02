@@ -6,7 +6,7 @@ The following topics list the APIs exposed from the API Publisher, Developer Por
 <table>
   <tr>
     <td nowrap="true"><a href="{{base_path}}/reference/product-apis/publisher-apis/publisher-v4/publisher-v4/">WSO2 Publisher API v4</a></td>
-    <td rowspan="3" class="md-typeset__td"><b>WSO2 recommends that you use the latest REST APIs</b> as it is up to date and has support for the latest WSO2 API Manager features.
+    <td rowspan="3" class="md-typeset__td"><b>WSO2 recommends that you use the latest REST APIs</b> as it is up to date and has support for the latest Choreo API Manager features.
     </td>
   </tr>
   <tr>
@@ -33,13 +33,13 @@ The following topics list the APIs exposed from the API Publisher, Developer Por
 
 ## Quick Start
 
-Following Postman collection provides quick start guide for WSO2 API Manager REST APIs. It can be used to,
+Following Postman collection provides quick start guide for Choreo API Manager REST APIs. It can be used to,
  
  * Create, publish, subscribe and invoke a sample REST API
  * Create, subscribe and invoke a sample API Product 
 
 <a href="../../../assets/attachments/reference/quick-start-postman-collection.json"
-download="WSO2 API Manager 4.7.0 Quick Start.postman_collection.json"
+download="Choreo API Manager 4.7.0 Quick Start.postman_collection.json"
 style="display: inline-block; padding: 10px 15px; color: white; background-color: #ef5b25; text-align: center; text-decoration: none; border-radius: 5px;font-weight: bold;">
 Download Postman Collection
 </a>

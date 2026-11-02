@@ -1,6 +1,6 @@
 # Architecture and Key Components
 
-The diagram below is a high-level snapshot of WSO2 API Manager and the various components that it can work together with. 
+The diagram below is a high-level snapshot of Choreo API Manager and the various components that it can work together with. 
 
 [![Basic Architecture]({{base_path}}/assets/img/get_started/architecture/apim-architecture-final.png)]({{base_path}}/assets/img/get_started/architecture/apim-architecture-final.png)
 
@@ -26,7 +26,7 @@ The Developer Portal is a state-of-the-art web interface that allows API publish
 
 [![Service Catalog]({{base_path}}/assets/img/get_started/architecture/service-catalog.png)]({{base_path}}/assets/img/get_started/architecture/service-catalog.png)
 
-WSO2 API Control Plane includes a Service Catalog where developers can register their services in a RESTful manner. Service Catalog is one of the main attributes that enable the API-first Integration in WSO2 API Manager. Through the Service Catalog, integration services are made discoverable to the API Management layer so that API proxies can directly be created using them. 
+WSO2 API Control Plane includes a Service Catalog where developers can register their services in a RESTful manner. Service Catalog is one of the main attributes that enable the API-first Integration in Choreo API Manager. Through the Service Catalog, integration services are made discoverable to the API Management layer so that API proxies can directly be created using them. 
 
 These integration services can be created using WSO2 Integration Studio and a variety of other platforms. For an Integration Studio user, the service registration happens automatically when exporting the project as a composite application (CApp).
 
@@ -56,7 +56,7 @@ The Data Plane is where the created API is exposed to the public consumers and a
 
 [![Classic Gateway]({{base_path}}/assets/img/learn/gateway-overview.png)]({{base_path}}/assets/img/learn/gateway-overview.png)
 
-WSO2 Classic Gateway acts as the entry point for an API request made to an API managed by WSO2 API Manager.
+WSO2 Classic Gateway acts as the entry point for an API request made to an API managed by Choreo API Manager.
 
 The Classic Gateway does the JWT token validation by validating the signature, issuer, expiry time, and subscription. The subscription is validated using the in-memory map. This in-memory map includes API-related information, application-related information, subscription-related information, etc., and is updated each time an artifact (API/application) is updated.
 
@@ -86,7 +86,7 @@ For more information, see [Working with Throttling]({{base_path}}/manage-apis/de
 
 ## Tooling
 
-There are multiple developer-friendly tools that can be used to help you work with WSO2 API Manager.
+There are multiple developer-friendly tools that can be used to help you work with Choreo API Manager.
 
 #### API Controller
 

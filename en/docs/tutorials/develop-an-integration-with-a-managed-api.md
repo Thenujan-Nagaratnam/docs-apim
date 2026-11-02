@@ -1,6 +1,6 @@
 # Develop an Integration From a Managed API
 
-The top down approach of API first integration provides the capability for API developers to start creating a managed REST API first in WSO2 API Manager. Then the integration developer can use the same API in the WSO2 Integration Studio to develop the integration later on and expose it to WSO2 API Manager. Thereafter, the API consumers can discover the API from the marketplace, subscribe to it, and use it for application development.
+The top down approach of API first integration provides the capability for API developers to start creating a managed REST API first in Choreo API Manager. Then the integration developer can use the same API in the WSO2 Integration Studio to develop the integration later on and expose it to Choreo API Manager. Thereafter, the API consumers can discover the API from the marketplace, subscribe to it, and use it for application development.
 
 The following stakeholders will be involved in implementing this process:
 
@@ -21,7 +21,7 @@ Let's get started!
 
 ## Step 1 - Create an API
 
-Let’s create an API in WSO2 API Manager.
+Let’s create an API in Choreo API Manager.
 
 1. Sign in to the API Publisher portal. 
  
@@ -137,11 +137,11 @@ Let’s start implementing the integration for the created `Healthcare` REST API
 
      3.	Enter the credentials of the API Manager user and API Manager host URl. 
 	 
-	     For this tutorial let's use the WSO2 API Manager admin credentials.
+	     For this tutorial let's use the Choreo API Manager admin credentials.
          
    		!!! note
-	        - WSO2 API Manager has introduced a new role named `Internal/integration_dev` for this particular task, which can be assigned to the integration developer who will be using the Integration Studio to carryout this task. 
-			- You can create a new user and assign the `Internal/integration_dev` role to the user via the carbon console in WSO2 API Manager.
+	        - Choreo API Manager has introduced a new role named `Internal/integration_dev` for this particular task, which can be assigned to the integration developer who will be using the Integration Studio to carryout this task. 
+			- You can create a new user and assign the `Internal/integration_dev` role to the user via the carbon console in Choreo API Manager.
 
          <table>
 		 <tr>
@@ -172,7 +172,7 @@ Let’s start implementing the integration for the created `Healthcare` REST API
 
 	5.	Click **HealthcareAPI** and click **Finish**. 
 	
-		 This pulls the Swagger/OpenAPI definition file that corresponds to the API that was created in WSO2 API Manager.
+		 This pulls the Swagger/OpenAPI definition file that corresponds to the API that was created in Choreo API Manager.
 
 8. Implement the integration solution. 
    
@@ -355,7 +355,7 @@ Deploy the packaged artifacts in the embedded Micro Integrator:
 
 Now let’s add the developed backend service to the API.
 
-1.	Sign in to the Publisher in WSO2 API Manager.
+1.	Sign in to the Publisher in Choreo API Manager.
 
 	 ```https://localhost:9443/publisher```
 

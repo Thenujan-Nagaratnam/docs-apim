@@ -1,6 +1,6 @@
 # Create and Publish a WebSocket API
 
-This tutorial will guide you to implement a WebSocket based chat application using the WSO2 API Manager.
+This tutorial will guide you to implement a WebSocket based chat application using the Choreo API Manager.
 Follow the instructions in this tutorial to design and publish API via a WebSocket backend, and thereafter 
 invoke the [WebSocket API]({{base_path}}/manage-apis/design/create-api/create-streaming-api/create-a-websocket-streaming-api) using the **wscat** WebSocket client.
 

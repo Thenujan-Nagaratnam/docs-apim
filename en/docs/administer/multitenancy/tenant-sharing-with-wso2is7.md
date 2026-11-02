@@ -1,4 +1,4 @@
-# Tenant Sharing between WSO2 API Manager and WSO2 Identity Server 7.x
+# Tenant Sharing between Choreo API Manager and WSO2 Identity Server 7.x
 
 When migrating to WSO2 Identity Server 7.x versions (WSO2 IS 7.x), users may notice that tenant synchronization via a shared database is no longer supported. To avoid disrupting the user experience due to this change, this feature was introduced. This mode is disabled by default and must be explicitly enabled through a configuration.
 Tenant sharing can be configured in either direction: from API Manager to Identity Server or from Identity Server to API Manager
@@ -8,13 +8,13 @@ Tenant sharing can be configured in either direction: from API Manager to Identi
 
 ## Setting up Configuration for Mutual SSL
 
-By default, authentication between WSO2 API Manager and WSO2 Identity Server 7.x is performed via Mutual SSL. Therefore, it is necessary to configure a certificate that is trusted by both components during deployment.
+By default, authentication between Choreo API Manager and WSO2 Identity Server 7.x is performed via Mutual SSL. Therefore, it is necessary to configure a certificate that is trusted by both components during deployment.
 
 **1\.  Exchange and import certificates**
 
-   *   Import the public certificate of WSO2 IS 7.x into the truststore of WSO2 API Manager.
+   *   Import the public certificate of WSO2 IS 7.x into the truststore of Choreo API Manager.
 
-   *   Import the public certificate of WSO2 API Manager into the truststore of WSO2 IS 7.x.
+   *   Import the public certificate of Choreo API Manager into the truststore of WSO2 IS 7.x.
 
    *   For detailed instructions, refer to the [Importing certificates to the truststore]({{base_path}}/install-and-setup/setup/security/configuring-keystores/keystore-basics/creating-new-keystores/#step-3-importing-certificates-to-the-truststore) guide.
 
@@ -30,7 +30,7 @@ log_client_cert_info = true # optional
 
 **3\. Configure Mutual SSL for accessing REST APIs** 
 
-Since by default the Key Manager use case in WSO2 API Manager communicates with WSO2 IS 7.x REST APIs over Mutual SSL using the `WSO2-Identity-User` header, add the following configuration to `<Product-Home>/repository/conf/deployment.toml` of WSO2 IS 7.x.
+Since by default the Key Manager use case in Choreo API Manager communicates with WSO2 IS 7.x REST APIs over Mutual SSL using the `WSO2-Identity-User` header, add the following configuration to `<Product-Home>/repository/conf/deployment.toml` of WSO2 IS 7.x.
 
 When configuring WSO2 IS 7.x as a Key Manager in the API Manager Admin Portal with Mutual SSL authentication, you must provide a username that is listed under the `allowed_username` field here.
 
@@ -50,7 +50,7 @@ allowed_username = ["*"]
 
     You could use `openssl x509 -noout -in <cert_file> -issuer -fingerprint -sha256` to get certificate information
 
-## Tenant Synchronization from WSO2 IS 7.x to WSO2 API Manager
+## Tenant Synchronization from WSO2 IS 7.x to Choreo API Manager
 
 !!! note 
     Starting from WSO2 Identity Server 7.2.0, it is possible to create tenant domains without a mandatory dot extension (e.g., abc instead of abc.com). If you intend to support tenant domains in this format, please add the following configuration to the `<Product-Home>/repository/conf/deployment.toml` file of API Manager to avoid errors during tenant synchronization: : 
@@ -76,7 +76,7 @@ password = "<password>”
 !!! note
     The user in API Manager, whose credentials are provided above, must have the modify/tenant permission of the super admin.
 
-## Tenant Synchronization from WSO2 API Manager to WSO2 IS 7.x
+## Tenant Synchronization from Choreo API Manager to WSO2 IS 7.x
 
 To enable tenant sharing from API Manager to WSO2 IS 7.x, add the following configuration to the `<Product-Home>/repository/conf/deployment.toml` file in API Manager.
 This setup ensures that whenever a new tenant is created in API Manager, the same tenant will automatically be created in WSO2 IS 7.x. The same behavior applies to tenant updates, activations, and deactivations.

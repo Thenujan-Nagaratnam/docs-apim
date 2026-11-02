@@ -1,6 +1,6 @@
 # Kerberos OAuth2 Grant
 
-Kerberos is a security protocol that has support built into various operating systems and open-source distributions (e.g.,  Ubuntu, Windows, RedHat, Open Solaris, etc.). In addition, a majority of browsers support some Kerberos functions as well. As WSO2 API Manager uses the OAuth 2.0 protocol, the Kerberos OAuth2 grant type allows organizations to exchange a Kerberos ticket for an OAuth 2.0 token. Thereby allowing organizations to reuse their existing Kerberos infrastructure, while easier adopting OAuth 2.0 within these organizations.
+Kerberos is a security protocol that has support built into various operating systems and open-source distributions (e.g.,  Ubuntu, Windows, RedHat, Open Solaris, etc.). In addition, a majority of browsers support some Kerberos functions as well. As Choreo API Manager uses the OAuth 2.0 protocol, the Kerberos OAuth2 grant type allows organizations to exchange a Kerberos ticket for an OAuth 2.0 token. Thereby allowing organizations to reuse their existing Kerberos infrastructure, while easier adopting OAuth 2.0 within these organizations.
 
 ## Kerberos OAuth2 grant flow
 
@@ -88,7 +88,7 @@ The following section describes the flow involved in exchanging a Kerberos ticke
 
 Follow the instructions below to configure Kerberos Grant using the Identity Server as the Key Manager pack:
 
-1.  Download the Identity Server as the Key Manager pack from the WSO2 API Manager product page.
+1.  Download the Identity Server as the Key Manager pack from the Choreo API Manager product page.
 
     1. Navigate to [https://wso2.com/api-management/](https://wso2.com/api-management/).
 

@@ -1,6 +1,6 @@
 # Creating New Keystores
 
-WSO2 API Manager is shipped with a default keystore named **wso2carbon.jks** , which is stored in the `<API-M_HOME>/repository/resources/security` directory. This keystore comes with a private/public key pair that is used for some purposes, such as communicating over SSL. You can either use one new keystore for all purposes, or you can create multiple keystores for each purpose.
+Choreo API Manager is shipped with a default keystore named **wso2carbon.jks** , which is stored in the `<API-M_HOME>/repository/resources/security` directory. This keystore comes with a private/public key pair that is used for some purposes, such as communicating over SSL. You can either use one new keystore for all purposes, or you can create multiple keystores for each purpose.
 
 Let's get started with creating new keystores.
 
@@ -10,7 +10,7 @@ Be sure to go through the [Recommendations for setting up keystores]({{base_path
 
 ## Creating a new keystore
 
-There are two ways to create keystores for WSO2 API Manager. You can either generate a keystore using an already existing public key certificate (CA-signed), or you can create the public key certificate at the time of generating the keystore. See the instructions given below.
+There are two ways to create keystores for Choreo API Manager. You can either generate a keystore using an already existing public key certificate (CA-signed), or you can create the public key certificate at the time of generating the keystore. See the instructions given below.
 
 !!! note
     Wildcard certificates are supported to match **any single domain component name only**. Component fragments not being validated is a limitation. For example, `name.a.com` is matched with `*.a.com` but not with `n*.a.com`.
@@ -196,7 +196,7 @@ Follow the steps given below to import the same CA-signed public key certificate
 
     Now, you have an SSL certificate stored in a Java keystore and a public key added to the `client-truststore.jks` file. Note that both these files should be in the `<API-M_HOME>/repository/resources/security/` directory. You can now replace the default wso2carbon.jks keystore in your product with the newly created keystore by updating the configuration. 
 
-For information on the concepts of keystores and about how keystores are used in WSO2 API Manager, see [About Keystores and Truststores]({{base_path}}/install-and-setup/setup/security/configuring-keystores/keystore-basics/about-keystores-and-truststores).
+For information on the concepts of keystores and about how keystores are used in Choreo API Manager, see [About Keystores and Truststores]({{base_path}}/install-and-setup/setup/security/configuring-keystores/keystore-basics/about-keystores-and-truststores).
 
 ## What's next?
 

@@ -2,7 +2,7 @@
 
 The new configuration model based on the toml format is introduced from API Manager 3.0.0 onwards. In older versions of the product, users had to modify different configuration files depending on the components related to the specific feature they were configuring. With this update, all configuration files have been merged to make configurations easier. Therefore, the `<API-M_HOME>/repository/conf/deployment.toml` file is the single source used to configure and tune the various features in API Manager.
 
-This document describes all the configuration parameters that are used in WSO2 API Manager. 
+This document describes all the configuration parameters that are used in Choreo API Manager. 
 
 ## Instructions for use
 
@@ -8162,7 +8162,7 @@ delay = "60"</code></pre>
                 <div class="superfences-content">
                     <div class="mb-config-example">
 <pre><code class="toml">[multi_tenancy.cloud_services]
-name = "WSO2 API Manager"
+name = "Choreo API Manager"
 default = true
 key = "AM"
 label = "API Manager"
@@ -16714,7 +16714,7 @@ key_password = "wso2carbon"</code></pre>
                             <code>[custom_keystore.APIKeyKeyStore]</code>
                             
                             <p>
-                                This includes configuration for custom Keystores in WSO2 API Manager 
+                                This includes configuration for custom Keystores in Choreo API Manager 
                             </p>
                         </div>
                         <div class="params-wrap">
@@ -17854,7 +17854,7 @@ queue_capacity = 50</code></pre>
                             <code>[synapse_artifact_generator_pool]</code>
                             
                             <p>
-                                This configuration is available from WSO2 API Manager (API-M) 4.0 - update level 368 onwards. Defines the settings for the dedicated thread pool used for parallel synapse artifact generation. Proper tuning of these parameters is recommended based on the Control Plane server's hardware (CPU cores, memory) and the expected load (number of APIs, artifact size).
+                                This configuration is available from Choreo API Manager (API-M) 4.0 - update level 368 onwards. Defines the settings for the dedicated thread pool used for parallel synapse artifact generation. Proper tuning of these parameters is recommended based on the Control Plane server's hardware (CPU cores, memory) and the expected load (number of APIs, artifact size).
                             </p>
                         </div>
                         <div class="params-wrap">
@@ -18087,7 +18087,7 @@ retry_max_attempts = 2
                             <code>[apim.aws_lambda]</code>
                             
                             <p>
-                                Configures the AWS Lambda backend integration for WSO2 API Manager.
+                                Configures the AWS Lambda backend integration for Choreo API Manager.
                             </p>
                         </div>
                         <div class="params-wrap">
@@ -19168,7 +19168,7 @@ disable_account_confirmation_validation_handler = false</code></pre>
                             <code>[authentication_policy]</code>
                             
                             <p>
-                                Defines the authentication policy settings for WSO2 API Manager.
+                                Defines the authentication policy settings for Choreo API Manager.
                             </p>
                         </div>
                         <div class="params-wrap">

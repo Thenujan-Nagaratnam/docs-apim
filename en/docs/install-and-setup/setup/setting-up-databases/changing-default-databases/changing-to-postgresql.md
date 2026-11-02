@@ -1,6 +1,6 @@
 # Changing to PostgreSQL
 
-By default, WSO2 API Manager uses the embedded H2 database as the database for storing user management and registry data. Given below are the  instructions you need to follow in order to use PostgreSQL for this purpose.
+By default, Choreo API Manager uses the embedded H2 database as the database for storing user management and registry data. Given below are the  instructions you need to follow in order to use PostgreSQL for this purpose.
 
 ## Setting up PostgreSQL
 
@@ -47,7 +47,7 @@ Follow the  instructions below to set up the PostgreSQL database and users.
 
 ### Setting up the drivers
 
-1. Unzip the WSO2 API Manager pack. Let's refer to it as `<API-M_HOME>`.
+1. Unzip the Choreo API Manager pack. Let's refer to it as `<API-M_HOME>`.
 
 1. Download the [PostgreSQL JDBC driver](https://jdbc.postgresql.org/download/).
 

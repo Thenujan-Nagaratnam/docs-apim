@@ -2,7 +2,7 @@
 
 When onboarding a custom AI service provider to API Manager, you have the option to either use the built-in <a href='https://github.com/wso2/carbon-apimgt/blob/master/components/apimgt/org.wso2.carbon.apimgt.api/src/main/java/org/wso2/carbon/apimgt/api/DefaultLLMProviderService.java'>`default`</a> connector or write your own custom connector.
 
-This guide provides step-by-step instructions for creating and deploying a custom AI service provider connector in WSO2 API Manager.
+This guide provides step-by-step instructions for creating and deploying a custom AI service provider connector in Choreo API Manager.
 
 ## Step 1 - AI Service Provider Connector Bundle Creation
 

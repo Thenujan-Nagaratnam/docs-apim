@@ -6,7 +6,7 @@ By default, the audit logs that get created when running WSO2 API-M are stored i
 
 ## Configuring Audit Logs
 
-Audit logs are enabled by default in WSO2 API Manager (WSO2 API-M) via the following configurations, which are in the `<API-M-HOME>/repository/conf/log4j2.properties` file. 
+Audit logs are enabled by default in Choreo API Manager (WSO2 API-M) via the following configurations, which are in the `<API-M-HOME>/repository/conf/log4j2.properties` file. 
 
 ``` 
 appender.AUDIT_LOGFILE.type = RollingFile

@@ -1,6 +1,6 @@
 # Changing to MySQL
 
-By default, WSO2 API Manager uses the embedded H2 database as the database for storing user management and registry data. Given below are the  instructions you need to follow in order to use MySQL for this purpose.
+By default, Choreo API Manager uses the embedded H2 database as the database for storing user management and registry data. Given below are the  instructions you need to follow in order to use MySQL for this purpose.
 
 !!! info
     The  instructions involved in installing and configuring the databases are the same irrespective of whether you are using a single node (standalone) deployment, an active-active deployment, or a distributed deployment.
@@ -47,7 +47,7 @@ Follow the  instructions below to set up a MySQL database:
 1.  In the MySQL command prompt, create the database using a **case-sensitive collation**.
 
     !!! important "Case-Sensitive Collation Requirement"
-        WSO2 API Manager **requires** a case-sensitive database collation. The default collation in MySQL 8.0+ is `utf8mb4_0900_ai_ci`, which is **case insensitive** and **must not** be used. Using a case-insensitive collation can lead to data integrity issues.
+        Choreo API Manager **requires** a case-sensitive database collation. The default collation in MySQL 8.0+ is `utf8mb4_0900_ai_ci`, which is **case insensitive** and **must not** be used. Using a case-insensitive collation can lead to data integrity issues.
 
     For **fresh setups**, it is mandatory to use a **case-sensitive collation** such as `utf8mb4_bin` or `latin1_bin`:
 
@@ -56,7 +56,7 @@ Follow the  instructions below to set up a MySQL database:
     ```
 
     !!! tip "UTF-8 Support"
-        WSO2 API Manager supports UTF-8 with MySQL. If you require full Unicode support (e.g., for multilingual API names, descriptions, or user data), use the `utf8mb4` character set with a case-sensitive collation such as `utf8mb4_bin` as shown above.
+        Choreo API Manager supports UTF-8 with MySQL. If you require full Unicode support (e.g., for multilingual API names, descriptions, or user data), use the `utf8mb4` character set with a case-sensitive collation such as `utf8mb4_bin` as shown above.
     
 
 1.  Provide authorization to the user that you use to access the databases. 
@@ -103,7 +103,7 @@ Follow the  instructions below to set up a MySQL database:
 
 ### Setting up the drivers
 
-1. Unzip the WSO2 API Manager pack. Let's refer to it as `<API-M_HOME>`.
+1. Unzip the Choreo API Manager pack. Let's refer to it as `<API-M_HOME>`.
 
 2. Download the MySQL Java Connector from [MySQL Connector/J (Archived Versions)](https://downloads.mysql.com/archives/c-j/), and extract it.
 

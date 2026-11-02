@@ -1,6 +1,6 @@
 # Azure Content Safety Content Moderation Guardrail
 
-The **Azure Content Safety Content Moderation Guardrail** is a custom Synapse mediator for the **WSO2 API Manager Classic Gateway**, to perform content moderation on both incoming AI API requests and GenAI responses using the **Azure Content Safety Service**.
+The **Azure Content Safety Content Moderation Guardrail** is a custom Synapse mediator for the **Choreo API Manager Classic Gateway**, to perform content moderation on both incoming AI API requests and GenAI responses using the **Azure Content Safety Service**.
 
 This policy improves AI API safety by inspecting incoming prompts and AI-generated responses for harmful or disallowed material, and enforcing predefined severity thresholds per content category.
 
@@ -16,7 +16,7 @@ This policy improves AI API safety by inspecting incoming prompts and AI-generat
 ## How to Use
 
 !!! important
-    ℹ️ You need an Azure Content Safety resource. Follow the official [prerequisites](https://learn.microsoft.com/azure/ai-services/content-safety/quickstart-text?tabs=visual-studio%2Cwindows&pivots=programming-language-rest#prerequisites) and configure the credentials in WSO2 API Manager as shown below. In a distributed API-M deployment, the following configuration should be applied to the WSO2 Classic Gateway component.
+    ℹ️ You need an Azure Content Safety resource. Follow the official [prerequisites](https://learn.microsoft.com/azure/ai-services/content-safety/quickstart-text?tabs=visual-studio%2Cwindows&pivots=programming-language-rest#prerequisites) and configure the credentials in Choreo API Manager as shown below. In a distributed API-M deployment, the following configuration should be applied to the WSO2 Classic Gateway component.
 
     Add the following to the `$APIM_HOME/repository/conf/deployment.toml` file to register Azure Content Safety as a guardrail provider:
 
@@ -32,7 +32,7 @@ This policy improves AI API safety by inspecting incoming prompts and AI-generat
 
     **Azure Workload Identity (UMI)**
 
-    From version 4.6.0 onwards (update level 30 for wso2am-4.6.0 and 31 for wso2am-acp-4.6.0), WSO2 API Manager supports **Azure Workload Identity (UMI)** authentication for AKS deployments. Instead of an API key, you can authenticate using a federated Kubernetes service account with the required role assignment. Make sure Azure Workload Identity is enabled for the AKS cluster and the managed identity has the required role assignment. For setup details, see [Azure Workload Identity prerequisites](https://learn.microsoft.com/azure/aks/workload-identity-overview). Then use the following configuration:
+    From version 4.6.0 onwards (update level 30 for wso2am-4.6.0 and 31 for wso2am-acp-4.6.0), Choreo API Manager supports **Azure Workload Identity (UMI)** authentication for AKS deployments. Instead of an API key, you can authenticate using a federated Kubernetes service account with the required role assignment. Make sure Azure Workload Identity is enabled for the AKS cluster and the managed identity has the required role assignment. For setup details, see [Azure Workload Identity prerequisites](https://learn.microsoft.com/azure/aks/workload-identity-overview). Then use the following configuration:
 
     ```toml
     [[apim.ai.guardrail_provider]]

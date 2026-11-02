@@ -1,6 +1,6 @@
 # Installing the API Manager Runtime
 
-Follow the steps given below to install the WSO2 API Manager runtime.
+Follow the steps given below to install the Choreo API Manager runtime.
 
 ## Before you begin
 
@@ -9,11 +9,11 @@ Java Development Kit (JDK) is essential to run the product.
 
 ## Installing the API Manager
 
-1.  Go to the [WSO2 API Manager website](https://wso2.com/api-manager/), click **TRY IT NOW**, and then select **Zip Archive** to get a download link to the All-in-one API Manager distribution as a ZIP file.
+1.  Go to the [Choreo API Manager website](https://wso2.com/api-manager/), click **TRY IT NOW**, and then select **Zip Archive** to get a download link to the All-in-one API Manager distribution as a ZIP file.
 2.  Extract the archive file to a dedicated directory for the API Manager, which will hereafter be referred to as `<API-M_HOME>`.
 
 !!! note
-    If you want to install and setup the **Enterprise package** of WSO2 API Manager, download the package from the [WSO2 API Manager website](https://wso2.com/api-manager/) and follow the instructions in [Configure a Distributed API-M Deployment]({{base_path}}/install-and-setup/setup/distributed-deployment/deploying-wso2-api-m-in-a-distributed-setup/) to setup a simple scalable deployment of WSO2 API Manager.
+    If you want to install and setup the **Enterprise package** of Choreo API Manager, download the package from the [Choreo API Manager website](https://wso2.com/api-manager/) and follow the instructions in [Configure a Distributed API-M Deployment]({{base_path}}/install-and-setup/setup/distributed-deployment/deploying-wso2-api-m-in-a-distributed-setup/) to setup a simple scalable deployment of Choreo API Manager.
 
 ## Setting up JAVA_HOME
 

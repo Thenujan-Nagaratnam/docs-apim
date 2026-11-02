@@ -3,7 +3,7 @@
 
 Let's use the Star Wars sample backend server as the backend for the GraphQL API.
 
-1. Clone the [WSO2 API Manager Samples](https://github.com/wso2/samples-apim) repository.
+1. Clone the [Choreo API Manager Samples](https://github.com/wso2/samples-apim) repository.
 
     ```
     git clone https://github.com/wso2/samples-apim
@@ -155,7 +155,7 @@ Let's use the Star Wars sample backend server as the backend for the GraphQL API
                    <div class="admonition note">
                    <p class="admonition-title">Note</p>
                    <p> 
-                   <ul><li>The role that you enter <b>should be a valid role that already exists in WSO2 API Manager</b>. Make sure to assign the role to the user. </li><li>For more information, see <a href="/en/4.7.0/administer/managing-users-and-roles/managing-users/">Adding Users</a> and <a href="/en/4.7.0/administer/managing-users-and-roles/managing-user-roles/">Adding User Roles</a>.</li></ul>
+                   <ul><li>The role that you enter <b>should be a valid role that already exists in Choreo API Manager</b>. Make sure to assign the role to the user. </li><li>For more information, see <a href="/en/4.7.0/administer/managing-users-and-roles/managing-users/">Adding Users</a> and <a href="/en/4.7.0/administer/managing-users-and-roles/managing-user-roles/">Adding User Roles</a>.</li></ul>
                    </p>
                    </div>
                   

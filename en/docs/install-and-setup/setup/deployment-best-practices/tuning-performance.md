@@ -1,6 +1,6 @@
 # Tuning Performance
 
-This section describes some recommended performance tuning configurations to optimize WSO2 API Manager. It assumes that you have set up the API Manager on Unix/Linux, which is recommended for a production deployment.
+This section describes some recommended performance tuning configurations to optimize Choreo API Manager. It assumes that you have set up the API Manager on Unix/Linux, which is recommended for a production deployment.
 
 !!! warning
     Performance tuning requires you to modify important system files, which affect all programs running on the server. WSO2 recommends that you familiarize yourself with these files using Unix/Linux documentation before editing them.
@@ -9,7 +9,7 @@ This section describes some recommended performance tuning configurations to opt
     The values that WSO2 discusses here are general recommendations. They might not be the optimal values for the specific hardware configurations in your environment. WSO2 recommends that you carry out load tests on your environment to tune the API Manager accordingly.
 
 !!! note
-    Over time, databases accumulate large volumes of data including invalid access tokens, revoked access tokens, registry transaction-related logs, authorization codes, and user sessions. Therefore, cleaning up outdated and unnecessary data helps maintain optimal database performance by reducing storage overhead, improving query execution times, and ensuring that the system can handle higher loads effectively. WSO2 API Manager provides mechanisms to [manage data growth and improve performance](#configuring-choreo-api-m-to-perform-regular-cleaning).
+    Over time, databases accumulate large volumes of data including invalid access tokens, revoked access tokens, registry transaction-related logs, authorization codes, and user sessions. Therefore, cleaning up outdated and unnecessary data helps maintain optimal database performance by reducing storage overhead, improving query execution times, and ensuring that the system can handle higher loads effectively. Choreo API Manager provides mechanisms to [manage data growth and improve performance](#configuring-choreo-api-m-to-perform-regular-cleaning).
 
 ## OS-level settings
 

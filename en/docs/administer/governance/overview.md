@@ -12,4 +12,4 @@ Such a governance strategy provides the following benefits:
 - **Discoverability and Reusability** – Facilitates artifact cataloging and reuse to minimize redundant development efforts.
 - **Business Agility** – Accelerates artifact delivery, helping organizations meet customer and partner needs efficiently.
 
-WSO2 API Manager provides a range of governance capabilities, and this section outlines how to use them for effective governance.
+Choreo API Manager provides a range of governance capabilities, and this section outlines how to use them for effective governance.

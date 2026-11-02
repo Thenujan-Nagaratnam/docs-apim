@@ -1,6 +1,6 @@
 # Configuring the Proxy Server and the Load Balancer
 
-A load balancer or reverse proxy is required to map external traffic with ports and URLs that WSO2 API Manager (WSO2 API-M) uses internally. 
+A load balancer or reverse proxy is required to map external traffic with ports and URLs that Choreo API Manager (WSO2 API-M) uses internally. 
 
 Follow the instructions below to configure load balancing together with reverse proxying.
 

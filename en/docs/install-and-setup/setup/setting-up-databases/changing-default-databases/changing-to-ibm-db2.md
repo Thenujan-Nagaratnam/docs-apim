@@ -1,6 +1,6 @@
 # Changing to IBM DB2
 
-By default, WSO2 API Manager uses the embedded H2 database as the database for storing user management and registry data. Given below are the instructions you need to follow in order to use IBM DB2 for this purpose.
+By default, Choreo API Manager uses the embedded H2 database as the database for storing user management and registry data. Given below are the instructions you need to follow in order to use IBM DB2 for this purpose.
 
 ## Setting up IBM DB2
 
@@ -43,7 +43,7 @@ Follow the instructions below to set up a IBM DB2 database:
 
 ### Setting up the drivers
 
-1. Unzip the WSO2 API Manager pack. Let's refer to this as `<API-M_HOME>`.
+1. Unzip the Choreo API Manager pack. Let's refer to this as `<API-M_HOME>`.
 
 2. Download the [IBM DB2 JDBC driver](https://www.ibm.com/support/pages/db2-jdbc-driver-versions-and-downloads).
 

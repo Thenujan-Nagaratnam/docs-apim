@@ -1,8 +1,8 @@
 # Monitoring WebSocket Logs
 
-Logs related to WebSocket API invocations can be enabled in WSO2 API Manager. These logs allow you to monitor WebSocket
+Logs related to WebSocket API invocations can be enabled in Choreo API Manager. These logs allow you to monitor WebSocket
 API invocations and debug/troubleshoot issues that may arise.
-There are multiple ways to monitor WebSocket logs in WSO2 API Manager. Following are the major types of logs that can be
+There are multiple ways to monitor WebSocket logs in Choreo API Manager. Following are the major types of logs that can be
 enabled.
 
 1. Access Logs

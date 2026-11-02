@@ -1,9 +1,9 @@
 # Configuring external IdP using OIDC for Multi Tenancy
 
-WSO2 API Manager uses the OIDC Single Sign-On feature by default. This document explains how to connect WSO2 Identity Server 7.x (or WSO2 Identity Server as a Key Manager) as a third-party identity provider to WSO2 API Manager for multi-tenant workflows.
+Choreo API Manager uses the OIDC Single Sign-On feature by default. This document explains how to connect WSO2 Identity Server 7.x (or WSO2 Identity Server as a Key Manager) as a third-party identity provider to Choreo API Manager for multi-tenant workflows.
 
 !!! Info
-    To use the multi-tenant SSO feature, you need to update your WSO2 API Manager pack to update level 4.6.0.29 or later.
+    To use the multi-tenant SSO feature, you need to update your Choreo API Manager pack to update level 4.6.0.29 or later.
 
 !!! Note
     If you do not require multi-tenancy, you can follow this document: [Configuring Identity Server as External IdP using OIDC](./configuring-identity-server-as-external-idp-using-oidc.md)
@@ -15,7 +15,7 @@ WSO2 API Manager uses the OIDC Single Sign-On feature by default. This document 
 -   Download the Identity Server distribution from [https://wso2.com/identity-and-access-management/](https://wso2.com/identity-and-access-management/).
 
     !!! Tip
-        For **testing purposes** if you want to run both the WSO2 API Manager and WSO2 Identity Server on the same server, go to the `<IS_HOME>/repository/conf/deployment.toml` file and offset the port by 1 as by adding following configuration:
+        For **testing purposes** if you want to run both the Choreo API Manager and WSO2 Identity Server on the same server, go to the `<IS_HOME>/repository/conf/deployment.toml` file and offset the port by 1 as by adding following configuration:
 
         ``` toml
         [server]
@@ -125,9 +125,9 @@ WSO2 API Manager uses the OIDC Single Sign-On feature by default. This document 
     You need to enable tenant synchronization to create IS tenants on the APIM side. Refer to the linked guide for details on [tenant synchronization setup](../../../administer/multitenancy/tenant-sharing-with-wso2is7.md).
 
 
-### Step 1: Import the Identity Server Certificate to WSO2 API Manager
+### Step 1: Import the Identity Server Certificate to Choreo API Manager
 
-Import the Key Manager certificate to the WSO2 API Manager `client-truststore.jks` using the following steps.
+Import the Key Manager certificate to the Choreo API Manager `client-truststore.jks` using the following steps.
 
 1.  Export the WSO2 IS certificate.
 

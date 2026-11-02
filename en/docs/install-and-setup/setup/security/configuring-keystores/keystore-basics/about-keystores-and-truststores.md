@@ -21,7 +21,7 @@ The usage of a truststore aligns with this concept of trust explained above. A t
 
 ## Default keystore and truststore
 
-All WSO2 products including WSO2 API Manager are by default shipped with a keystore file and truststore file (stored in the `<PRODUCT_HOME>/repository/resources/security/` directory):
+All WSO2 products including Choreo API Manager are by default shipped with a keystore file and truststore file (stored in the `<PRODUCT_HOME>/repository/resources/security/` directory):
 
 - **wso2carbon.jks:** This is the default keystore, which contains a private key and the self-signed public key certificate.
 - **client-truststore.jks:** This is the default truststore, which contains certificates of reputed CAs that can validate the identity of third party systems. This truststore also contains the self-signed certificate of the default wso2carbon.jks keystore.
@@ -33,6 +33,6 @@ All WSO2 products including WSO2 API Manager are by default shipped with a keyst
 - Ensuring the integrity of the messages communicated with external parties (such as JWT, SAML, OIDC id\_token signing)
 
 !!! note
-    The default keystore that is shipped with WSO2 API Manager (wso2carbon.jks) is by default configured for all of the above purposes. However, in a production environment, it is advised to set up several different keystores with separate trust chains for the above use cases.
+    The default keystore that is shipped with Choreo API Manager (wso2carbon.jks) is by default configured for all of the above purposes. However, in a production environment, it is advised to set up several different keystores with separate trust chains for the above use cases.
     Go through the [Recommendations for setting up keystores]({{base_path}}/install-and-setup/setup/security/configuring-keystores/configuring-keystores-in-wso2-api-manager/#recommendations-for-setting-up-keystores) for more information.
 

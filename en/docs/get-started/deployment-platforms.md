@@ -1,14 +1,14 @@
 # Deployment Platforms
 
-Choosing the right platform is the first step in planning your WSO2 API Manager deployment. The platform is the underlying environment where the API Manager will run. Each platform has distinct characteristics, and your choice will depend on your organization's infrastructure strategy, scalability needs, and operational capacity.
+Choosing the right platform is the first step in planning your Choreo API Manager deployment. The platform is the underlying environment where the API Manager will run. Each platform has distinct characteristics, and your choice will depend on your organization's infrastructure strategy, scalability needs, and operational capacity.
 
-WSO2 API Manager is flexible and can be deployed on traditional virtual machines or modern containerized environments.
+Choreo API Manager is flexible and can be deployed on traditional virtual machines or modern containerized environments.
 
 ---
 
 ## On-Premises / Virtual Machines (VMs)
 
-Deploying on Virtual Machines is the traditional approach, where you install and run WSO2 API Manager directly on operating systems hosted on your own infrastructure or on IaaS cloud providers (like AWS EC2, Azure VMs, or Google Compute Engine).
+Deploying on Virtual Machines is the traditional approach, where you install and run Choreo API Manager directly on operating systems hosted on your own infrastructure or on IaaS cloud providers (like AWS EC2, Azure VMs, or Google Compute Engine).
 
 This model gives you full control over the network, storage, and operating system, and it supports the full range of architectural patterns. You can run a simple **[All-in-One pattern](./deployment-patterns.md)** on a single VM for development, or scale up to a fully **[Distributed](./deployment-patterns.md)** or **[Multi-Datacenter](./deployment-patterns.md)** architecture across multiple VMs for a robust, production-grade environment.
 
@@ -31,9 +31,9 @@ This model gives you full control over the network, storage, and operating syste
 
 ## Kubernetes and Cloud-Native
 
-A cloud-native deployment involves running WSO2 API Manager in containers, orchestrated by a platform like Kubernetes. This is the modern, recommended approach for scalable, resilient, and automated deployments.
+A cloud-native deployment involves running Choreo API Manager in containers, orchestrated by a platform like Kubernetes. This is the modern, recommended approach for scalable, resilient, and automated deployments.
 
-WSO2 API Manager is deployed to Kubernetes using **Helm charts**, which package all the necessary Kubernetes resources (such as Deployments, Services, and Ingresses) for each [Deployment Pattern](./deployment-patterns.md).
+Choreo API Manager is deployed to Kubernetes using **Helm charts**, which package all the necessary Kubernetes resources (such as Deployments, Services, and Ingresses) for each [Deployment Pattern](./deployment-patterns.md).
 
 > **Next Steps:** [View the Kubernetes Installation Guides]({{base_path}}/install-and-setup/setup/kubernetes-deployment/kubernetes/kubernetes-overview/)
 

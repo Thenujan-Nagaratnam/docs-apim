@@ -1,8 +1,8 @@
 # Discover APIs on Kong Gateway
 
-WSO2 API Manager supports discovering APIs from Kong Gateway and managing them through its Control Plane. It comes prepackaged with a built-in Kong Gateway connector, which enables the discovery of APIs deployed in Kong Gateway.
+Choreo API Manager supports discovering APIs from Kong Gateway and managing them through its Control Plane. It comes prepackaged with a built-in Kong Gateway connector, which enables the discovery of APIs deployed in Kong Gateway.
 
-APIs published in the Kong Dev Portal are automatically discovered as APIs in WSO2 API Manager. In addition, gateway services deployed in Kong Gateway that are not linked to any published APIs are also discovered and listed as APIs in the WSO2 Publisher Portal.
+APIs published in the Kong Dev Portal are automatically discovered as APIs in Choreo API Manager. In addition, gateway services deployed in Kong Gateway that are not linked to any published APIs are also discovered and listed as APIs in the WSO2 Publisher Portal.
 
 Follow the steps below to configure Kong Gateway as a Federated API Gateway for API discovery.
 
@@ -16,16 +16,16 @@ Follow the steps below to configure Kong Gateway as a Federated API Gateway for 
 
 ## Step 2 : Retrieve the Kong Gateway Configurations
 
-1. Navigate to Gateway Manager and select the Gateway you want to connect with WSO2 API Manager.
+1. Navigate to Gateway Manager and select the Gateway you want to connect with Choreo API Manager.
 2. In the Overview page, refer to the **About this Serverless Gateway** section for below configuration.
     - **Name**: This is the unique name identifier of the Gateway.
-    - **Proxy URL**: This is the URL of the Gateway which will be used to access the APIs. This hostname will be used for vhost when adding the Gateway in WSO2 API Manager.
+    - **Proxy URL**: This is the URL of the Gateway which will be used to access the APIs. This hostname will be used for vhost when adding the Gateway in Choreo API Manager.
     - **Admin API**: This is the URL of the Gateway Admin API which will be used to manage the APIs.
-    - **ID**: This is the control plane ID of the Gateway which will be used to identify the Gateway in WSO2 API Manager.
+    - **ID**: This is the control plane ID of the Gateway which will be used to identify the Gateway in Choreo API Manager.
 
-## Step 3 : Register Kong Gateway as a Federated Gateway in WSO2 API Manager
+## Step 3 : Register Kong Gateway as a Federated Gateway in Choreo API Manager
 
-1. Start WSO2 API Manager.
+1. Start Choreo API Manager.
 
 2. Sign in to the Admin Portal.
 

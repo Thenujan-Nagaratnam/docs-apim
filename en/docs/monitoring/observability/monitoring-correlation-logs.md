@@ -1,6 +1,6 @@
 # Monitoring Correlation Logs
 
-Observability in WSO2 API Manager (WSO2 API-M) is really important to debug issues in a short period. WSO2 API-M facilitates observability by logging the following important points of the system with the time taken to achieve them. 
+Observability in Choreo API Manager (WSO2 API-M) is really important to debug issues in a short period. WSO2 API-M facilitates observability by logging the following important points of the system with the time taken to achieve them. 
 
 -   Method Calls
 -   External Calls (HTTP/HTTPS)
@@ -9,7 +9,7 @@ Observability in WSO2 API Manager (WSO2 API-M) is really important to debug issu
 Furthermore, when observability is enabled in WSO2 API-M, a random Correlation ID is generated within the WSO2 API-M for each transaction allowing you to correlate the latter three types of calls. Thereby, the requests and the responses that correspond to a specific API call will be logged under one Correlation ID making it easier to analyze the information. If required, you can provide a unique Correlation ID by adding the `activityid` in the header to the request sent to WSO2 API-M.
 
 !!! note
-    Observability is not enabled by default as it slightly impacts WSO2 API Manager's performance.
+    Observability is not enabled by default as it slightly impacts Choreo API Manager's performance.
 
 ## Enabling Correlation Logs
 
@@ -37,7 +37,7 @@ Enabling observability at the server startup is simple in API Manager. All you n
         ```
 
 !!! note
-    When observability is enabled in WSO2 API Manager, a separate log file named `correlation.log` is created in the `<API-M_HOME>/repository/logs` directory.
+    When observability is enabled in Choreo API Manager, a separate log file named `correlation.log` is created in the `<API-M_HOME>/repository/logs` directory.
 
 ### Enable Correlation Logs using the Devops REST API
 

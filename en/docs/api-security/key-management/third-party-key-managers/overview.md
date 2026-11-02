@@ -1,6 +1,6 @@
 # Third-Party Key Manager Integration
 
-WSO2 API Manager supports integration with external authorization servers as Key Managers, enabling organizations to leverage existing enterprise identity providers alongside the built-in Key Manager.
+Choreo API Manager supports integration with external authorization servers as Key Managers, enabling organizations to leverage existing enterprise identity providers alongside the built-in Key Manager.
 
 ## Multiple Key Manager Support
 

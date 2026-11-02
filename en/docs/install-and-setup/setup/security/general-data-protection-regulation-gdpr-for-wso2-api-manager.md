@@ -1,4 +1,4 @@
-# General Data Protection Regulation (GDPR) for WSO2 API Manager
+# General Data Protection Regulation (GDPR) for Choreo API Manager
 
 The Forget-Me Tool, also known as the Identity Anonymization Tool, can be used to obfuscate the identities of an **external user** who was deleted based on the request of the system administrator. This tool removes the user identities stored in the database and in log files in order to meet the GDPR requirements.
 

@@ -1,6 +1,6 @@
 # Changing to Oracle
 
-By default, WSO2 API Manager uses the embedded H2 database as the database for storing user management and registry data. Given below are the instructions you need to follow in order to use Oracle database for this purpose.
+By default, Choreo API Manager uses the embedded H2 database as the database for storing user management and registry data. Given below are the instructions you need to follow in order to use Oracle database for this purpose.
 
 ## Setting up Oracle
 
@@ -32,7 +32,7 @@ Follow the instructions below to set up an Oracle database.
 
 ### Setting up the drivers
 
-1. Unzip the WSO2 API Manager pack. Let's refer to this as `<API-M_HOME>`.
+1. Unzip the Choreo API Manager pack. Let's refer to this as `<API-M_HOME>`.
 
 1. Download the [Oracle JDBC driver](https://www.oracle.com/database/technologies/appdev/jdbc-downloads.html).
 

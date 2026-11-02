@@ -22,7 +22,7 @@ By default, the WSDLs of admin services are hidden from consumers. Follow the in
 
     ```
 
-2. Navigate to the `<API-M_HOME>/bin/` directory and start WSO2 API Manager as follows:
+2. Navigate to the `<API-M_HOME>/bin/` directory and start Choreo API Manager as follows:
 
     === "Linux"
         ``` shell
@@ -44,7 +44,7 @@ By default, the WSDLs of admin services are hidden from consumers. Follow the in
     osgi> listAdminServices
     ```
     
-     The list of admin services related to WSO2 API Manager product will appear as shown below. 
+     The list of admin services related to Choreo API Manager product will appear as shown below. 
      
      ![Discover Admin Services]({{base_path}}/assets/img/develop/discover-admin-services.png)
     
@@ -57,7 +57,7 @@ By default, the WSDLs of admin services are hidden from consumers. Follow the in
      ```
 
     !!! tip
-        In WSO2 API Manager, you should be accessing the Admin Services via the management console port, which is 9443 when there is no port offset.
+        In Choreo API Manager, you should be accessing the Admin Services via the management console port, which is 9443 when there is no port offset.
 
      The admin service's URL appears as follows in the previous list that you discovered:
 

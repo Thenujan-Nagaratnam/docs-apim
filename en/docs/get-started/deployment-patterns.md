@@ -1,6 +1,6 @@
 # Deployment Patterns
 
-A deployment pattern refers to the architecture you use to run WSO2 API Manager's components. The pattern you choose determines how the system handles load, scales, and ensures high availability. These patterns are independent of the underlying platform; you can use any of them on both Virtual Machines and Kubernetes.
+A deployment pattern refers to the architecture you use to run Choreo API Manager's components. The pattern you choose determines how the system handles load, scales, and ensures high availability. These patterns are independent of the underlying platform; you can use any of them on both Virtual Machines and Kubernetes.
 
 The patterns can be grouped into three main categories: **All-in-One**, **Distributed**, and **Multi-Datacenter**.
 
@@ -8,7 +8,7 @@ The patterns can be grouped into three main categories: **All-in-One**, **Distri
 
 ## All-in-One Patterns
 
-In All-in-One patterns, a single WSO2 API Manager instance runs all core components together. This is the simplest architectural style.
+In All-in-One patterns, a single Choreo API Manager instance runs all core components together. This is the simplest architectural style.
 
 ### Pattern 0: Single Node
 A single API Manager instance contains all components, including the API Control Plane, Gateway, Key Manager, and Traffic Manager.
@@ -38,7 +38,7 @@ This pattern involves running two or more identical All-in-One nodes in an activ
 
 ## Distributed Patterns
 
-Distributed patterns separate WSO2 API Manager into distinct component distributions that can be deployed as independent, scalable layers. This is the recommended approach for most production environments as it provides superior scalability, resilience, and security.
+Distributed patterns separate Choreo API Manager into distinct component distributions that can be deployed as independent, scalable layers. This is the recommended approach for most production environments as it provides superior scalability, resilience, and security.
 
 The main component distributions are:
 

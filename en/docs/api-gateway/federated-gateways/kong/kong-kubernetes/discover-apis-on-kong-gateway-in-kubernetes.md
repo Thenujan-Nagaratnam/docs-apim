@@ -1,8 +1,8 @@
 # Discover APIs on Kong Gateway in Kubernetes
 
-From the 4.6.0 release onward, WSO2 API Manager introduces federated API discovery for APIs deployed on Kong Gateway in a Kubernetes cluster. WSO2 API Manager includes a built-in Kong Gateway connector and a separate Gateway Agent, which enables the discovery of APIs deployed on Kong Gateway in the cluster.
+From the 4.6.0 release onward, Choreo API Manager introduces federated API discovery for APIs deployed on Kong Gateway in a Kubernetes cluster. Choreo API Manager includes a built-in Kong Gateway connector and a separate Gateway Agent, which enables the discovery of APIs deployed on Kong Gateway in the cluster.
 
-API custom resources (CRs) created and managed in Kong Gateway on Kubernetes are automatically discovered and brought under the centralized control plane of WSO2 API Manager. The Gateway Agent detects `HTTPRoutes`, `Services`, and `KongPlugins` applied in the Kubernetes cluster and reconciles them into APIs in WSO2 API Manager.
+API custom resources (CRs) created and managed in Kong Gateway on Kubernetes are automatically discovered and brought under the centralized control plane of Choreo API Manager. The Gateway Agent detects `HTTPRoutes`, `Services`, and `KongPlugins` applied in the Kubernetes cluster and reconciles them into APIs in Choreo API Manager.
 
 Follow the steps below to configure Kong Gateway in a Kubernetes cluster as a Federated API Gateway for API discovery.
 
@@ -38,9 +38,9 @@ Before you start, ensure you have a Kong Gateway running in a Kubernetes cluster
     helm upgrade --install ingress-nginx ingress-nginx --repo https://kubernetes.github.io/ingress-nginx --namespace ingress-nginx --create-namespace
     ```
 
-## Step 1 : Register Kong Gateway on Kubernetes as a Federated Gateway in WSO2 API Manager
+## Step 1 : Register Kong Gateway on Kubernetes as a Federated Gateway in Choreo API Manager
 
-1. Start WSO2 API Manager.
+1. Start Choreo API Manager.
 
 2. Sign in to the Admin Portal.
 
@@ -75,7 +75,7 @@ Before you start, ensure you have a Kong Gateway running in a Kubernetes cluster
 
 Kong Gateway on Kubernetes requires PEM-format certificates. Therefore, you need to upload the PEM Certificate to the Resident Key Manager (or any other Key Manager you are using).
 
-1. In your WSO2 API Manager pack, navigate to the `<APIM-Home>/repository/resources/security` directory and run the following commands to generate a PEM certificate from the default keystore:
+1. In your Choreo API Manager pack, navigate to the `<APIM-Home>/repository/resources/security` directory and run the following commands to generate a PEM certificate from the default keystore:
 
     ```
     keytool -exportcert -alias wso2carbon -keystore ./wso2carbon.jks -file km-cert.crt

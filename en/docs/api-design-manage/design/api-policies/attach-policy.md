@@ -1,6 +1,6 @@
 # Attaching Policies
 
-Follow the instructions below to attach one or more default policies that are shipped with WSO2 API Manager to an existing API.
+Follow the instructions below to attach one or more default policies that are shipped with Choreo API Manager to an existing API.
 
 1. Sign in to the WSO2 API Publisher.
 

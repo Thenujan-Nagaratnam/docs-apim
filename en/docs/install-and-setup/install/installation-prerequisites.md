@@ -1,6 +1,6 @@
 # Installation Prerequisites
 
-WSO2 API Manager contains multiple runtimes. Before installing the runtimes, be sure that the appropriate prerequisites are fulfilled.
+Choreo API Manager contains multiple runtimes. Before installing the runtimes, be sure that the appropriate prerequisites are fulfilled.
 
 ## Environment compatibility
 
@@ -135,7 +135,7 @@ Check the following database storage requirements for the API-M runtime.
 
 ## Required applications
 
-The following applications are required for running WSO2 API Manager and its samples.
+The following applications are required for running Choreo API Manager and its samples.
 
 <html>
 <table>
@@ -189,7 +189,7 @@ The following applications are required for running WSO2 API Manager and its sam
 
 ## ARM compatibility
 
-WSO2 API Manager is compatible with ARM processors. It can run on ARM-based systems, such as those with Apple Silicon or ARM-based Linux distributions.
+Choreo API Manager is compatible with ARM processors. It can run on ARM-based systems, such as those with Apple Silicon or ARM-based Linux distributions.
 
 The products have been tested and confirmed to work on the following ARM-based processors:
 

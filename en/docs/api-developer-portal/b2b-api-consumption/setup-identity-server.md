@@ -1,6 +1,6 @@
 # Setup WSO2 Identity Server as a Federated Authenticator
 
-WSO2 Identity Server 7.1.0 includes B2B organization support. The following instructions detail how to configure it as a federated authenticator for WSO2 API Manager.
+WSO2 Identity Server 7.1.0 includes B2B organization support. The following instructions detail how to configure it as a federated authenticator for Choreo API Manager.
 
 ## Configure WSO2 Identity Server
 

@@ -4,9 +4,9 @@
 
 ### Analytics Data flow
 
-The OpenSearch Based Analytics solution for WSO2 API Manager will publish analytics data into a log file and that file will be used as the source for the analytics solution.
+The OpenSearch Based Analytics solution for Choreo API Manager will publish analytics data into a log file and that file will be used as the source for the analytics solution.
 
-OpenSearch based WSO2 API Manager On-Premise Analytics deployment architecture has 3 main components.
+OpenSearch based Choreo API Manager On-Premise Analytics deployment architecture has 3 main components.
 
 1. Fluent Bit
 2. OpenSearch

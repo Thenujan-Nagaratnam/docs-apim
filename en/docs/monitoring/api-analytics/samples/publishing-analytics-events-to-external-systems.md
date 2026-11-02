@@ -1,6 +1,6 @@
 # Publishing Analytics Events to External Systems
 
-WSO2 API Manager allows publishing its analytics data to external systems in the same way it publishes the data to the cloud. For this purpose you need to create a custom event publisher. This guide will explain and walk through the steps required to implement, deploy, and configure a custom event publisher.
+Choreo API Manager allows publishing its analytics data to external systems in the same way it publishes the data to the cloud. For this purpose you need to create a custom event publisher. This guide will explain and walk through the steps required to implement, deploy, and configure a custom event publisher.
 
 For demonstration purposes, let’s assume ELK as the external system.
 
@@ -79,7 +79,7 @@ You need to implement two interfaces from the above dependency, (i.e., `CounterM
 
 ## Step 2 - Deploy the Event Publisher
 
-After the project is implemented and built, you need to deploy and configure the resulting library within WSO2 API Manager. This section will guide you through the steps required to deploy and configure the above-created library in WSO2 API Manager Gateway.
+After the project is implemented and built, you need to deploy and configure the resulting library within Choreo API Manager. This section will guide you through the steps required to deploy and configure the above-created library in Choreo API Manager Gateway.
 
 Follow the instructions below to configure WSO2 API Gateway for the sample created above:
 
@@ -114,7 +114,7 @@ Follow the instructions below to configure WSO2 API Gateway for the sample creat
 
 ## Step 3 - Visualize analytics data
 
-After publishing the analytics data, the next step is to visualize them in a manner in which the end-user can get more information out of it. WSO2 API Manager logs are structured in a way that allows us to easily plug them into a visualization tool to visualize them. 
+After publishing the analytics data, the next step is to visualize them in a manner in which the end-user can get more information out of it. Choreo API Manager logs are structured in a way that allows us to easily plug them into a visualization tool to visualize them. 
 
 This section will guide you through the steps required to visualize the published data in a data visualization platform. For this guide, ELK is used as the data visualization platform.
 

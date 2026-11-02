@@ -1,6 +1,6 @@
 # Security Guidelines for Production Deployment
 
-Given below are the common security guidelines for deploying a WSO2 API Manager in a **production environment**.
+Given below are the common security guidelines for deploying a Choreo API Manager in a **production environment**.
 
 In addition, see the [production deployment checklist]({{base_path}}/install-and-setup/setup/deployment-best-practices/production-deployment-guidelines) and any other product-specific guidelines in the respective product's documentation.
 
@@ -60,7 +60,7 @@ For information on how to create and configure your own keys and keystores, see 
 <td><p>Change default ports</p>
 <p><br />
 </p></td>
-<td><p>For information on all the default ports used by WSO2 API Manager, see <a href="{{base_path}}/install-and-setup/setup/reference/default-product-ports/">Default Product Ports</a>. For example, the default HTTPS port is 9443 and the HTTP port is 9763. In addition, Axis2 services are exposed over the following ports: 8243 and 8280.</p>
+<td><p>For information on all the default ports used by Choreo API Manager, see <a href="{{base_path}}/install-and-setup/setup/reference/default-product-ports/">Default Product Ports</a>. For example, the default HTTPS port is 9443 and the HTTP port is 9763. In addition, Axis2 services are exposed over the following ports: 8243 and 8280.</p>
 <p>For information on changing a default port, see <a href="{{base_path}}/install-and-setup/setup/deployment-best-practices/changing-the-default-ports-with-offset">Changing the Default Ports with Offset</a>.</p></td>
 </tr>
 <tr class="odd">
@@ -73,7 +73,7 @@ See <a href="{{base_path}}/administer/managing-users-and-roles/managing-user-sto
 </tr>
 <tr class="even">
 <td><p>Always communicate (with external user stores) over TLS</p></td>
-<td><p>All connections from your WSO2 API Manager to external databases, userstores (LDAP), or other services, should be over TLS to ensure adequate network-level protection. Therefore, be sure to use external systems (user stores, databases) that are TLS-enabled.</p></td>
+<td><p>All connections from your Choreo API Manager to external databases, userstores (LDAP), or other services, should be over TLS to ensure adequate network-level protection. Therefore, be sure to use external systems (user stores, databases) that are TLS-enabled.</p></td>
 </tr>
 <tr class="odd">
 <td><p>Connect to data stores using a less privileged user</p></td>
@@ -140,7 +140,7 @@ Transport Level Security</a>.</p>
 </tr>
 <tr class="odd">
 <td><p>Configure Content Security Policy (CSP) headers</p></td>
-<td><p>WSO2 API Manager application code follows secure coding practices and receives regular security updates. Content Security Policy (CSP) provides an additional layer of protection by restricting how the application is framed or embedded in the browser.</p>
+<td><p>Choreo API Manager application code follows secure coding practices and receives regular security updates. Content Security Policy (CSP) provides an additional layer of protection by restricting how the application is framed or embedded in the browser.</p>
 <p>It is recommended to configure the following CSP header at the Load Balancer (LB) level to secure framing behavior and reduce clickjacking risk:</p>
 <pre><code>Content-Security-Policy: frame-src 'self'; frame-ancestors 'self';</code></pre>
 <p>The above policy ensures the following:</p>
@@ -273,7 +273,7 @@ been removed from Hotspot JVM.</p>
 <td><p>Configure client authentication</p>
 <p><br />
 </p></td>
-<td><p>Client authentication is used to identify the application or client making a request to the WSO2 API Manager  REST APIs. By default, web applications provided with WSO2 API Manager use a set of default credentials for authentication. However, it is recommended to change these default credentials to enhance security. For more details see, <a href="{{base_path}}/install-and-setup/setup/deployment-best-practices/security-guidelines-for-production-deployment/#configure-client-authentication">Configure client authentication</a></p>
+<td><p>Client authentication is used to identify the application or client making a request to the Choreo API Manager  REST APIs. By default, web applications provided with Choreo API Manager use a set of default credentials for authentication. However, it is recommended to change these default credentials to enhance security. For more details see, <a href="{{base_path}}/install-and-setup/setup/deployment-best-practices/security-guidelines-for-production-deployment/#configure-client-authentication">Configure client authentication</a></p>
 </td>
 </tr>
 <tr class="odd">
@@ -486,7 +486,7 @@ This section provides the list of OS-level security guidelines for your producti
 <td>Session Data Cleanup</td>
 <td>
 <div style="background-color:#ffffff; padding: 10px;">
-<p><strong>Note:</strong> This security guideline is only applicable to WSO2 API Manager.</p>
+<p><strong>Note:</strong> This security guideline is only applicable to Choreo API Manager.</p>
 
 <p>In a production environment, there is a possibility for a deadlock or a database lock to occur when running a session 
 data cleanup task in high load scenarios. To mitigate this, configure the following property to clean data in chunks.
@@ -495,7 +495,7 @@ data cleanup task in high load scenarios. To mitigate this, configure the follow
 <pre class="java" data-syntaxhighlighter-params="brush: java; gutter: false; theme: Confluence" data-theme="Confluence" style="brush: java; gutter: false; theme: Confluence"><code>[session_data]
 cleanup.clean_expired_session_data_in_chunks_of = 8192</code></pre>
 <p>For more information on configuring sessions in production, see <a href="https://is.docs.wso2.com/en/5.10
-.0/learn/authentication-session-persistence/">Authentication Session Persistence</a> in the WSO2 API Manager 
+.0/learn/authentication-session-persistence/">Authentication Session Persistence</a> in the Choreo API Manager 
 documentation.</p></div></td>
 </tr>
 <tr class="odd">
@@ -579,7 +579,7 @@ This section provides a list of security guidelines for configuring the network
 ## Configure client authentication
 
 Client authentication is used to identify the application or the client that is making the request. 
-The web applications provided out of the box use a set of default credentials to authenticate with WSO2 API Manager  REST APIs that are marked as **secure** under the `ResourceAccessControl` tag of the `<APIM_HOME>/repository/conf/identity/identity.xml` file. 
+The web applications provided out of the box use a set of default credentials to authenticate with Choreo API Manager  REST APIs that are marked as **secure** under the `ResourceAccessControl` tag of the `<APIM_HOME>/repository/conf/identity/identity.xml` file. 
 
 Follow the steps below to change the default credentials.
 

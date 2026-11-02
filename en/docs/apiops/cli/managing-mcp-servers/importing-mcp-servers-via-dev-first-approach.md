@@ -1,6 +1,6 @@
 # Importing MCP Servers Via Dev First Approach
 
-**WSO2 API Controller (apictl)** allows you to create and deploy MCP (Model Context Protocol) Servers without using the Publisher Portal of the WSO2 API Manager (WSO2 API-M). You can use this feature to create an MCP Server **using an existing MCP specification** and then deploy it to the desired WSO2 API-M environment.
+**WSO2 API Controller (apictl)** allows you to create and deploy MCP (Model Context Protocol) Servers without using the Publisher Portal of the Choreo API Manager (WSO2 API-M). You can use this feature to create an MCP Server **using an existing MCP specification** and then deploy it to the desired WSO2 API-M environment.
 
 !!! info
     **Before you begin** 

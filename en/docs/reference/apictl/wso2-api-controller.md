@@ -1,12 +1,12 @@
 # WSO2 API Controller (APICTL)
 
-The **WSO2 API Controller (apictl)** is the command-line tool of WSO2 API Manager. This allows you to move APIs, API Products, and Applications across API-M environments and to perform CI/CD operations. It can also be used to perform these same tasks on a Kubernetes deployment.
+The **WSO2 API Controller (apictl)** is the command-line tool of Choreo API Manager. This allows you to move APIs, API Products, and Applications across API-M environments and to perform CI/CD operations. It can also be used to perform these same tasks on a Kubernetes deployment.
 
 ## Get Started
 
 Follow the steps given below to get started:
 
-1.  Go to the [**WSO2 API Manager** website](https://wso2.com/api-manager/) -> **Download** -> **Tooling**, and download the **API Controller**.
+1.  Go to the [**Choreo API Manager** website](https://wso2.com/api-manager/) -> **Download** -> **Tooling**, and download the **API Controller**.
 
 2.  Extract the downloaded distribution and initialize apictl by executing the following command from your terminal.
 
@@ -1138,7 +1138,7 @@ Undeploy an API/API Product/MCP Server revision that is available in the specifi
 
 ### apictl secret
 
-Encrypt secrets for use with WSO2 API Manager using symmetric or asymmetric encryption.
+Encrypt secrets for use with Choreo API Manager using symmetric or asymmetric encryption.
 
 -   Usage
 

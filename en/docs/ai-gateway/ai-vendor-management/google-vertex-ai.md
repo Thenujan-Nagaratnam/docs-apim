@@ -1,6 +1,6 @@
 # Google Vertex AI
 
-Google Cloud's [Vertex AI](https://cloud.google.com/vertex-ai/docs) is a platform that hosts foundation models from a range of providers. WSO2 API Manager integrates with Vertex AI through **default AI Service Providers**, so you can expose and govern Vertex AI models through the AI Gateway.
+Google Cloud's [Vertex AI](https://cloud.google.com/vertex-ai/docs) is a platform that hosts foundation models from a range of providers. Choreo API Manager integrates with Vertex AI through **default AI Service Providers**, so you can expose and govern Vertex AI models through the AI Gateway.
 
 Two Vertex AI providers are available out of the box:
 

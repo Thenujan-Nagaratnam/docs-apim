@@ -20,11 +20,11 @@ The API Publisher of Tenant\_1, that is located in Node\_1, publishes an API to 
 
 Follow the steps below to be able to publish to external Developer Portals. 
 
-In this guide, let's use two separate instances of WSO2 API Manager, and let's publish from one instance to the Developer Portal of the other instance.
+In this guide, let's use two separate instances of Choreo API Manager, and let's publish from one instance to the Developer Portal of the other instance.
 
-1.  Copy the WSO2 API Manager product pack to two different locations.
+1.  Copy the Choreo API Manager product pack to two different locations.
 
-     If needed, you can download the WSO2 API Manager product pack from [here](https://wso2.com/api-manager/).
+     If needed, you can download the Choreo API Manager product pack from [here](https://wso2.com/api-manager/).
 
 2.  Go to the `<API-M_HOME>/repository/conf/deployment.toml` file of the **second** instance and change its port by an offset of 1.
 
@@ -37,7 +37,7 @@ In this guide, let's use two separate instances of WSO2 API Manager, and let's p
 
 3.  Start both API-M servers.
 
-     Let's consider the second instance as the external API Developer Portal. Let's publish from the first instance of WSO2 API Manager to the Developer Portal of the second instance.
+     Let's consider the second instance as the external API Developer Portal. Let's publish from the first instance of Choreo API Manager to the Developer Portal of the second instance.
 
 4.  Sign in to the WSO2 API-M management console of the **first** instance (`https://<server-host>:9443/carbon`) as `admin`.
 
@@ -72,11 +72,11 @@ In this guide, let's use two separate instances of WSO2 API Manager, and let's p
 
     In this example,
 
-    - `https://localhost:9444/devportal` is the API Developer Portal of the second WSO2 API Manager instance.
+    - `https://localhost:9444/devportal` is the API Developer Portal of the second Choreo API Manager instance.
     -   You publish to its super tenant's Developer Portal (admin/admin).
     -   For this tutorial, change the `DisplayName` to `DeveloperPortal2` , so that it is clear that we are referring to the second WSO2 API-M instance, which we are using as the external Developer Portal.
     -   The port is 9444 as you incremented it by 1 in step 2.
-    -   If the second WSO2 API Manager instance has multiple tenants and you want to publish to a tenant's Developer Portal, the tenant's Developer Portal URL and credentials must be given here.
+    -   If the second Choreo API Manager instance has multiple tenants and you want to publish to a tenant's Developer Portal, the tenant's Developer Portal URL and credentials must be given here.
 
 
 
@@ -153,7 +153,7 @@ In this guide, let's use two separate instances of WSO2 API Manager, and let's p
     <td><div class="content-wrapper">
     <p><code>                 id                </code> : The external Developer Portal identifier, which is a unique value.<br />
     <code>                 type                </code> : The type of the Developer Portal. This can be a WSO2-specific API Developer Portal or an external one, which has a different implementation from the default API Developer Portal.<br />
-    <code>                 className                </code> : The implementation class inside the WSO2 API Manager distribution.</p>
+    <code>                 className                </code> : The implementation class inside the Choreo API Manager distribution.</p>
 
       <div class="admonition info">
       <p class="admonition-title">Info</p>
