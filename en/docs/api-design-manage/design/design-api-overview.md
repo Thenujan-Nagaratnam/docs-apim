@@ -23,7 +23,7 @@ Additionally, you can also convert existing SOAP services or backends to REST AP
 
 **Create an API based on a Service**
 
-You can create services and publish them to Choreo API Manager. For example, you can create an integration service using WSO2 Integration Studio or a streaming integration service using the Streaming Integration Tooling. Refer to the [documentation on Creating an API Using a Service]({{base_path}}/api-design-manage/design/create-api/create-an-api-using-a-service).
+You can create services and publish them to Choreo API Manager. For example, you can create an integration service using Choreo Integration Studio or a streaming integration service using the Streaming Integration Tooling. Refer to the [documentation on Creating an API Using a Service]({{base_path}}/api-design-manage/design/create-api/create-an-api-using-a-service).
 
 **Create a GraphQL API**
 

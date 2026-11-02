@@ -14,7 +14,7 @@ With Choreo Micro Integrator Data Services, users can integrate with different D
 
 ## Step 1: Develop a service in Micro Integrator
 
-To develop a service in Micro Integrator, you can use WSO2 Integration Studio. 
+To develop a service in Micro Integrator, you can use Choreo Integration Studio. 
 
 <img src="{{base_path}}/assets/img/tutorials/scenarios/integration_studio_dataservice.jpg" alt="Integration Studio Dataservice View" title="Integration Studio Dataservice View" width="80%" />
 
