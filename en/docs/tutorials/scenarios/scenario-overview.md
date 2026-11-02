@@ -15,7 +15,7 @@ Docker and Docker compose need to be installed. Please refer [https://docs.docke
 - WSO2 Experience : Intermediate
 - Technologies used : 
     - Choreo API Manager 4.1.0 or higher
-    - WSO2 Micro Integrator
+    - Choreo Micro Integrator
     - WSO2 Streaming Integrator
     - Sample backends and clients written in Spring boot and hosted in Tomcat
     - MySQL

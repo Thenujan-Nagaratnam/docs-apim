@@ -1,6 +1,6 @@
 # Develop and test custom policies
 
-This guide explains how to develop and test custom policies locally before uploading them to API Manager. You can use the WSO2 Micro Integrator for Visual Studio Code extension to create and validate policy files on your local machine.
+This guide explains how to develop and test custom policies locally before uploading them to API Manager. You can use the Choreo Micro Integrator for Visual Studio Code extension to create and validate policy files on your local machine.
 
 ## Before you begin
 
@@ -20,7 +20,7 @@ Follow these steps to configure your development environment for policy developm
 
 2. Navigate to the **Extensions** view by selecting the Extensions icon in the Activity Bar or pressing `Ctrl+Shift+X` (Windows/Linux) or `Cmd+Shift+X` (Mac).
 
-3. Search for `WSO2 Micro Integrator` in the Extensions Marketplace.
+3. Search for `Choreo Micro Integrator` in the Extensions Marketplace.
 
 4. Select **Install** to add the extension to your Visual Studio Code installation.
 
@@ -132,7 +132,7 @@ Before uploading your policy to API Manager, you can validate it using the Micro
 
 ### Set up local testing environment
 
-1. Download and install WSO2 Micro Integrator from the [WSO2 website](https://wso2.com/integration/micro-integrator/).
+1. Download and install Choreo Micro Integrator from the [WSO2 website](https://wso2.com/integration/micro-integrator/).
 
 2. Create a simple integration project in VS Code using the Micro Integrator extension:
 

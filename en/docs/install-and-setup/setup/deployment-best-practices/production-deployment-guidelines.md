@@ -80,7 +80,7 @@ Given below is a checklist that will guide you to set up your production environ
                      Performance Tuning - Choreo API-M runtime
                   </li>
                   <li>
-                     Performance tuning - WSO2 Micro Integrator
+                     Performance tuning - Choreo Micro Integrator
                   </li>
                </ul>
             </div>
