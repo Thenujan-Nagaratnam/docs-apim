@@ -9377,7 +9377,7 @@ disableUploadTimeout = "false"
 connectionUploadTimeout = "120000"
 maxKeepAliveRequests = "200"
 acceptCount = "200"
-server = "WSO2 Carbon Server"
+server = "Choreo Carbon Server"
 compression = "on"
 compressionMinSize = "2048"
 noCompressionUserAgents = "gozilla, traviata"
@@ -9637,7 +9637,7 @@ URIEncoding = "UTF-8"</code></pre>
                                             <span class="badge-required">Required</span>
                                         </p>
                                         <div class="param-default">
-                                            <span class="param-default-value">Default: <code>WSO2 Carbon Server</code></span>
+                                            <span class="param-default-value">Default: <code>Choreo Carbon Server</code></span>
                                         </div>
                                         <div class="param-possible">
                                             <span class="param-possible-values">Possible Values: <code>-</code></span>
@@ -9787,7 +9787,7 @@ disableUploadTimeout = "false"
 connectionUploadTimeout = "120000"
 maxKeepAliveRequests = "200"
 acceptCount = "200"
-server = "WSO2 Carbon Server"
+server = "Choreo Carbon Server"
 compression = "on"
 compressionMinSize = "2048"
 noCompressionUserAgents = "gozilla, traviata"
@@ -10051,7 +10051,7 @@ SSLEnabled = "true"</code></pre>
                                             <span class="badge-required">Required</span>
                                         </p>
                                         <div class="param-default">
-                                            <span class="param-default-value">Default: <code>WSO2 Carbon Server</code></span>
+                                            <span class="param-default-value">Default: <code>Choreo Carbon Server</code></span>
                                         </div>
                                         <div class="param-possible">
                                             <span class="param-possible-values">Possible Values: <code>-</code></span>

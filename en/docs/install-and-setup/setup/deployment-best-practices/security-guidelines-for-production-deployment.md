@@ -118,7 +118,7 @@ Transport Level Security</a>.</p>
 </tr>
 <tr class="even">
 <td><p>Update the HTTP Response header &quot;Server&quot; value</p></td>
-<td><p>By default, all WSO2 products pass &quot;WSO2 Carbon Server&quot; as the server value in HTTP headers when 
+<td><p>By default, all WSO2 products pass &quot;Choreo Carbon Server&quot; as the server value in HTTP headers when 
 sending HTTP responses. This means that information about the WSO2 product stack is exposed through HTTP 
 responses. It is recommended to change this by configuring the server name for relevant connectors via 
 <code>deployment.toml</code>.

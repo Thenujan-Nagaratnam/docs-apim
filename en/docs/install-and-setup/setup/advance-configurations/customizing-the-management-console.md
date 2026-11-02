@@ -3,7 +3,7 @@
 The User Interface of the Management Console (
 `https://localhost:9443/carbon`) of Choreo API Manager consists of two layers:
 
-1.  **UI inherited from WSO2 Carbon platform** 
+1.  **UI inherited from Choreo Carbon platform** 
 
     Bundle `org.wso2.carbon.ui_<version-number>.jar` contains the templates, styles (CSS files) for 
     Choreo API Manager which is located in `<API-M_HOME>/repository/components/plugins/` where

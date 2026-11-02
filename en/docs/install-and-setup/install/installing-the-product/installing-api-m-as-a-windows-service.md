@@ -94,14 +94,14 @@ The configuration file used for wrapping Java Applications by YAJSW is `wrapper.
     #  files are deleted.  The default value of 0 implies no limit.
     wrapper.logfile.maxfiles=10
     # Title to use when running as a console
-    wrapper.console.title=WSO2 Carbon
+    wrapper.console.title=Choreo Carbon
     #********************************************************************
     # Wrapper Windows Service and Posix Daemon Properties
     #********************************************************************
     # Name of the service
     wrapper.ntservice.name=WSO2CARBON
     # Display name of the service
-    wrapper.ntservice.displayname=WSO2 Carbon
+    wrapper.ntservice.displayname=Choreo Carbon
     # Description of the service
     wrapper.ntservice.description=Carbon Kernel
     #********************************************************************

@@ -194,7 +194,7 @@ options.
 
 ### Implementations
 
-In WSO2 Carbon-based products, there are four user store manager classes
+In Choreo Carbon-based products, there are four user store manager classes
 that implement the `           AbstractUserStoreManager          `
 class. You can select one of those classes according to the user store
 that you have in your environment.

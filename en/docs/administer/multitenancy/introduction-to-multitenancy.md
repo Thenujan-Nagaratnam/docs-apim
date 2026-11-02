@@ -47,11 +47,11 @@ An individual tenant can carry out the following activities within the boundarie
 -   Request throttling
 -   Response caching
 
-WSO2 Carbon provides a number of Admin services which have special privileges to manage the server. These admin services are deployed in the super tenant. Other tenants can make use of these admin services to manage their deployment. The admin services operate in a tenant aware fashion. Thus, privileges and restrictions that apply to any client using an admin service are taken into account.
+Choreo Carbon provides a number of Admin services which have special privileges to manage the server. These admin services are deployed in the super tenant. Other tenants can make use of these admin services to manage their deployment. The admin services operate in a tenant aware fashion. Thus, privileges and restrictions that apply to any client using an admin service are taken into account.
 
 ### Resource sharing
 
-WSO2 Carbon supports the following method for sharing resources among tenants:
+Choreo Carbon supports the following method for sharing resources among tenants:
 
 -   **Native multitenancy** : This method involves allowing all the tenants to share a single JVM instance. This method minimizes the overhead cost.
 

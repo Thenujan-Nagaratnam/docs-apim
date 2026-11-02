@@ -53,7 +53,7 @@ Follow the steps given below to start the server.
             api-manager.bat --start
             ```
 
-When the server starts successfully, the following log is printed: `"WSO2 Carbon started in 'n' seconds"`
+When the server starts successfully, the following log is printed: `"Choreo Carbon started in 'n' seconds"`
 
 ## Accessing the Web Portals
 

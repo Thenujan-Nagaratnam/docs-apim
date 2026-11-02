@@ -115,7 +115,7 @@ The parameters required to invoke the following API are as follows:
 < Date: Mon, 15 Apr 2024 07:26:42 GMT
 < Content-Type: application/json
 < Content-Length: 0
-< Server: WSO2 Carbon Server
+< Server: Choreo Carbon Server
 ```
 
 ### Option 2
@@ -161,7 +161,7 @@ The parameters required to invoke the following API are as follows:
 < Date: Mon, 15 Apr 2024 07:33:41 GMT
 < Content-Type: application/json
 < Content-Length: 0
-< Server: WSO2 Carbon Server
+< Server: Choreo Carbon Server
 ```
 
 !!! tip
