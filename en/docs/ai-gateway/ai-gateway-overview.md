@@ -1,8 +1,8 @@
-# WSO2 AI Gateway
+# Choreo AI Gateway
 
 Production AI deployments face critical challenges: runaway costs from misconfigured agents, reliability issues from provider outages, and security risks from unmonitored data flows to external models.
 
-**WSO2 AI Gateway** provides enterprise-grade AI infrastructure management within the Choreo API Manager platform.
+**Choreo AI Gateway** provides enterprise-grade AI infrastructure management within the Choreo API Manager platform.
 
 As an intelligent intermediary between applications and AI services, it delivers:
 

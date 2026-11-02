@@ -25,7 +25,7 @@ These practices help establish **trustworthy AI integrations**, minimize unexpec
 
 ## Safeguard AI API Integrations with **WSO2 AI Guardrails**
 
-AI Guardrails in WSO2 AI Gateway are **real-time validation and enforcement layers** that sit between your application and the underlying AI provider.
+AI Guardrails in Choreo AI Gateway are **real-time validation and enforcement layers** that sit between your application and the underlying AI provider.
 
 They act as intelligent filters that:
 

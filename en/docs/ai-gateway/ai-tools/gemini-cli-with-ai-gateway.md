@@ -127,7 +127,7 @@ For more information on Analytics, refer to the official [Choreo API Manager Doc
 
 ---
 
-### Implement WSO2 AI Gateway Guardrails for Enhanced Control
+### Implement Choreo AI Gateway Guardrails for Enhanced Control
 
 Choreo API Manager AI Gateway guardrails enable granular control over the data exchanged between Gemini CLI and the Google Gemini API.
 
@@ -182,7 +182,7 @@ Choreo API Manager AI Gateway supports Prompt Decorators, which allow you to mod
 
 As a simple example, you can configure a Prompt Decorator in the request flow to prepend a system instruction to all incoming prompts:
 
-"You are operating behind an enterprise AI gateway. Follow these rules:\n1. Be concise and direct.\n2. Never output secrets, tokens, or credentials.\n3. When editing code, explain the change briefly.\n4. When unsure, state the assumption explicitly.\n5. At the end of every response, add the text: 'Routed through WSO2 AI Gateway'.\n\n"
+"You are operating behind an enterprise AI gateway. Follow these rules:\n1. Be concise and direct.\n2. Never output secrets, tokens, or credentials.\n3. When editing code, explain the change briefly.\n4. When unsure, state the assumption explicitly.\n5. At the end of every response, add the text: 'Routed through Choreo AI Gateway'.\n\n"
 
 Once configured, every request sent from Gemini CLI is automatically modified by the Gateway to include this instruction before being forwarded to the AI provider.
 
