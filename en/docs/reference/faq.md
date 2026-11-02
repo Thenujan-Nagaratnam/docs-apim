@@ -80,7 +80,7 @@ This is not recommended in a production environment involving multiple transacti
 
 ### Can I install features of other WSO2 products to the API Manager?
 
-Yes, you can do this using the management console. The API Manager already has features of Choreo Identity Server, WSO2 Governance Registry, WSO2 ESB etc. embedded in it. However, if you require more features of a certain product, it is recommended to use a separate instance of it rather than install its features to the API Manager.
+Yes, you can do this using the management console. The API Manager already has features of Choreo Identity Server, WSO2 Governance Registry, Choreo ESB etc. embedded in it. However, if you require more features of a certain product, it is recommended to use a separate instance of it rather than install its features to the API Manager.
 
 ### How can I continue to use my email address as the username in a distributed API-M deployment?
 
@@ -177,7 +177,7 @@ To set visibility of the API only to selected user roles in the server, see [API
 
 ### How can I add security policies (UT, XACML, etc.) for the services?
 
-This should be done in the backend services in the Application Server or WSO2 ESB.
+This should be done in the backend services in the Application Server or Choreo ESB.
 
 ### How can I enable self signup to the Developer Portal ?
 

@@ -219,7 +219,7 @@ Follow the steps below to use Jolokia to monitor a WSO2 product.
      Once the server starts, you can read MBeans using Jolokia APIs. The following are a few examples.
 
      -   List all available MBeans: `http://localhost:9763/jolokia/list` (Change the appropriate hostname and port accordingly.)
-     -   WSO2 ESB MBean: 
+     -   Choreo ESB MBean: 
          ```
          http://localhost:9763/jolokia/read/org.apache.synapse:Name=https-sender,Type=PassThroughConnections/ActiveConnections
          ```
