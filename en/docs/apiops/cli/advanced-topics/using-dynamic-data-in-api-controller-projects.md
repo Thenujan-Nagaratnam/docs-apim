@@ -1,6 +1,6 @@
 #  Using Dynamic Data in apictl Projects
 
-The **WSO2 API Controller (apictl)** can inject dynamic values based on environment variables to various project files. The use of environment variables is a very convenient way of controlling inputs in almost every CI/CD platform.
+The **Choreo API Controller (apictl)** can inject dynamic values based on environment variables to various project files. The use of environment variables is a very convenient way of controlling inputs in almost every CI/CD platform.
 
 ## Add dynamic data to environment configurations
 

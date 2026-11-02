@@ -30,7 +30,7 @@
             <td>3.2.10</td>
         </tr>
         <tr>
-            <td colspan="2">WSO2 API Controller</td>
+            <td colspan="2">Choreo API Controller</td>
             <td>4.7.0</td>
         </tr>
         <tr>

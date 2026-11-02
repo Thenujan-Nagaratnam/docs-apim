@@ -3,7 +3,7 @@
 ## Add MCP Servers in an environment
 
 You can add MCP Servers via the Publisher Portal.
-However, **WSO2 API Controller (apictl)** allows you to create and deploy MCP Servers without using the Publisher Portal. For more information on adding MCP Servers, see [Importing MCP Servers Via Dev First Approach]({{base_path}}/install-and-setup/setup/api-controller/managing-mcp-servers/importing-mcp-servers-via-dev-first-approach).
+However, **Choreo API Controller (apictl)** allows you to create and deploy MCP Servers without using the Publisher Portal. For more information on adding MCP Servers, see [Importing MCP Servers Via Dev First Approach]({{base_path}}/install-and-setup/setup/api-controller/managing-mcp-servers/importing-mcp-servers-via-dev-first-approach).
 
 ## Get MCP Servers in an environment
 

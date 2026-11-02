@@ -3,7 +3,7 @@
 ## Add Applications in an environment
 
 You can add Applications via the Developer Portal.
-However, **WSO2 API Controller (apictl)** allows you to create Applications without using the Developer Portal. For more information on adding Applications, see [Migrating Apps to Different Environments]({{base_path}}/install-and-setup/setup/api-controller/managing-applications/migrating-applications-to-different-environments).
+However, **Choreo API Controller (apictl)** allows you to create Applications without using the Developer Portal. For more information on adding Applications, see [Migrating Apps to Different Environments]({{base_path}}/install-and-setup/setup/api-controller/managing-applications/migrating-applications-to-different-environments).
 
 ## Get Applications in an environment
 

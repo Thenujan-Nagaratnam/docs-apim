@@ -1,6 +1,6 @@
-# Getting Started with WSO2 API Controller (apictl)
+# Getting Started with Choreo API Controller (apictl)
 
-**WSO2 API Controller (apictl)** is a command-line tool providing the capability to move APIs, API Products, and Applications across environments and to perform CI/CD operations. It can also be used to perform these same tasks on a Kubernetes deployment. Furthermore, it can perform Choreo Micro Integrator (Choreo MI) server specific operations such as monitoring Synapse artifacts and performing MI management/administrative tasks from the command line.
+**Choreo API Controller (apictl)** is a command-line tool providing the capability to move APIs, API Products, and Applications across environments and to perform CI/CD operations. It can also be used to perform these same tasks on a Kubernetes deployment. Furthermore, it can perform Choreo Micro Integrator (Choreo MI) server specific operations such as monitoring Synapse artifacts and performing MI management/administrative tasks from the command line.
 
 ## Download and initialize the apictl
 

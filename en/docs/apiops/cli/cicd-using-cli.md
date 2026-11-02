@@ -4,7 +4,7 @@ When you implement CI/CD for your APIs, there are two approaches you can use.
 
 -   **Using the CLI**
 
-    Choreo API Manager (Choreo API-M) supports OpenAPI/Swagger specifications to create APIs. **WSO2 API Controller (apictl)** can generate projects with Swagger/OpenAPI specifications without using the API Publisher in Choreo API-M. This powerful feature can be used to design pipelines that depend on Swagger/OpenAPI specifications.   
+    Choreo API Manager (Choreo API-M) supports OpenAPI/Swagger specifications to create APIs. **Choreo API Controller (apictl)** can generate projects with Swagger/OpenAPI specifications without using the API Publisher in Choreo API-M. This powerful feature can be used to design pipelines that depend on Swagger/OpenAPI specifications.   
 
     Based on the API Project generation, a powerful pipeline for API automation can be developed using OpenAPI/Swagger. This allows rapid API development and increases developer productivity.
 

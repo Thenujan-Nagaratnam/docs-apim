@@ -1,6 +1,6 @@
 # Importing APIs Via Dev First Approach
 
-**WSO2 API Controller (apictl)** allows you to create and deploy APIs without using the Publisher Portal of the Choreo API Manager (Choreo API-M). You can use this feature to create an API **from scratch** or **using an existing Swagger or Open API specification** and then deploy it to the desired Choreo API-M environment.
+**Choreo API Controller (apictl)** allows you to create and deploy APIs without using the Publisher Portal of the Choreo API Manager (Choreo API-M). You can use this feature to create an API **from scratch** or **using an existing Swagger or Open API specification** and then deploy it to the desired Choreo API-M environment.
 
 !!! info
     **Before you begin** 

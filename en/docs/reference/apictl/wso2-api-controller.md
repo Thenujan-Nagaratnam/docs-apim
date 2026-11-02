@@ -1,6 +1,6 @@
-# WSO2 API Controller (APICTL)
+# Choreo API Controller (APICTL)
 
-The **WSO2 API Controller (apictl)** is the command-line tool of Choreo API Manager. This allows you to move APIs, API Products, and Applications across API-M environments and to perform CI/CD operations. It can also be used to perform these same tasks on a Kubernetes deployment.
+The **Choreo API Controller (apictl)** is the command-line tool of Choreo API Manager. This allows you to move APIs, API Products, and Applications across API-M environments and to perform CI/CD operations. It can also be used to perform these same tasks on a Kubernetes deployment.
 
 ## Get Started
 

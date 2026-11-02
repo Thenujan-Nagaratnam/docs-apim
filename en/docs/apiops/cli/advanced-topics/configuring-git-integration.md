@@ -1,6 +1,6 @@
 #  Configuring Git Integration
 
-**WSO2 API Controller (apictl)** natively supports identifying APIs or any other types of projects in a Git repository and seamlessly deploying the changes of the projects to a given Choreo API Manager (Choreo API-M) environment. This topic is regarding some of the configurations that you can use to optimize the Git integration functionality.
+**Choreo API Controller (apictl)** natively supports identifying APIs or any other types of projects in a Git repository and seamlessly deploying the changes of the projects to a given Choreo API Manager (Choreo API-M) environment. This topic is regarding some of the configurations that you can use to optimize the Git integration functionality.
 
 ## Enabling project deletion via Git integration
 

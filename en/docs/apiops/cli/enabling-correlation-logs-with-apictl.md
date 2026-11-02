@@ -1,6 +1,6 @@
 # Enabling Correlation Logs with apictl
 
-**WSO2 API Controller (apictl)** allows you to enable/disable correlation logs in Choreo API Manager (Choreo API-M) without a server restart. (For more information on correlation logs support in Choreo API-M, see [Monitoring Correlation Logs]({{base_path}}/monitoring/observability/monitoring-correlation-logs)) 
+**Choreo API Controller (apictl)** allows you to enable/disable correlation logs in Choreo API Manager (Choreo API-M) without a server restart. (For more information on correlation logs support in Choreo API-M, see [Monitoring Correlation Logs]({{base_path}}/monitoring/observability/monitoring-correlation-logs)) 
 
 ## Get the correlation logging components in an environment
 

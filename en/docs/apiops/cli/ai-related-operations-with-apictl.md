@@ -1,7 +1,7 @@
 # AI related operations with apictl
 
 To ensure that the Marketplace Assistant is fully informed about all published APIs and API Products, it is essential to update the vector database.
-You can use the **WSO2 API Controller (apictl)** to keep the vector database upto date.
+You can use the **Choreo API Controller (apictl)** to keep the vector database upto date.
 
 First you have to download and initialize the apictl.
 

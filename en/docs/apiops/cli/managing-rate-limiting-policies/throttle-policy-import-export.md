@@ -1,6 +1,6 @@
 # Managing Rate Limiting Policies
 
-WSO2 API Controller (apictl) allows the following actions on rate limiting Policies.
+Choreo API Controller (apictl) allows the following actions on rate limiting Policies.
 
 1. Get rate limiting policies in an environment.
 2. Delete rate limiting policies from an environment.

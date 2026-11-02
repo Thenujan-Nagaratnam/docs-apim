@@ -308,7 +308,7 @@ See the topics given below to manage APIs, API products, Apps, etc. in the API-M
 <table>
     <tr>
         <th>
-            <a href="{{base_path}}/install-and-setup/setup/api-controller/getting-started-with-wso2-api-controller">Getting Started with WSO2 API Controller</a>
+            <a href="{{base_path}}/install-and-setup/setup/api-controller/getting-started-with-wso2-api-controller">Getting Started with Choreo API Controller</a>
         </th>
         <td>
             Explains how to set up the API Controller.
