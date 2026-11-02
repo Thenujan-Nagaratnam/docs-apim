@@ -49,7 +49,7 @@ Follow the instructions below to obtain user profile information with OpenID con
          "KoNDleSrF3naXWwhavao4bBoMYca"
       ],
       "azp": "KoNDleSrF3naXWwhavao4bBoMYca",
-      "organization": "WSO2",
+      "organization": "Choreo",
       "iss": "https://172.16.2.111:9443/oauth2/token",
       "exp": 1511950413,
       "iat": 1511946813,
@@ -76,7 +76,7 @@ The response will be a JSON payload as shown below:
 ``` java
 {
   "sub": "user1@carbon.super",
-  "organization": "WSO2",
+  "organization": "Choreo",
   "email": "user1@gmail.com"
 }
 ```

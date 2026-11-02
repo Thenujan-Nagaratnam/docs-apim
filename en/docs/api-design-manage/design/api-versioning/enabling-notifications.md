@@ -44,7 +44,7 @@ Follow the instructions below to enable notifications for new API versions:
           "Class":"org.wso2.carbon.apimgt.impl.notification.NewAPIVersionEmailNotifier",
           "ClaimsRetrieverImplClass":"org.wso2.carbon.apimgt.impl.token.DefaultClaimsRetriever",
           "Title": "Version $2 of $1 Released",
-          "Template": " <html> <body> <h3 style=\"color:Black;\">We’re happy to announce the arrival of the next major version $2 of $1 API which is now available in Our Developer Portal.</h3><a href=\"https://localhost:9443/devportal\">Click here to Visit WSO2 API Developer Portal</a></body></html>" 
+          "Template": " <html> <body> <h3 style=\"color:Black;\">We’re happy to announce the arrival of the next major version $2 of $1 API which is now available in Our Developer Portal.</h3><a href=\"https://localhost:9443/devportal\">Click here to Visit Choreo API Developer Portal</a></body></html>" 
         }]
       }]
     ```

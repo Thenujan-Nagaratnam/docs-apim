@@ -31,7 +31,7 @@ Regardless of the authorization server you use, ensure the following are configu
     - Revoke Endpoint (optional)
 
 2. **Create an OAuth client application** - Create an OAuth 2.0 client application in your authorization server with:
-    - An appropriate name (e.g., `WSO2-API-Client`)
+    - An appropriate name (e.g., `Choreo-API-Client`)
     - Required grant types (e.g., `client_credentials` for machine-to-machine communication)
     - Scopes that match your API requirements
 

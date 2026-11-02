@@ -26,7 +26,7 @@ Follow the instructions below to create the custom event publisher.
          ```xml
           <repository>
               <id>wso2-nexus</id>
-              <name>WSO2 internal Repository</name>
+              <name>Choreo internal Repository</name>
               <url>https://maven.wso2.org/nexus/content/groups/wso2-public/</url>
               <releases>
                   <enabled>true</enabled>

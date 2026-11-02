@@ -25,7 +25,7 @@ Add the `wso2-nexus` repository to the `pom.xml` file.
 ```code
     <repository>
         <id>wso2-nexus</id>
-        <name>WSO2 internal Repository</name>
+        <name>Choreo internal Repository</name>
         <url>https://maven.wso2.org/nexus/content/groups/wso2-public/</url>
         <releases>
             <enabled>true</enabled>

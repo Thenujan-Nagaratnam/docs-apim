@@ -390,7 +390,7 @@ High-performance language models through Mistral's API.
     from langchain_openai import ChatOpenAI
     from langchain_core.messages import HumanMessage
 
-    # Configure LangChain OpenAI to use Mistral through WSO2 proxy
+    # Configure LangChain OpenAI to use Mistral through Choreo proxy
     llm = ChatOpenAI(
         model="mistral-small-latest",
         api_key="dummy-api-key",

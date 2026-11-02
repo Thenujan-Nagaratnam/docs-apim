@@ -30,7 +30,7 @@ processors:
   resource:
     attributes:
     - key: service.name
-      value: "WSO2-APIM"
+      value: "Choreo-APIM"
       action: upsert
 
 exporters:
@@ -57,7 +57,7 @@ Replace `<backend-host>` with the hostname of your observability backend's OTLP 
 
 - The `filelog` receiver tails the `wso2carbon.log` file.
 - The `batch` processor groups log records into batches before they are exported, reducing the number of requests sent to the backend.
-- The `resource` processor tags each log record with the service name `WSO2-APIM`.
+- The `resource` processor tags each log record with the service name `Choreo-APIM`.
 - The `otlp` exporter sends the logs to your backend over gRPC.
 
 

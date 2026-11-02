@@ -300,7 +300,7 @@ The steps to create the application and generate client secrets remain the same 
 
 ### Map Application in Developer Portal
 
-When an application is created in the WSO2 Developer Portal, it must be mapped to an existing application created in Microsoft Entra ID.
+When an application is created in the Choreo Developer Portal, it must be mapped to an existing application created in Microsoft Entra ID.
 
 1. Navigate to the **Production Keys** section of the application.
 2. Click **Provide Existing OAuth Keys**.

@@ -8,7 +8,7 @@ For example, let’s say the API admin wants to allow only corporate email addre
 
 ```json
 "wso2-email-rule": {
-            "description": "Should be a WSO2 email.",
+            "description": "Should be a Choreo email.",
             "given": "$",
             "severity": "error",
             "then": {

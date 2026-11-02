@@ -329,14 +329,14 @@ You have to create and add a certificate for the IP/domain name in order to over
     What is the name of your organizational unit?
         [Unknown]:  
     What is the name of your organization?
-        [Unknown]:  WSO2
+        [Unknown]:  Choreo
     What is the name of your City or Locality?
         [Unknown]:  Mountain View
     What is the name of your State or Province?
         [Unknown]:  CA
     What is the two-letter country code for this unit?
         [Unknown]:  US
-    Is CN=*.foo.com, OU=Unknown, O=WSO2, L=Mountain View, ST=CA, C=US correct?
+    Is CN=*.foo.com, OU=Unknown, O=Choreo, L=Mountain View, ST=CA, C=US correct?
         [no]:  yes
     ```
 

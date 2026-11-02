@@ -59,7 +59,7 @@ Before continuing with the setup, make sure you have the following:
     ```bash
     export ANTHROPIC_BASE_URL="<ANTHROPIC AI API EXPOSED URL>"
     export ANTHROPIC_AUTH_TOKEN="dummy-value"
-    export ANTHROPIC_CUSTOM_HEADERS="ApiKey: <WSO2 API KEY>"
+    export ANTHROPIC_CUSTOM_HEADERS="ApiKey: <Choreo API KEY>"
     ```
 
     !!! Note
@@ -77,7 +77,7 @@ Before continuing with the setup, make sure you have the following:
             "env": {
                 "ANTHROPIC_BASE_URL": "<ANTHROPIC AI API EXPOSED URL>",
                 "ANTHROPIC_AUTH_TOKEN": "dummy-value",
-                "ANTHROPIC_CUSTOM_HEADERS": "ApiKey: <WSO2 API KEY>"
+                "ANTHROPIC_CUSTOM_HEADERS": "ApiKey: <Choreo API KEY>"
             }
         }
         ```

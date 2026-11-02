@@ -298,7 +298,7 @@ The structure of the `api.yaml` file follows a specific format as shown below fo
         advertiseInfo:
           advertised: false
           apiOwner: admin
-          vendor: WSO2
+          vendor: Choreo
         gatewayVendor: wso2
         gatewayType: wso2/synapse
         asyncTransportProtocols: []
@@ -349,7 +349,7 @@ The structure of the `api.yaml` file follows a specific format as shown below fo
 - **additionalPropertiesMap**: A map containing additional custom metadata.
 - **accessControl**: The type of access control applied to the API.
 - **accessControlRoles**: The roles that have permissions to view or modify the API (e.g., `internal/publisher`).
-- **gatewayVendor**: The vendor of the API gateway (e.g., `WSO2`).
+- **gatewayVendor**: The vendor of the API gateway (e.g., `Choreo`).
 - **gatewayType**: The type of the API gateway used (e.g., `wso2/synapse`, `wso2/apk`).
 - **asyncTransportProtocols**: List of supported asynchronous transport protocols, such as `HTTP` and `HTTPS`.
 - **organizationId**: The ID of the organization associated with the API (e.g., `carbon.super`).
@@ -412,4 +412,4 @@ The structure of the `api.yaml` file follows a specific format as shown below fo
 ### **Advertise Information**
 
 - **apiOwner**: The owner of the API.
-- **vendor**: The vendor providing the API (e.g., `WSO2`).
+- **vendor**: The vendor providing the API (e.g., `Choreo`).

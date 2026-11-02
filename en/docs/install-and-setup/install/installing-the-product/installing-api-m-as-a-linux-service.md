@@ -49,15 +49,15 @@ Extract the WSO2 product to a preferred directory in your machine and set the en
 
     case "$1" in
     start)
-       echo "Starting the WSO2 Server ..."
+       echo "Starting the Choreo Server ..."
        su -c "${startcmd}" user1
     ;;
     restart)
-       echo "Re-starting the WSO2 Server ..."
+       echo "Re-starting the Choreo Server ..."
        su -c "${restartcmd}" user1
     ;;
     stop)
-       echo "Stopping the WSO2 Server ..."
+       echo "Stopping the Choreo Server ..."
        su -c "${stopcmd}" user1
     ;;
     *)
@@ -72,11 +72,11 @@ Extract the WSO2 product to a preferred directory in your machine and set the en
 
     !!! info
 
-        If you want to keep the scripts in a location other than `/etc/init.d/` folder, you can add a symbolic link to the script in `/etc/init.d/` and keep the actual script in a separate location. Say your script name is prodserver and it is in `/opt/WSO2/` folder, then the commands for adding a link to `/etc/init.d/` is as follows:
+        If you want to keep the scripts in a location other than `/etc/init.d/` folder, you can add a symbolic link to the script in `/etc/init.d/` and keep the actual script in a separate location. Say your script name is prodserver and it is in `/opt/Choreo/` folder, then the commands for adding a link to `/etc/init.d/` is as follows:
 
-    -   Make executable: `sudo chmod a+x /opt/WSO2/prodserver            `
+    -   Make executable: `sudo chmod a+x /opt/Choreo/prodserver            `
 
-    -   Add a link to `/etc/init.d/` : `sudo ln -snf /opt/WSO2/prodserver /etc/init.d/prodserver           `
+    -   Add a link to `/etc/init.d/` : `sudo ln -snf /opt/Choreo/prodserver /etc/init.d/prodserver           `
 
 
 3.  Install the startup script to respective run levels using the `update-rc.d` command. For example, give the following command for the sample script shown in step 1:

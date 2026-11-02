@@ -77,7 +77,7 @@ Codex CLI can be configured to use a custom OpenAI-compatible provider by updati
     model_provider = "openaicustom"
 
     [model_providers.openaicustom]
-    name = "WSO2 OPEN AI PROXY"
+    name = "Choreo OPEN AI PROXY"
     base_url = "<OPENAI AI API EXPOSED URL>"
     env_key = "OPENAI_AUTH_TOKEN"
     wire_api = "responses"
@@ -91,7 +91,7 @@ Codex CLI can be configured to use a custom OpenAI-compatible provider by updati
     model_provider = "openaicustom"
 
     [model_providers.openaicustom]
-    name = "WSO2 OPEN AI PROXY"
+    name = "Choreo OPEN AI PROXY"
     base_url = "https://localhost:8243/openaiapi/2.3.0"
     env_key = "OPENAI_AUTH_TOKEN"
     wire_api = "responses"
@@ -110,7 +110,7 @@ Codex CLI can be configured to use a custom OpenAI-compatible provider by updati
     Export the API Key generated from Choreo API Manager:
 
     ```bash
-    export OPENAI_AUTH_TOKEN="<WSO2 API KEY>"
+    export OPENAI_AUTH_TOKEN="<Choreo API KEY>"
     ```
 
     !!! note

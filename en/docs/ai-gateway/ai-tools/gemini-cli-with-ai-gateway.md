@@ -73,7 +73,7 @@ Gemini relies entirely on environment variables for configuration.
 
     ```bash
     export GOOGLE_GEMINI_BASE_URL="<GEMINI AI API EXPOSED URL>"
-    export GEMINI_API_KEY="<WSO2 API KEY>"
+    export GEMINI_API_KEY="<Choreo API KEY>"
     ```
 
     !!! note

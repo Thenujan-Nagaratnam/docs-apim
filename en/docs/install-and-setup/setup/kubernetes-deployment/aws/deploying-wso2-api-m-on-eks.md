@@ -209,7 +209,7 @@ Generate a new JKS keystore with the following command:
 ```bash
 keytool -genkey -alias wso2carbon -keyalg RSA -keysize 2048 -validity 3650 \
   -keystore wso2carbon.jks \
-  -dname "CN=<your-domain>, OU=MS,O=WSO2,L=Colombo,ST=Colombo,C=LK" \
+  -dname "CN=<your-domain>, OU=MS,O=Choreo,L=Colombo,ST=Colombo,C=LK" \
   -ext san=dns:<your-domain>,dns:gateway.<your-domain>,dns:localhost \
   -storepass wso2carbon -keypass wso2carbon
 ```

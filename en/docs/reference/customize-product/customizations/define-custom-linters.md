@@ -8,7 +8,7 @@ Let’s see how to enforce a custom rule to validate an email address filed to c
 {
     "rules": {
         "wso2-email-rule": {
-            "description": "Should be a WSO2 email.",
+            "description": "Should be a Choreo email.",
             "given": "$",
             "severity": "error",
             "then": {

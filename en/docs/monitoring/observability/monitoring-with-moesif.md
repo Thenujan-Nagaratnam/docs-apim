@@ -44,7 +44,7 @@ processors:
   resource:
     attributes:
     - key: service.name
-      value: "WSO2-APIM"
+      value: "Choreo-APIM"
       action: upsert
 
 exporters:
@@ -70,7 +70,7 @@ service:
 Replace `<YOUR_MOESIF_APPLICATION_ID>` with the Collector Application ID you obtained in [Step 1](#step-1-create-a-moesif-account-and-obtain-an-application-id).
 
 - The `filelog` receiver tails the `wso2carbon.log` file.
-- The `resource` processor tags each log record with the service name `WSO2-APIM`.
+- The `resource` processor tags each log record with the service name `Choreo-APIM`.
 - The `otlphttp/logs` exporter sends logs to Moesif's OTLP HTTP endpoint with your Application ID for authentication.
 
 For more details on Moesif's OpenTelemetry integration, see the [Moesif OpenTelemetry Integration Guide](https://www.moesif.com/docs/server-integration/open-telemetry/).

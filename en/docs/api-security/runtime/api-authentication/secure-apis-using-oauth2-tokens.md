@@ -180,7 +180,7 @@ Each tenant can define their name for the authorization header by following the 
                     "Class":"org.wso2.carbon.apimgt.impl.notification.NewAPIVersionEmailNotifier",
                     "ClaimsRetrieverImplClass":"org.wso2.carbon.apimgt.impl.token.DefaultClaimsRetriever",
                     "Title":"Version $2 of $1 Released",
-                    "Template":" <html> <body> <h3 style=\"color:Black;\">We’re happy to announce the arrival of the next major version $2 of $1 API which is now available in Our Developer Portal.</h3><a href=\"https://localhost:9443/devportal\">Click here to Visit WSO2 Developer Portal</a></body></html>"
+                    "Template":" <html> <body> <h3 style=\"color:Black;\">We’re happy to announce the arrival of the next major version $2 of $1 API which is now available in Our Developer Portal.</h3><a href=\"https://localhost:9443/devportal\">Click here to Visit Choreo Developer Portal</a></body></html>"
                     }
                 ]
             }
