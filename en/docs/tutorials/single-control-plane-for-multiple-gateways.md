@@ -227,7 +227,7 @@ Configure APK in Kubernetes Cluster as explained in [APK as Gateway in APIM Depl
     helm repo update
     ``` 
 
-5. Install the Kubernetes Gateway components and start WSO2 API Platform For Kubernetes. Consider apk as the <chart-name> for this guide. As the --version of this command, use the version of the release you used in point 3 above. It will take a few minutes for the deployment to complete.
+5. Install the Kubernetes Gateway components and start Choreo API Platform For Kubernetes. Consider apk as the <chart-name> for this guide. As the --version of this command, use the version of the release you used in point 3 above. It will take a few minutes for the deployment to complete.
 
     ``` 
     helm install apk wso2apk/apk-helm --version 1.3.0 -f https://raw.githubusercontent.com/wso2/apk/main/helm-charts/samples/apk/1.3.0-cp-enabled-values.yaml -n apk
@@ -291,7 +291,7 @@ Configure APK in Kubernetes Cluster as explained in [APK as Gateway in APIM Depl
         roleName: wso2agent-role
     ``` 
 
-9. Install the Kubernetes Gateway Agent components to start WSO2 API Platform For Kubernetes (APK). Consider apk as the <chart-name> for this guide. As the --version of this command, use the version of the release you used in point 3 above and use the changed values.yaml you used above. It will take a few minutes for the deployment to complete.
+9. Install the Kubernetes Gateway Agent components to start Choreo API Platform For Kubernetes (APK). Consider apk as the <chart-name> for this guide. As the --version of this command, use the version of the release you used in point 3 above and use the changed values.yaml you used above. It will take a few minutes for the deployment to complete.
 
     ``` 
     helm install apim-apk-agent wso2apkagent/apim-apk-agent --version 1.3.0 -f <path-to-values.yaml> -n apk
