@@ -108,7 +108,7 @@ Follow the instructions below to configure Kerberos Grant using the Identity Se
 
 5.  Configure OAuth2 with IWA as an allowed grant type.
 
-    1.  Sign in to the WSO2 Identity (WSO2 IS) Management Console.  
+    1.  Sign in to the WSO2 Identity (Choreo IS) Management Console.  
         `https://<Server-Host>:9443/carbon`
     2.  Navigate to the **Main** menu, click **Add** under the **Service
         Providers** menu. `                       `

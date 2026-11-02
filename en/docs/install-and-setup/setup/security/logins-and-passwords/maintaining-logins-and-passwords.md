@@ -83,7 +83,7 @@ Follow the instructions below to change the default admin password:
 
 ## Setup an e-mail login
 
-1. Follow the steps from Step 1 to Step 5 given in [Email Authentication](https://is.docs.wso2.com/en/5.10.0/learn/using-email-address-as-the-username/) in the WSO2 IS documentation.
+1. Follow the steps from Step 1 to Step 5 given in [Email Authentication](https://is.docs.wso2.com/en/5.10.0/learn/using-email-address-as-the-username/) in the Choreo IS documentation.
 
 2. Define the complete username with the tenant domain under the API-M throttling related sections in the `<API-M_HOME>/repository/conf/deployment.toml` file.
 
@@ -207,10 +207,10 @@ Follow the instructions below to overcome the latter mentioned limitation:
 
 1. Write a custom authenticator to retrieve the tenant domain of the user.
 
-     For information on writing a custom authenticator, see [Creating Custom Authenticators](https://is.docs.wso2.com/en/5.10.0/develop/writing-a-custom-local-authenticator/) in the WSO2 IS documentation.
+     For information on writing a custom authenticator, see [Creating Custom Authenticators](https://is.docs.wso2.com/en/5.10.0/develop/writing-a-custom-local-authenticator/) in the Choreo IS documentation.
 
 2. Write a custom login page where the user can enter the tenant domain, which is then added to the authenticator context.
 
-     For information on writing a custom login page, see [Customizing Login Pages](https://is.docs.wso2.com/en/5.10.0/develop/customizing-login-pages-for-service-providers/) in the WSO2 IS documentation.
+     For information on writing a custom login page, see [Customizing Login Pages](https://is.docs.wso2.com/en/5.10.0/develop/customizing-login-pages-for-service-providers/) in the Choreo IS documentation.
 
 3. Write a custom provisioning handler to provision the user in the tenant domain that is maintained in the context.

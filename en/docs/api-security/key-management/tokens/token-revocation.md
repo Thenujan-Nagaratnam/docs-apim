@@ -16,7 +16,7 @@ The parameters required to invoke the following API are as follows:
 
      `<clientId>:<clientSecret>` Thereafter, enter the encoded value for this parameter.
 
--   `token_type_hint` = This parameter is **optional**. If you do not specify this parameter, then Choreo Identity Server (WSO2 IS) will search in both key spaces (access and refresh) and if it finds a matching token then it will be revoked. Therefore, if this parameter it not specified the token revocation process takes longer. However, if you specify this parameter then WSO2 IS only searches in the respective token key space, hence the token revocation process is much faster.
+-   `token_type_hint` = This parameter is **optional**. If you do not specify this parameter, then Choreo Identity Server (Choreo IS) will search in both key spaces (access and refresh) and if it finds a matching token then it will be revoked. Therefore, if this parameter it not specified the token revocation process takes longer. However, if you specify this parameter then Choreo IS only searches in the respective token key space, hence the token revocation process is much faster.
 
     === "Format"
         ```bash

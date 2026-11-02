@@ -1,6 +1,6 @@
-# Pattern 6: All-in-One with WSO2 IS as Key Manager
+# Pattern 6: All-in-One with Choreo IS as Key Manager
 
-This pattern deploys Choreo API Manager as a single All-in-One node with Choreo Identity Server 7.x acting as a third-party Key Manager. Token issuance and validation are delegated to WSO2 IS, which runs as a separate component in the same Kubernetes cluster.
+This pattern deploys Choreo API Manager as a single All-in-One node with Choreo Identity Server 7.x acting as a third-party Key Manager. Token issuance and validation are delegated to Choreo IS, which runs as a separate component in the same Kubernetes cluster.
 
 ## How Pattern 6 Differs from Earlier Patterns
 
@@ -13,11 +13,11 @@ This pattern deploys Choreo API Manager as a single All-in-One node with Choreo 
 | High availability | Yes (2 pods) | Gateway: Yes; KM: Yes; AIO: Optional | Optional |
 
 !!! note
-    WSO2 IS 7.x in this pattern acts as a **third-party Key Manager** only. The following limitations apply:
+    Choreo IS 7.x in this pattern acts as a **third-party Key Manager** only. The following limitations apply:
 
     - Tenancy is not supported.
-    - WSO2 IS 7.x cannot be configured as the Resident Key Manager — only as a third-party Key Manager.
-    - Role creation in WSO2 IS 7.x requires Choreo API Manager 4.4.0.5 update level or later.
+    - Choreo IS 7.x cannot be configured as the Resident Key Manager — only as a third-party Key Manager.
+    - Role creation in Choreo IS 7.x requires Choreo API Manager 4.4.0.5 update level or later.
 
 !!! warning "Pattern 6 requires the following before deploying:"
 
@@ -176,7 +176,7 @@ Pattern 6 requires two custom Docker images — one for Choreo API Manager and o
 
 #### 5.2 — Create the Choreo Identity Server Dockerfile
 
-WSO2 IS 7.x needs a custom image that includes the APIM notification event handler JAR. This JAR enables IS to notify APIM when tokens are revoked.
+Choreo IS 7.x needs a custom image that includes the APIM notification event handler JAR. This JAR enables IS to notify APIM when tokens are revoked.
 
 !!! note "Choosing a base image"
     - **DockerHub** (`wso2/wso2is:7.2.0`) — packages the GA release. Suitable for evaluation and development.
@@ -225,7 +225,7 @@ WSO2 IS 7.x needs a custom image that includes the APIM notification event handl
 
 ### Step 6 — Extract APIM Keystores { #step-6 }
 
-WSO2 IS uses a self-signed certificate for its HTTPS endpoints. APIM calls IS over the Kubernetes service name `is-identity-server:9443`, so APIM must trust that certificate before it starts. Extract the default APIM keystores now so you can import the IS certificate into the truststore after IS is running in [Step 8](#step-8).
+Choreo IS uses a self-signed certificate for its HTTPS endpoints. APIM calls IS over the Kubernetes service name `is-identity-server:9443`, so APIM must trust that certificate before it starts. Extract the default APIM keystores now so you can import the IS certificate into the truststore after IS is running in [Step 8](#step-8).
 
 1. Extract the default keystores from your APIM image:
 
@@ -551,8 +551,8 @@ Once both APIM and IS are running and DNS is configured, register IS as a Key Ma
     | JWKS URL | `https://is-identity-server:9443/oauth2/jwks` |
     | Username (connector config) | admin |
     | Password (connector config) | admin |
-    | WSO2 IS 7 API Resource Management Endpoint | `https://is-identity-server:9443/api/server/v1/api-resources` |
-    | WSO2 IS 7 Roles Endpoint | `https://is-identity-server:9443/scim2/v2/Roles` |
+    | Choreo IS 7 API Resource Management Endpoint | `https://is-identity-server:9443/api/server/v1/api-resources` |
+    | Choreo IS 7 Roles Endpoint | `https://is-identity-server:9443/scim2/v2/Roles` |
 
     !!! warning "Use the Kubernetes service name for operational endpoints"
         Operational endpoints (`Well-known URL`, `Token Endpoint`, `Revoke Endpoint`, etc.) must use `is-identity-server:9443` — the Kubernetes cluster DNS name for the IS service. APIM calls these from inside the cluster and cannot resolve `/etc/hosts` entries that map `wso2is.km` to an external IP.
@@ -603,7 +603,7 @@ All configurations in this section are made by editing your `values-apim.yaml` o
 !!! note
     Once all changes are in place, deploy using [Deploy with Custom Values](#section-6).
 
-The Helm charts for Choreo API Manager are available in the [WSO2 Helm Chart Repository](https://github.com/wso2/helm-apim/tree/4.7.x). For Choreo Identity Server, refer to the [WSO2 IS Kubernetes deployment documentation](https://is.docs.wso2.com/en/7.0.0/deploy/deploy-is-on-kubernetes/).
+The Helm charts for Choreo API Manager are available in the [WSO2 Helm Chart Repository](https://github.com/wso2/helm-apim/tree/4.7.x). For Choreo Identity Server, refer to the [Choreo IS Kubernetes deployment documentation](https://is.docs.wso2.com/en/7.0.0/deploy/deploy-is-on-kubernetes/).
 
 !!! note "Resource Naming Convention"
     Kubernetes resources created by the Helm charts follow this naming pattern:

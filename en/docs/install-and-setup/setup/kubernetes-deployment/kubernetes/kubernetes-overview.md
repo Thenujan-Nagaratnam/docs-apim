@@ -28,7 +28,7 @@ Components are separated into dedicated nodes for independent scaling and fault 
 | [Pattern 3 - Distributed Setup](am-pattern-3-acp-tm-gw.md) | Production with dedicated rate limiting control |
 | [Pattern 4 - Fully Distributed Setup](am-pattern-4-acp-tm-gw-km.md) | Fully distributed production setup |
 | [Pattern 5 - Simple Scalable with Dedicated Key Manager](am-pattern-5-all-in-one-gw-km.md) | Production with a separately deployed Key Manager |
-| [Pattern 6 - All-in-One with WSO2 IS as Key Manager](am-pattern-6-all-in-one-is-as-km.md) | Production with Choreo Identity Server as the Key Manager |
+| [Pattern 6 - All-in-One with Choreo IS as Key Manager](am-pattern-6-all-in-one-is-as-km.md) | Production with Choreo Identity Server as the Key Manager |
 
 ## Prerequisites
 

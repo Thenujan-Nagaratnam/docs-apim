@@ -4,7 +4,7 @@
     Please follow [Configuring Identity Server as IDP for SSO]({{base_path}}/develop/extending-api-manager/saml2-sso/configuring-identity-server-as-idp-for-sso) to configure Choreo Identity Server.
     This guide will assume you have already followed the above tutorial and configured the Identity Server as IDP for SSO.
 
-1. Add a new Identity Provider in Choreo Identity Server. For more details on configuring external IDPs in WSO2 IS, see [Adding and Configuring an Identity Provider](https://is.docs.wso2.com/en/5.10.0/learn/adding-and-configuring-an-identity-provider/) .
+1. Add a new Identity Provider in Choreo Identity Server. For more details on configuring external IDPs in Choreo IS, see [Adding and Configuring an Identity Provider](https://is.docs.wso2.com/en/5.10.0/learn/adding-and-configuring-an-identity-provider/) .
 
     -   **Identity Provider Name**: ExternalIS
     -   Do the following changes under **Federated Authenticators** &gt; **SAML2 Web SSO Configurations**

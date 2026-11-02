@@ -1,18 +1,18 @@
-# Configure WSO2 IS 6.x as a Key Manager
+# Configure Choreo IS 6.x as a Key Manager
 
-Choreo API Manager supports multiple Key Managers. As a result, Choreo API Manager is prepacked with an inbuilt resident Key Manager and it has the inbuilt capability of configuring Choreo Identity Server (WSO2 IS) as a Key Manager.
+Choreo API Manager supports multiple Key Managers. As a result, Choreo API Manager is prepacked with an inbuilt resident Key Manager and it has the inbuilt capability of configuring Choreo Identity Server (Choreo IS) as a Key Manager.
 
-Follow the steps given below to configure WSO2 IS 6.x as a Key Manager component
+Follow the steps given below to configure Choreo IS 6.x as a Key Manager component
 
 !!! info
-    This document provides instructions on configuring **Choreo Identity Server versions before 7.x** as a Key Manager. If you are using **Choreo Identity Server 7.x**, see [Configure WSO2 IS Key Manager]({{base_path}}/api-security/key-management/third-party-key-managers/configure-wso2is7-connector).
+    This document provides instructions on configuring **Choreo Identity Server versions before 7.x** as a Key Manager. If you are using **Choreo Identity Server 7.x**, see [Configure Choreo IS Key Manager]({{base_path}}/api-security/key-management/third-party-key-managers/configure-wso2is7-connector).
 
-## Step 1 - Configure WSO2 IS
+## Step 1 - Configure Choreo IS
 
 1. Download and install the [Choreo Identity Server 6.0.0 or 6.1.0](https://wso2.com/identity-server/).
      
       If you downloaded the archive, extract it.
-     `<IS_HOME>` refers to the root folder of the extracted WSO2 IS.
+     `<IS_HOME>` refers to the root folder of the extracted Choreo IS.
    
       <div class="admonition tip">
       <p class="admonition-title">Tip</p>
@@ -86,7 +86,7 @@ Follow the steps given below to configure WSO2 IS 6.x as a Key Manager component
     custom_webapps = ["/keymanager-operations/"]
     ```
 
-3. Download the [WSO2 IS Connector]({{base_path}}/assets/attachments/administer/wso2is-extensions-1.8.8.zip).
+3. Download the [Choreo IS Connector]({{base_path}}/assets/attachments/administer/wso2is-extensions-1.8.8.zip).
 
 4. Extract the distribution and copy the following JAR files to the `<IS_HOME>/repository/components/dropins` directory.
 

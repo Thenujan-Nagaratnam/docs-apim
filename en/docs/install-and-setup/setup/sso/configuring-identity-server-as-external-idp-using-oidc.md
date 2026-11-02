@@ -31,7 +31,7 @@ Choreo API Manager uses the OIDC Single Sign-On feature by default. This documen
 
 ### Step - 1 Configure the Service Provider
 
-1.  Sign in to the Management Console of WSO2 IS by browsing the following URL:  
+1.  Sign in to the Management Console of Choreo IS by browsing the following URL:  
 
     ```
     https://{is-ip}:9444/console
@@ -97,7 +97,7 @@ Choreo API Manager uses the OIDC Single Sign-On feature by default. This documen
 
 Import the Keymanager certificate to the Choreo API Manager `client-truststore.jks` using the following steps.
 
-1.  Export the WSO2 IS certificate.
+1.  Export the Choreo IS certificate.
 
     === "On Mac/Linux"
         ```bash

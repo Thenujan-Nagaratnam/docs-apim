@@ -1,6 +1,6 @@
 # Configuring Identity Server as External IDP using SAML
 
-The Single Sign-On with the SAML 2.0 feature in Choreo API Manager is implemented according to the SAML 2.0 browser-based SSO support facilitated by Choreo Identity Server(WSO2 IS). This feature is available in all WSO2 IS packs from 4.1.0 onwards. The version used in this guide is WSO2 IS 7.x
+The Single Sign-On with the SAML 2.0 feature in Choreo API Manager is implemented according to the SAML 2.0 browser-based SSO support facilitated by Choreo Identity Server(Choreo IS). This feature is available in all Choreo IS packs from 4.1.0 onwards. The version used in this guide is Choreo IS 7.x
 
 Choreo Identity Server acts as an identity service provider of systems enabled with single sign-on, while the Web applications act as SSO service providers. Using this feature, you can configure SSO with SAML 2.0 across the API Publisher and Developer Portal. After configuring, you can access the Developer Portal or the API Publisher with a single authentication attempt.
 
@@ -11,7 +11,7 @@ Choreo Identity Server acts as an identity service provider of systems enabled w
 -   Download the Identity Server distribution from [https://wso2.com/identity-and-access-management/](https://wso2.com/identity-and-access-management/).
 
     !!! Tip
-        For testing purposes, if you want to run both the Choreo API Manager and WSO2 IS server on the same server, go to the `<IS-Home>/repository/conf/deployment.toml` file and offset the port by 1 to Identity Server, by adding following configuration:
+        For testing purposes, if you want to run both the Choreo API Manager and Choreo IS server on the same server, go to the `<IS-Home>/repository/conf/deployment.toml` file and offset the port by 1 to Identity Server, by adding following configuration:
 
         ``` toml
         [server]
@@ -106,7 +106,7 @@ Choreo Identity Server acts as an identity service provider of systems enabled w
 
 Import the Keymanager certificate to the Choreo API Manager `client-truststore.jks` using the following steps.
 
-1.  Export the WSO2 IS certificate.
+1.  Export the Choreo IS certificate.
 
     === "On Mac/Linux"
         ```bash

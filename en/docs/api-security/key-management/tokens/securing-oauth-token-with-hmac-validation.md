@@ -3,7 +3,7 @@
 Implementing security measures in order to prevent the possible attacks is a need in using enterprise software. Keyed-Hash Message Authentication Code (HMAC) validation is such measure which involved a cryptographic hash function and used to verify both the data integrity and authentication of a Message as with any Message Authentication code. In this tutorial you will use the HMAC to validate the OAuth tokens created in Choreo API Manager and Choreo Identity Server.
 
 -   [Preventing miss-use of OAuth Tokens](#SecuringOAuthTokenwithHMACValidation-Preventingmiss-useofOAuthTokens)
--   [WSO2 IS Extension - OAuth Token Generator Extension](#SecuringOAuthTokenwithHMACValidation-WSO2ISExtension-OAuthTokenGeneratorExtension)
+-   [Choreo IS Extension - OAuth Token Generator Extension](#SecuringOAuthTokenwithHMACValidation-WSO2ISExtension-OAuthTokenGeneratorExtension)
 -   [Choreo API Manager extension - HMAC and timestamp verification handler](#SecuringOAuthTokenwithHMACValidation-WSO2APIManagerextension-HMACandtimestampverificationhandler)
 
 #### Preventing miss-use of OAuth Tokens
@@ -13,7 +13,7 @@ In API Manager, the main use case of HMAC is preventing miss-use of expired OAut
 If an attacker uses random tokens to send API requests, API Manager will try to verify the token and it will hit through the critical path of verification. This is a costly transaction and it can cause high latencies and instability in API Manager clusters. Implementation of this particular solution is done using extensions developed for standard extension points of Choreo API Manager and Choreo Identity Server.
 
 ![]({{base_path}}/assets/attachments/103334788/103334789.png)
-#### **WSO2 IS Extension - OAuth Token Generator Extension**
+#### **Choreo IS Extension - OAuth Token Generator Extension**
 
 Add the following configuration to the `<APIM_HOME>/repository/conf/deployment.toml` in order to enable Keyed-Hash Message Authentication Code (HMAC) validation via the HMAC OAuth handler.
 
@@ -27,7 +27,7 @@ token_generator="com.sample.lahiru.wso2.hmac.oauth"
     More information on developing OAuth token generator extensions can be found [here](https://is.docs.wso2.com/en/5.10.0/learn/extension-points-for-oauth/#oauth-token-generator) . Code for this particular solution can be found in [oauth-hmac-extension](https://github.com/lahirus/oauth-hmac-extension/blob/master/src/main/java/com/sample/lahiru/wso2/hmac/oauth/OAuthHMACTokenIssuer.java) GitHub repository .
 
 
-This extension is responsible for enhancing the OAuth token with HMAC(Hash-based Message Authentication Code), so that above mentioned attacks will be less effective. Following two parts will be added to the token in addition to the default token created in WSO2 IS.
+This extension is responsible for enhancing the OAuth token with HMAC(Hash-based Message Authentication Code), so that above mentioned attacks will be less effective. Following two parts will be added to the token in addition to the default token created in Choreo IS.
 
 -   HMAC
 

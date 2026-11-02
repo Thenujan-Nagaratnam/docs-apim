@@ -45,7 +45,7 @@ For more information on setting up Choreo Identity Server 7.1.0, see [Setup Chor
 
     ![Claim view]({{base_path}}/assets/img/design/b2b/claim-view.png) 
 
-5. Configure WSO2 IS 7.1 as a federated identity provider for API Manager. Create a new identity provider by selecting `Identity Providers` → `Add`, and then set a name for the IDP.
+5. Configure Choreo IS 7.1 as a federated identity provider for API Manager. Create a new identity provider by selecting `Identity Providers` → `Add`, and then set a name for the IDP.
 
 6. Expand `Claim Configuration` and then `Basic Claim Configuration`. Select the `Define Custom Claim Dialect` radio button, and add the required claim mappings using the `Add Claim Mapping` button.
 
@@ -54,7 +54,7 @@ For more information on setting up Choreo Identity Server 7.1.0, see [Setup Chor
     ![Claim config]({{base_path}}/assets/img/design/b2b/claim-config.png) 
 
     !!! note
-        `org_name`, `org_id`, `username`, and `groups` are OIDC claims sent from WSO2 IS. If an external IDP is configured, map the corresponding claims.
+        `org_name`, `org_id`, `username`, and `groups` are OIDC claims sent from Choreo IS. If an external IDP is configured, map the corresponding claims.
 
 
 8. Under `Role Configuration`, map the IDP group `developer` to the local role `Internal/subscriber`. Configure the other groups similarly.
@@ -103,14 +103,14 @@ First, map the organizations in the Identity Server to API Manager.
 	!!! note 
         You cannot use `admin/admin` for this step because the locally created admin user does not belong to any organization.
 
-2. Go to the `Organizations` tab and select `Register Organization`. Use the organization IDs that you obtained during the organization registration step in WSO2 IS.
+2. Go to the `Organizations` tab and select `Register Organization`. Use the organization IDs that you obtained during the organization registration step in Choreo IS.
 
     ![Register organizations]({{base_path}}/assets/img/design/b2b/register-org.png) 
 
 
 ## Register Organization-specific key managers
 
-WSO2 IS 7.1 provides the capability to register OAuth applications within organizations. As a result, it will have organization-specific URLs for OAuth-related operations. We will register organization-specific key managers and set visibility exclusively for users within the organization.
+Choreo IS 7.1 provides the capability to register OAuth applications within organizations. As a result, it will have organization-specific URLs for OAuth-related operations. We will register organization-specific key managers and set visibility exclusively for users within the organization.
 
 1. Log in to the Admin Portal using `orgadmin`, go to the `Key Managers` section, and add a new key manager.
 2. Provide a name and display name. Select the key manager type as `Choreo Identity Server 7`.

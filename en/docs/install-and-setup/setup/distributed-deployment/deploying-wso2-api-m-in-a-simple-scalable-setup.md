@@ -484,7 +484,7 @@ Follow the steps given below to configure the All-in-One nodes to communicate wi
 
     **Add Event Listener Configurations**:
 
-    The below configurations are only added to the All-in-One nodes if you are using the Resident Key Manager (resides in the All-in-One node). If you are using WSO2 IS as Key Manager, you need to add these in the IS node. Once you add the below configurations, the All-in-One node or Identity Server will listen to token revocation events and invoke the `notification_endpoint` regarding the revoked token.
+    The below configurations are only added to the All-in-One nodes if you are using the Resident Key Manager (resides in the All-in-One node). If you are using Choreo IS as Key Manager, you need to add these in the IS node. Once you add the below configurations, the All-in-One node or Identity Server will listen to token revocation events and invoke the `notification_endpoint` regarding the revoked token.
 
     === "All-in-One with High Availability"
         ```toml

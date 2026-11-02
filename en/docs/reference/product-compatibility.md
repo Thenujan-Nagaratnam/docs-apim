@@ -52,7 +52,7 @@ The following is a list of other WSO2 products and components that have been tes
 <thead>
 <tr class="header" >
 <th>Choreo API-M</th>
-<th>WSO2 IS-KM</th>
+<th>Choreo IS-KM</th>
 </tr>
 </thead>
 <tbody>
@@ -60,11 +60,11 @@ The following is a list of other WSO2 products and components that have been tes
 <td>API-M 4.7.0</td>
 <td>
 <ul>
-<li>WSO2 IS-6.0.0/WSO2 IS-6.1.0</li>
-<li>WSO2 IS-7.x</li>
+<li>Choreo IS-6.0.0/Choreo IS-6.1.0</li>
+<li>Choreo IS-7.x</li>
 <div class="admonition note">
       <p class="admonition-title">Note</p>
-      <p>Role based authorization for WSO2 IS 7.x is supported from WSO2 IS 7.0.0.65 onwards</p>
+      <p>Role based authorization for Choreo IS 7.x is supported from Choreo IS 7.0.0.65 onwards</p>
 </div>
 </ul>
 </tr>

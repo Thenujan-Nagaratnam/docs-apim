@@ -170,7 +170,7 @@ To federate logging in to the Publisher and Developer Portal with Facebook, you 
 !!! warning
         Make sure to copy the **org.wso2.carbon.identity.application.authenticator.facebook-5.x.x.jar** found in `<IS_HOME>/repository/components/dropins` directory to `<API-M_HOME>/repository/components/dropins` directory. Then **restart** the API-M server before testing Facebook Authentication.
 
-1.  Access the Publisher via `https://localhost:9443/publisher` . Observe the request redirect to the WSO2 IS login page and then Facebook login page.
+1.  Access the Publisher via `https://localhost:9443/publisher` . Observe the request redirect to the Choreo IS login page and then Facebook login page.
 
 2.  Enter the username and password of your facebook account.
 

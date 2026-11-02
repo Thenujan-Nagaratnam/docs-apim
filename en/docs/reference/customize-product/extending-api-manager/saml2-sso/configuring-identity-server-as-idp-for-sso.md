@@ -3,7 +3,7 @@
 !!! info
     The **Single Sign-On with OpenID Connect** feature is enabled by default in the API Manager.  
     
-The **Single Sign-On with SAML 2.0** feature in the API Manager is implemented according to the SAML 2.0 browser-based SSO support that is facilitated by Choreo Identity Server (WSO2 IS). This feature is available in any WSO2 IS version from 4.1.0 onwards. Note that **WSO2 IS 6.1.0** is used in this guide. Choreo Identity Server acts as an identity service provider of systems enabled with Single Sign-On, while the Web applications act as SSO service providers. Using this feature, you can configure SSO with SAML 2.0 across the API Publisher and Developer Portal. After configuring, you can access the Developer Portal or API Publisher in a single authentication attempt.
+The **Single Sign-On with SAML 2.0** feature in the API Manager is implemented according to the SAML 2.0 browser-based SSO support that is facilitated by Choreo Identity Server (Choreo IS). This feature is available in any Choreo IS version from 4.1.0 onwards. Note that **Choreo IS 6.1.0** is used in this guide. Choreo Identity Server acts as an identity service provider of systems enabled with Single Sign-On, while the Web applications act as SSO service providers. Using this feature, you can configure SSO with SAML 2.0 across the API Publisher and Developer Portal. After configuring, you can access the Developer Portal or API Publisher in a single authentication attempt.
 
 The topics below explain the configurations.
 
@@ -37,7 +37,7 @@ The topics below explain the configurations.
         The port offset feature allows you to run multiple WSO2 products, multiple instances of a WSO2 product, or multiple WSO2 product clusters on the same server or virtual machine (VM). The port offset defines the number by which all ports defined in the runtime, such as the HTTP/S ports, will be offset. For example, if the HTTPS port is defined as 9443 and the port offset is 1, the effective HTTPS port will be 9444.
 
 
-2.  Sign in to the WSO2 IS Management Console UI (e.g., `https://localhost:9444/carbon)`. 
+2.  Sign in to the Choreo IS Management Console UI (e.g., `https://localhost:9444/carbon)`. 
 
     !!! tip
         If you use sign-in pages that are hosted externally to sign in to the Identity Server, give the absolute URLs of those login pages in the `authenticators.xml` and `application-authenticators.xml` files in the `<IS_HOME>/repository/conf/identity` directory.
@@ -147,10 +147,10 @@ Similarly, add the Identity Server as an identity provider configurations in `ht
     -   **Identity Provider Name**: is
     -   **Service Provider Entity ID**: apim
          
-         This value can change depending on the **Issuer** value defined in WSO2 IS SSO configuration above.
+         This value can change depending on the **Issuer** value defined in Choreo IS SSO configuration above.
 
     -   **Identity Provider Entity ID**: localhost
-    -   **SSO URL**: `https://localhost:9444/samlsso` Change the IP and port accordingly. This is the redirecting SSO URL in your running WSO2 IS server instance.
+    -   **SSO URL**: `https://localhost:9444/samlsso` Change the IP and port accordingly. This is the redirecting SSO URL in your running Choreo IS server instance.
     -   **Signature Algorithm**: RSA with SHA256
     -   Select the following options:
         -   **Enable SAML2 Web SSO**
@@ -187,7 +187,7 @@ Similarly, add the Identity Server as an identity provider configurations in `ht
 
 !!! note
     The Single Sign-On (SSO) with OpenID Connect (OIDC) is enabled by default in the portals of Choreo API Manager, eliminating the need for additional configuration.</br>
-    Configure SAML SSO with Choreo Identity Server (WSO2 IS) only if you have specific requirements, such as integrating API Manager portals into an existing SAML SSO setup. This is applicable when you have other applications using SSO through WSO2 IS and SAML, and you need to include the API Manager portals as part of the same SAML SSO group. 
+    Configure SAML SSO with Choreo Identity Server (Choreo IS) only if you have specific requirements, such as integrating API Manager portals into an existing SAML SSO setup. This is applicable when you have other applications using SSO through Choreo IS and SAML, and you need to include the API Manager portals as part of the same SAML SSO group. 
 
 1.  Sign in to the WSO2 API Management Console UI (`https://localhost:9443/carbon)`.
 
@@ -208,7 +208,7 @@ Similarly, add the Identity Server as an identity provider configurations in `ht
 
 4.  Access the API Publisher: `https://localhost:<PORT>/publisher` (e.g., `https://localhost:9443/publisher`). 
 
-     Observe the request redirect to the WSO2 IS SAML2.0 based SSO login page. 
+     Observe the request redirect to the Choreo IS SAML2.0 based SSO login page. 
      
      Example:
      [![Sign in page]({{base_path}}/assets/img/learn/extensions/saml2-sso/login-page.png)]({{base_path}}/assets/img/learn/extensions/saml2-sso/login-page.png)
@@ -217,7 +217,7 @@ Similarly, add the Identity Server as an identity provider configurations in `ht
   
 5.  Enter user credentials. 
 
-     If the user authentication is successful against WSO2 IS, it will redirect to the particular Web application with the user already authenticated.
+     If the user authentication is successful against Choreo IS, it will redirect to the particular Web application with the user already authenticated.
 
 6.  If you sign in to the Publisher, then access the Developer Portal application, click **Login** and verify that the same user is already authenticated in the Developer Portal.
 

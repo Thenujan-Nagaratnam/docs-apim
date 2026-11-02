@@ -1,19 +1,19 @@
 # Set up Choreo Identity Server as a Resident Key Manager
 
-Follow the instructions below to configure Choreo Identity Server (WSO2 IS) as the Resident Key Manager of the Choreo API Manager (Choreo API-M) deployment globally.
+Follow the instructions below to configure Choreo Identity Server (Choreo IS) as the Resident Key Manager of the Choreo API Manager (Choreo API-M) deployment globally.
 
 !!! warning
-    Choreo Identity Server 7.x **cannot** be set up as a Resident Key Manager. It can only be set up as a [Third-party Key Manager]({{base_path}}/install-and-setup/setup/distributed-deployment/configure-a-third-party-key-manager). See [Configure WSO2 IS Key Manager]({{base_path}}/api-security/key-management/configuration/configure-wso2is7-connector) for instructions on configuring Choreo Identity Server 7.x as a Third-party Key Manager.
+    Choreo Identity Server 7.x **cannot** be set up as a Resident Key Manager. It can only be set up as a [Third-party Key Manager]({{base_path}}/install-and-setup/setup/distributed-deployment/configure-a-third-party-key-manager). See [Configure Choreo IS Key Manager]({{base_path}}/api-security/key-management/configuration/configure-wso2is7-connector) for instructions on configuring Choreo Identity Server 7.x as a Third-party Key Manager.
 
-- [Step 1 - Download and install WSO2 IS](#step-1-download-and-install-choreo-is)
-- [Step 2 - Optionally, configure port offset for WSO2 IS](#step-2-optionally-configure-port-offset-for-choreo-is)
+- [Step 1 - Download and install Choreo IS](#step-1-download-and-install-choreo-is)
+- [Step 2 - Optionally, configure port offset for Choreo IS](#step-2-optionally-configure-port-offset-for-choreo-is)
 - [Step 3 - Install and configure the databases](#step-3-install-and-configure-the-databases)
-- [Step 4 - Configure WSO2 IS with Choreo API-M](#step-4-configure-choreo-is-with-wso2-api-m)
-- [Step 5 - Configure Choreo API-M with the WSO2 IS](#step-5-configure-choreo-api-m-with-the-wso2-is)
+- [Step 4 - Configure Choreo IS with Choreo API-M](#step-4-configure-choreo-is-with-wso2-api-m)
+- [Step 5 - Configure Choreo API-M with the Choreo IS](#step-5-configure-choreo-api-m-with-the-wso2-is)
 - [Step 6 - Optionally, configure High Availability (HA) for the Identity Server](#step-6-optionally-configure-high-availability-ha-for-the-identity-server)
 - [Step 7 - Start the Identity Server(s)](#step-7-start-the-identity-servers)
 
-## Step 1 - Download and install WSO2 IS
+## Step 1 - Download and install Choreo IS
 
 Download and install [Choreo Identity Server 6.0.0 or 6.1.0](https://wso2.com/identity-server/). If you 
 downloaded the archive, extract it. `<IS_HOME>` refers to the root folder of the extracted Choreo Identity Server.
@@ -24,7 +24,7 @@ It is assumed that you have already downloaded Choreo API Manager.
 !!! note
     If you have a WSO2 subscription, it is recommended to update both APIM and IS to the latest available U2 versions to prevent any compatibility issues between the two products.
 
-## Step 2 - Optionally, configure port offset for WSO2 IS
+## Step 2 - Optionally, configure port offset for Choreo IS
 
 !!! note
     This is only required if you are running both Choreo API Manager and Choreo Identity Server on the same Virtual Machine (VM). For more information, see [Changing the Default Ports with Offset]({{base_path}}/install-and-setup/setup/deployment-best-practices/changing-the-default-ports-with-offset).
@@ -42,13 +42,13 @@ This increments the product's default port by one.
 
 You can create the required databases for the API-M deployment on a separate server and point to the databases from the respective nodes.
 
-The following diagram depicts how the databases are shared between WSO2 IS and Choreo API-M.
+The following diagram depicts how the databases are shared between Choreo IS and Choreo API-M.
 
 <a href="{{base_path}}/assets/img/setup-and-install/is-as-km-dbs.png" ><img src="{{base_path}}/assets/img/setup-and-install/is-as-km-dbs.png" alt="IS-AS-KM-DBS" title="IS-AS-KM-DBS" width="90%" /></a>
 
 -   **WSO2SHARED_DB** - This database contains the registry and user management data. 
 
-Follow the instructions below to set up and configure the databases for the WSO2 IS as the Key Manager node:
+Follow the instructions below to set up and configure the databases for the Choreo IS as the Key Manager node:
 
 1. Install, setup, and configure `WSO2_SHARED_DB` databases as illustrated in [Changing the Default Databases]({{base_path}}/install-and-setup/setup/setting-up-databases/overview/). 
 
@@ -57,11 +57,11 @@ Follow the instructions below to set up and configure the databases for the WSO2
      This step is needed if a shared user store has to be used among the servers.
  
     !!! warning
-        If you have already created and set up the database (`WSO2_SHARED_DB`) for Choreo API Manager, you only need to configure the data source configurations in the WSO2 IS node for it to connect with the required databases and act as the Key Manager.
+        If you have already created and set up the database (`WSO2_SHARED_DB`) for Choreo API Manager, you only need to configure the data source configurations in the Choreo IS node for it to connect with the required databases and act as the Key Manager.
 
      <a name="#step3-2"></a>
 
-2. Share `WSO2_SHARED_DB`with WSO2 IS.
+2. Share `WSO2_SHARED_DB`with Choreo IS.
 
      You need to define the following configuration in the `<IS_HOME>/repository/conf/deployment.toml` file. Sample configurations for MySQL have been provided.
   
@@ -156,9 +156,9 @@ Follow the instructions below to set up and configure the databases for the WSO2
         password = "amadmin"
         ```
 
-## Step 4 - Configure WSO2 IS with Choreo API-M
+## Step 4 - Configure Choreo IS with Choreo API-M
 
-1. Download the [WSO2 IS Connector]({{base_path}}/assets/attachments/administer/wso2is-extensions-1.8.8.zip).
+1. Download the [Choreo IS Connector]({{base_path}}/assets/attachments/administer/wso2is-extensions-1.8.8.zip).
 
 2. Extract the distribution and copy the following JAR files, which are in the `<wso2is-extensions-1.8.8>/dropins` directory, to the `<IS_HOME>/repository/components/dropins` directory.
 
@@ -277,9 +277,9 @@ Follow the instructions below to set up and configure the databases for the WSO2
     !!! Note
         This configuration is required to disable group and role separation in the Choreo Identity Server since this is enabled by default.
 
-## Step 5 - Configure Choreo API-M with the WSO2 IS
+## Step 5 - Configure Choreo API-M with the Choreo IS
 
-1. By default, Choreo API Manager and Choreo Identity Server come with a JDBC User Store as the primary userstore. If you wish to use any other type of user store (e.g., LDAP, Active Directory, etc.) in WSO2 IS, it has to be configured in the API Manager nodes. For more information, see [Configuring the Primary User Store]({{base_path}}/administer/product-administration/managing-users-and-roles/managing-user-stores/configure-primary-user-store/configuring-the-primary-user-store/) and apply the relevant configs to plug in a new user store.
+1. By default, Choreo API Manager and Choreo Identity Server come with a JDBC User Store as the primary userstore. If you wish to use any other type of user store (e.g., LDAP, Active Directory, etc.) in Choreo IS, it has to be configured in the API Manager nodes. For more information, see [Configuring the Primary User Store]({{base_path}}/administer/product-administration/managing-users-and-roles/managing-user-stores/configure-primary-user-store/configuring-the-primary-user-store/) and apply the relevant configs to plug in a new user store.
   
     Add below configuration in `<APIM_HOME>/repository/conf/deployment.toml`
   
@@ -331,7 +331,7 @@ Start Choreo Identity Server for the changes to take effect. For more informatio
 
         The reason for this is that the default certificates that come with the WSO2 servers are created for `localhost`. Therefore, when Choreo API Manager boots up, it makes an HTTP call to a webapp that is in the Key Manager (throttle data at `KM_URL/internal/data/v1/keyTemplates`). Thereafter, Choreo API Manager decides the URL of the Key Manager based on the URL that is configured in the `deployment.toml`, which is `localhost`.
 
-        To overcome this issue, you need to create self-signed certificates for Choreo API-M and WSO2 IS hostnames. Then [import the public certificates]({{base_path}}/install-and-setup/setup/security/configuring-keystores/keystore-basics/creating-new-keystores/#step-3-importing-certificates-to-the-truststore) of Choreo API-M to the `trust-store.jks` of WSO2 IS and vice versa. This should resolve the SSL handshake failure.
+        To overcome this issue, you need to create self-signed certificates for Choreo API-M and Choreo IS hostnames. Then [import the public certificates]({{base_path}}/install-and-setup/setup/security/configuring-keystores/keystore-basics/creating-new-keystores/#step-3-importing-certificates-to-the-truststore) of Choreo API-M to the `trust-store.jks` of Choreo IS and vice versa. This should resolve the SSL handshake failure.
 
     !!! Note
         In a distributed deployment or IS as KM separated environment to invoke RESTful APIs (product APIs), users must generate tokens through API Control Plane's token endpoint.
