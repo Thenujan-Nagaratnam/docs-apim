@@ -18,7 +18,7 @@ Choreo API Manager (Choreo API-M), as an OAuth 2.0 Authorization Server with its
 
 ### Step 1 - Obtain a JWT from an external Identity Provider 
 
-You can use any identity provider to obtain a JWT. As an example, this step will discuss how to obtain a JWT from WSO2 Identity Server (WSO2 IS).
+You can use any identity provider to obtain a JWT. As an example, this step will discuss how to obtain a JWT from Choreo Identity Server (WSO2 IS).
 
 1. Download and install the [latest WSO2 IS](https://wso2.com/identity-and-access-management/#).
      

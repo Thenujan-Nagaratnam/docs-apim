@@ -1,6 +1,6 @@
 # Configuring external IdP using OIDC for Multi Tenancy
 
-Choreo API Manager uses the OIDC Single Sign-On feature by default. This document explains how to connect WSO2 Identity Server 7.x (or WSO2 Identity Server as a Key Manager) as a third-party identity provider to Choreo API Manager for multi-tenant workflows.
+Choreo API Manager uses the OIDC Single Sign-On feature by default. This document explains how to connect Choreo Identity Server 7.x (or Choreo Identity Server as a Key Manager) as a third-party identity provider to Choreo API Manager for multi-tenant workflows.
 
 !!! Info
     To use the multi-tenant SSO feature, you need to update your Choreo API Manager pack to update level 4.6.0.29 or later.
@@ -15,7 +15,7 @@ Choreo API Manager uses the OIDC Single Sign-On feature by default. This documen
 -   Download the Identity Server distribution from [https://wso2.com/identity-and-access-management/](https://wso2.com/identity-and-access-management/).
 
     !!! Tip
-        For **testing purposes** if you want to run both the Choreo API Manager and WSO2 Identity Server on the same server, go to the `<IS_HOME>/repository/conf/deployment.toml` file and offset the port by 1 as by adding following configuration:
+        For **testing purposes** if you want to run both the Choreo API Manager and Choreo Identity Server on the same server, go to the `<IS_HOME>/repository/conf/deployment.toml` file and offset the port by 1 as by adding following configuration:
 
         ``` toml
         [server]

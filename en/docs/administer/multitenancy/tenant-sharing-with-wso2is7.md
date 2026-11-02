@@ -1,6 +1,6 @@
-# Tenant Sharing between Choreo API Manager and WSO2 Identity Server 7.x
+# Tenant Sharing between Choreo API Manager and Choreo Identity Server 7.x
 
-When migrating to WSO2 Identity Server 7.x versions (WSO2 IS 7.x), users may notice that tenant synchronization via a shared database is no longer supported. To avoid disrupting the user experience due to this change, this feature was introduced. This mode is disabled by default and must be explicitly enabled through a configuration.
+When migrating to Choreo Identity Server 7.x versions (WSO2 IS 7.x), users may notice that tenant synchronization via a shared database is no longer supported. To avoid disrupting the user experience due to this change, this feature was introduced. This mode is disabled by default and must be explicitly enabled through a configuration.
 Tenant sharing can be configured in either direction: from API Manager to Identity Server or from Identity Server to API Manager
 
 !!! important
@@ -8,7 +8,7 @@ Tenant sharing can be configured in either direction: from API Manager to Identi
 
 ## Setting up Configuration for Mutual SSL
 
-By default, authentication between Choreo API Manager and WSO2 Identity Server 7.x is performed via Mutual SSL. Therefore, it is necessary to configure a certificate that is trusted by both components during deployment.
+By default, authentication between Choreo API Manager and Choreo Identity Server 7.x is performed via Mutual SSL. Therefore, it is necessary to configure a certificate that is trusted by both components during deployment.
 
 **1\.  Exchange and import certificates**
 
@@ -53,7 +53,7 @@ allowed_username = ["*"]
 ## Tenant Synchronization from WSO2 IS 7.x to Choreo API Manager
 
 !!! note 
-    Starting from WSO2 Identity Server 7.2.0, it is possible to create tenant domains without a mandatory dot extension (e.g., abc instead of abc.com). If you intend to support tenant domains in this format, please add the following configuration to the `<Product-Home>/repository/conf/deployment.toml` file of API Manager to avoid errors during tenant synchronization: : 
+    Starting from Choreo Identity Server 7.2.0, it is possible to create tenant domains without a mandatory dot extension (e.g., abc instead of abc.com). If you intend to support tenant domains in this format, please add the following configuration to the `<Product-Home>/repository/conf/deployment.toml` file of API Manager to avoid errors during tenant synchronization: : 
     ```toml
     [multi_tenancy]
     stratos.public_cloud_setup = false

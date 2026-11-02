@@ -125,7 +125,7 @@ For more information on other production deployment guidelines, see [Production 
   
 ## Step 9 - Start the Choreo API-M server
 
-If you want to deploy Choreo API-M using a hybrid single node deployment, where WSO2 Identity Server is used as the Key Manager while the rest of the Choreo API-M components are all in one node, configure and start the Key Manager (e.g., configure and start WSO2 Identity Server as the Key Manager) before starting the Choreo API-M server.
+If you want to deploy Choreo API-M using a hybrid single node deployment, where Choreo Identity Server is used as the Key Manager while the rest of the Choreo API-M components are all in one node, configure and start the Key Manager (e.g., configure and start Choreo Identity Server as the Key Manager) before starting the Choreo API-M server.
 
 
 Start the Choreo API-M servers using the standard start-up script. For more information, see [Starting the server]({{base_path}}/install-and-setup/install/installing-the-product/running-the-api-m/#starting-the-server).

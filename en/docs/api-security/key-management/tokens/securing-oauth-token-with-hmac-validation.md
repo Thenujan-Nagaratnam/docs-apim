@@ -1,6 +1,6 @@
 # Securing OAuth Token with HMAC Validation
 
-Implementing security measures in order to prevent the possible attacks is a need in using enterprise software. Keyed-Hash Message Authentication Code (HMAC) validation is such measure which involved a cryptographic hash function and used to verify both the data integrity and authentication of a Message as with any Message Authentication code. In this tutorial you will use the HMAC to validate the OAuth tokens created in Choreo API Manager and WSO2 Identity Server.
+Implementing security measures in order to prevent the possible attacks is a need in using enterprise software. Keyed-Hash Message Authentication Code (HMAC) validation is such measure which involved a cryptographic hash function and used to verify both the data integrity and authentication of a Message as with any Message Authentication code. In this tutorial you will use the HMAC to validate the OAuth tokens created in Choreo API Manager and Choreo Identity Server.
 
 -   [Preventing miss-use of OAuth Tokens](#SecuringOAuthTokenwithHMACValidation-Preventingmiss-useofOAuthTokens)
 -   [WSO2 IS Extension - OAuth Token Generator Extension](#SecuringOAuthTokenwithHMACValidation-WSO2ISExtension-OAuthTokenGeneratorExtension)
@@ -10,7 +10,7 @@ Implementing security measures in order to prevent the possible attacks is a nee
 
 In API Manager, the main use case of HMAC is preventing miss-use of expired OAuth tokens or randomly generated OAuth tokens. Stolen or randomly generated tokens can be used to employ DOS/DDOS attacks effectively.
 
-If an attacker uses random tokens to send API requests, API Manager will try to verify the token and it will hit through the critical path of verification. This is a costly transaction and it can cause high latencies and instability in API Manager clusters. Implementation of this particular solution is done using extensions developed for standard extension points of Choreo API Manager and WSO2 Identity Server.
+If an attacker uses random tokens to send API requests, API Manager will try to verify the token and it will hit through the critical path of verification. This is a costly transaction and it can cause high latencies and instability in API Manager clusters. Implementation of this particular solution is done using extensions developed for standard extension points of Choreo API Manager and Choreo Identity Server.
 
 ![]({{base_path}}/assets/attachments/103334788/103334789.png)
 #### **WSO2 IS Extension - OAuth Token Generator Extension**
@@ -35,7 +35,7 @@ This extension is responsible for enhancing the OAuth token with HMAC(Hash-based
 
 The format of the access token will be as follows thereafter. The token has 3 parts, delimited by “.”.
 
-Part I — original access token issued from WSO2 Identity Server
+Part I — original access token issued from Choreo Identity Server
 
 Part II — Hex value for token expiry time
 

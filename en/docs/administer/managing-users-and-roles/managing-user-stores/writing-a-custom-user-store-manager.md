@@ -546,7 +546,7 @@ login. This ensures that all your configurations work as intended.
 
 ## Sample implementations
 
-For additional reference and sample implementations, see the [sample custom user store manager](https://github.com/wso2/product-is/tree/v5.10.0/modules/samples/user-mgt/sample-custom-user-store-manager) available in the WSO2 Identity Server repository. This sample demonstrates how to extend default user store managers by implementing a new user store, with comprehensive examples and project structure.
+For additional reference and sample implementations, see the [sample custom user store manager](https://github.com/wso2/product-is/tree/v5.10.0/modules/samples/user-mgt/sample-custom-user-store-manager) available in the Choreo Identity Server repository. This sample demonstrates how to extend default user store managers by implementing a new user store, with comprehensive examples and project structure.
 
 !!! note "Do you want to create a custom user store that only has few enabled methods? Follow the steps given below:"
     1.  Sign in to the WSO2 API management console.

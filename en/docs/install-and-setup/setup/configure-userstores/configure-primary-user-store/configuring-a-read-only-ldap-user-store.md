@@ -149,7 +149,7 @@ read_groups = true
 <td>user_entry_object_class</td>
 <td>User Entry Object Class</td>
 <td>The object class that is used to construct user entries<br />
-<p>Default: identityPerson (a custom object class defined in WSO2 Identity Server)</p></td>
+<p>Default: identityPerson (a custom object class defined in Choreo Identity Server)</p></td>
 </tr>
 <tr class="odd">
 <td>UserNameAttribute</td>

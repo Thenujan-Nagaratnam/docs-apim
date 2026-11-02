@@ -93,7 +93,7 @@ nav:
                 - Set up Kubernetes Gateway with APIM: install-and-setup/setup/distributed-deployment/configuring-apim-as-a-gateway.md
                 - Set up a Key Manager:
                     - Set up a Third-party Key Manager: install-and-setup/setup/distributed-deployment/configure-a-third-party-key-manager.md
-                    - Set up WSO2 Identity Server as a Resident Key Manager: install-and-setup/setup/distributed-deployment/configuring-wso2-identity-server-as-a-key-manager.md
+                    - Set up Choreo Identity Server as a Resident Key Manager: install-and-setup/setup/distributed-deployment/configuring-wso2-identity-server-as-a-key-manager.md
                 - Set up Databases:
                     - Overview: install-and-setup/setup/setting-up-databases/overview.md
                     - Change Default Databases:
@@ -375,7 +375,7 @@ nav:
             - Reset Application Throttling Policies: api-developer-portal/rate-limiting/resetting-application-throttling-policies.md
         - B2B API Consumption:
             - B2B API Consumption: api-developer-portal/b2b-api-consumption/api-consumption.md
-            - Setup WSO2 Identity Server as a Federated Authenticator: api-developer-portal/b2b-api-consumption/setup-identity-server.md
+            - Setup Choreo Identity Server as a Federated Authenticator: api-developer-portal/b2b-api-consumption/setup-identity-server.md
 
     - API Security:
         - Design-Time Security:
@@ -622,7 +622,7 @@ nav:
             - Introduction to Multitenancy: administer/multitenancy/introduction-to-multitenancy.md
             - Manage Tenants: administer/multitenancy/managing-tenants.md
             - Configure the Tenant Loading Policy: administer/multitenancy/configuring-the-tenant-loading-policy.md
-            - Tenant Sharing with WSO2 Identity Server 7.x: administer/multitenancy/tenant-sharing-with-wso2is7.md
+            - Tenant Sharing with Choreo Identity Server 7.x: administer/multitenancy/tenant-sharing-with-wso2is7.md
         - Monitoring API Manager:
             - Server Health: administer/logging-and-monitoring/monitoring/monitoring-server-health.md
         - Multiple Gateways:

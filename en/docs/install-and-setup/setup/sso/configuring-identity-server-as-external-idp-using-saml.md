@@ -1,8 +1,8 @@
 # Configuring Identity Server as External IDP using SAML
 
-The Single Sign-On with the SAML 2.0 feature in Choreo API Manager is implemented according to the SAML 2.0 browser-based SSO support facilitated by WSO2 Identity Server(WSO2 IS). This feature is available in all WSO2 IS packs from 4.1.0 onwards. The version used in this guide is WSO2 IS 7.x
+The Single Sign-On with the SAML 2.0 feature in Choreo API Manager is implemented according to the SAML 2.0 browser-based SSO support facilitated by Choreo Identity Server(WSO2 IS). This feature is available in all WSO2 IS packs from 4.1.0 onwards. The version used in this guide is WSO2 IS 7.x
 
-WSO2 Identity Server acts as an identity service provider of systems enabled with single sign-on, while the Web applications act as SSO service providers. Using this feature, you can configure SSO with SAML 2.0 across the API Publisher and Developer Portal. After configuring, you can access the Developer Portal or the API Publisher with a single authentication attempt.
+Choreo Identity Server acts as an identity service provider of systems enabled with single sign-on, while the Web applications act as SSO service providers. Using this feature, you can configure SSO with SAML 2.0 across the API Publisher and Developer Portal. After configuring, you can access the Developer Portal or the API Publisher with a single authentication attempt.
 
 ## prerequisites
 
@@ -229,7 +229,7 @@ Import the Keymanager certificate to the Choreo API Manager `client-truststore.j
 
 3.  Repeat the same step for the apim_devportal Service Provider as well.
 
-    Now you will be able to login to Publisher and Devportal using the users in WSO2 Identity Server.
+    Now you will be able to login to Publisher and Devportal using the users in Choreo Identity Server.
 
     !!! Info
-        To learn more about Single Sign-On with WSO2 Identity Server, see [SAML 2.0 Web SSO](https://is.docs.wso2.com/en/latest/guides/authentication/saml/) in the WSO2 Identity Server documentation.
+        To learn more about Single Sign-On with Choreo Identity Server, see [SAML 2.0 Web SSO](https://is.docs.wso2.com/en/latest/guides/authentication/saml/) in the Choreo Identity Server documentation.

@@ -4,7 +4,7 @@
 provided by Google that can be used for protection against spam or other
 forms of internet abuse by verifying whether a user is a human or a
 robot. It comes in the form of a widget. The following section guides
-you through setting up reCaptcha with the WSO2 Identity Server and how
+you through setting up reCaptcha with the Choreo Identity Server and how
 to use it in different scenarios.
 
 ### How it works

@@ -266,7 +266,7 @@ Start the Choreo API-M servers using the standard start-up script. For more info
     ```
 
 !!! info
-    If you want to deploy Choreo API-M using a hybrid active-active deployment pattern, where WSO2 Identity Server is used 
+    If you want to deploy Choreo API-M using a hybrid active-active deployment pattern, where Choreo Identity Server is used 
     as the Key Manager in high availability mode while the rest of the Choreo API-M components are all in one node, 
-    configure and start the Key Manager (e.g., configure and start WSO2 Identity Server as the Key Manager) before 
+    configure and start the Key Manager (e.g., configure and start Choreo Identity Server as the Key Manager) before 
     starting the API-M servers.

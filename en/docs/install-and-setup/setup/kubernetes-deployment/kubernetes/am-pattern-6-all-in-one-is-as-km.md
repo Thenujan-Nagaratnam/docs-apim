@@ -1,6 +1,6 @@
 # Pattern 6: All-in-One with WSO2 IS as Key Manager
 
-This pattern deploys Choreo API Manager as a single All-in-One node with WSO2 Identity Server 7.x acting as a third-party Key Manager. Token issuance and validation are delegated to WSO2 IS, which runs as a separate component in the same Kubernetes cluster.
+This pattern deploys Choreo API Manager as a single All-in-One node with Choreo Identity Server 7.x acting as a third-party Key Manager. Token issuance and validation are delegated to WSO2 IS, which runs as a separate component in the same Kubernetes cluster.
 
 ## How Pattern 6 Differs from Earlier Patterns
 
@@ -8,7 +8,7 @@ This pattern deploys Choreo API Manager as a single All-in-One node with WSO2 Id
 |---|---|---|---|
 | Control Plane | Embedded in All-in-One | Embedded in All-in-One | Embedded in All-in-One |
 | Gateway | Embedded | Dedicated, independently scalable | Embedded |
-| Key Manager | Embedded in All-in-One | Dedicated KM (Choreo APIM KM) | WSO2 Identity Server 7.x |
+| Key Manager | Embedded in All-in-One | Dedicated KM (Choreo APIM KM) | Choreo Identity Server 7.x |
 | Custom images | Required (All-in-One) | Required (All-in-One); KM reuses ACP image | Required (APIM + IS) |
 | High availability | Yes (2 pods) | Gateway: Yes; KM: Yes; AIO: Optional | Optional |
 
@@ -22,7 +22,7 @@ This pattern deploys Choreo API Manager as a single All-in-One node with WSO2 Id
 !!! warning "Pattern 6 requires the following before deploying:"
 
     1. **An external database** — H2 is not supported for production. Set up an external database before deploying.
-    2. **Two custom Docker images** — one for Choreo API Manager (with JDBC driver) and one for WSO2 Identity Server (with the APIM notification event handler JAR).
+    2. **Two custom Docker images** — one for Choreo API Manager (with JDBC driver) and one for Choreo Identity Server (with the APIM notification event handler JAR).
     3. **Database schema initialised** — run the WSO2 schema scripts against both databases before the APIM pods start.
 
     Detailed steps for each of the above are explained in the sections below.
@@ -34,7 +34,7 @@ The table below lists the minimum CPU and memory each node must provide, based o
 | Component | Minimum CPU (cores) | Minimum Memory |
 |---|---|---|
 | API Manager (All-in-One) | 2 | 2Gi |
-| WSO2 Identity Server | 2 | 2Gi |
+| Choreo Identity Server | 2 | 2Gi |
 
 !!! note
     These are the default resource requests defined in the `wso2am-all-in-one` and `identity-server` Helm charts. Each node must have at least this much CPU and memory free for that component's pod to be scheduled. This assumes each component runs on its own dedicated node, as described above — if you co-locate multiple components on a shared node, that node needs the sum of their requests.
@@ -150,7 +150,7 @@ Choreo API Manager 4.7.0 uses Envoy Gateway by default for routing and it is the
 
 ### Step 5 — Build and Push Custom Docker Images
 
-Pattern 6 requires two custom Docker images — one for Choreo API Manager and one for WSO2 Identity Server.
+Pattern 6 requires two custom Docker images — one for Choreo API Manager and one for Choreo Identity Server.
 
 #### 5.1 — Create the Choreo API Manager Dockerfile
 
@@ -174,7 +174,7 @@ Pattern 6 requires two custom Docker images — one for Choreo API Manager and o
       /home/wso2carbon/wso2am-4.7.0/repository/components/lib/
     ```
 
-#### 5.2 — Create the WSO2 Identity Server Dockerfile
+#### 5.2 — Create the Choreo Identity Server Dockerfile
 
 WSO2 IS 7.x needs a custom image that includes the APIM notification event handler JAR. This JAR enables IS to notify APIM when tokens are revoked.
 
@@ -240,7 +240,7 @@ WSO2 IS uses a self-signed certificate for its HTTPS endpoints. APIM calls IS ov
 
     You will import the IS certificate into `client-truststore.jks` and create the Kubernetes secret in [Step 8](#step-8) after IS is deployed.
 
-### Step 7 — Deploy WSO2 Identity Server { #step-7 }
+### Step 7 — Deploy Choreo Identity Server { #step-7 }
 
 1. Download the default IS values file:
 
@@ -293,7 +293,7 @@ WSO2 IS uses a self-signed certificate for its HTTPS endpoints. APIM calls IS ov
     !!! note
         The `notification_endpoint` must use the APIM pod's internal Kubernetes service name, not the ingress hostname — IS communicates with APIM from inside the cluster. With the default release name `apim`, the service name is `apim-wso2am-all-in-one-am-service`. Verify with `kubectl get svc -n apim` after deploying APIM.
 
-3. Deploy WSO2 Identity Server:
+3. Deploy Choreo Identity Server:
 
     ```bash
     helm install is wso2/identity-server \
@@ -534,8 +534,8 @@ Once both APIM and IS are running and DNS is configured, register IS as a Key Ma
     | Field | Value |
     |-------|-------|
     | Name | WSO2IS7 |
-    | Display Name | WSO2 Identity Server 7 |
-    | Key Manager Type | WSO2 Identity Server 7 |
+    | Display Name | Choreo Identity Server 7 |
+    | Key Manager Type | Choreo Identity Server 7 |
     | Well-known URL | `https://is-identity-server:9443/oauth2/token/.well-known/openid-configuration` |
     | Issuer | `https://is-identity-server:9443/oauth2/token` |
     | Client Registration Endpoint | `https://is-identity-server:9443/api/identity/oauth2/dcr/v1.1/register` |
@@ -603,7 +603,7 @@ All configurations in this section are made by editing your `values-apim.yaml` o
 !!! note
     Once all changes are in place, deploy using [Deploy with Custom Values](#section-6).
 
-The Helm charts for Choreo API Manager are available in the [WSO2 Helm Chart Repository](https://github.com/wso2/helm-apim/tree/4.7.x). For WSO2 Identity Server, refer to the [WSO2 IS Kubernetes deployment documentation](https://is.docs.wso2.com/en/7.0.0/deploy/deploy-is-on-kubernetes/).
+The Helm charts for Choreo API Manager are available in the [WSO2 Helm Chart Repository](https://github.com/wso2/helm-apim/tree/4.7.x). For Choreo Identity Server, refer to the [WSO2 IS Kubernetes deployment documentation](https://is.docs.wso2.com/en/7.0.0/deploy/deploy-is-on-kubernetes/).
 
 !!! note "Resource Naming Convention"
     Kubernetes resources created by the Helm charts follow this naming pattern:

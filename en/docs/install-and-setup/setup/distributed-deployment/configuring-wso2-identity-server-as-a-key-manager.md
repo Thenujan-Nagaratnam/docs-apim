@@ -1,9 +1,9 @@
-# Set up WSO2 Identity Server as a Resident Key Manager
+# Set up Choreo Identity Server as a Resident Key Manager
 
-Follow the instructions below to configure WSO2 Identity Server (WSO2 IS) as the Resident Key Manager of the Choreo API Manager (Choreo API-M) deployment globally.
+Follow the instructions below to configure Choreo Identity Server (WSO2 IS) as the Resident Key Manager of the Choreo API Manager (Choreo API-M) deployment globally.
 
 !!! warning
-    WSO2 Identity Server 7.x **cannot** be set up as a Resident Key Manager. It can only be set up as a [Third-party Key Manager]({{base_path}}/install-and-setup/setup/distributed-deployment/configure-a-third-party-key-manager). See [Configure WSO2 IS Key Manager]({{base_path}}/api-security/key-management/configuration/configure-wso2is7-connector) for instructions on configuring WSO2 Identity Server 7.x as a Third-party Key Manager.
+    Choreo Identity Server 7.x **cannot** be set up as a Resident Key Manager. It can only be set up as a [Third-party Key Manager]({{base_path}}/install-and-setup/setup/distributed-deployment/configure-a-third-party-key-manager). See [Configure WSO2 IS Key Manager]({{base_path}}/api-security/key-management/configuration/configure-wso2is7-connector) for instructions on configuring Choreo Identity Server 7.x as a Third-party Key Manager.
 
 - [Step 1 - Download and install WSO2 IS](#step-1-download-and-install-choreo-is)
 - [Step 2 - Optionally, configure port offset for WSO2 IS](#step-2-optionally-configure-port-offset-for-choreo-is)
@@ -15,8 +15,8 @@ Follow the instructions below to configure WSO2 Identity Server (WSO2 IS) as the
 
 ## Step 1 - Download and install WSO2 IS
 
-Download and install [WSO2 Identity Server 6.0.0 or 6.1.0](https://wso2.com/identity-server/). If you 
-downloaded the archive, extract it. `<IS_HOME>` refers to the root folder of the extracted WSO2 Identity Server.
+Download and install [Choreo Identity Server 6.0.0 or 6.1.0](https://wso2.com/identity-server/). If you 
+downloaded the archive, extract it. `<IS_HOME>` refers to the root folder of the extracted Choreo Identity Server.
 
 It is assumed that you have already downloaded Choreo API Manager.
 `<APIM_HOME>` refers to the root folder of the unzipped Choreo API-M pack.
@@ -27,7 +27,7 @@ It is assumed that you have already downloaded Choreo API Manager.
 ## Step 2 - Optionally, configure port offset for WSO2 IS
 
 !!! note
-    This is only required if you are running both Choreo API Manager and WSO2 Identity Server on the same Virtual Machine (VM). For more information, see [Changing the Default Ports with Offset]({{base_path}}/install-and-setup/setup/deployment-best-practices/changing-the-default-ports-with-offset).
+    This is only required if you are running both Choreo API Manager and Choreo Identity Server on the same Virtual Machine (VM). For more information, see [Changing the Default Ports with Offset]({{base_path}}/install-and-setup/setup/deployment-best-practices/changing-the-default-ports-with-offset).
 
 Open the `<IS_HOME>/repository/conf/deployment.toml` file and change the offset to 1 by applying the following configuration as follows:
 
@@ -264,22 +264,22 @@ Follow the instructions below to set up and configure the databases for the WSO2
     [encryption]
     internal_crypto_provider = "org.wso2.carbon.crypto.provider.KeyStoreBasedInternalCryptoProvider"
     ```
-7. If you wish to encrypt the OAuth2 Keys (access tokens, client secrets, and authorization codes), follow the steps given in [Encrypting OAuth Keys](https://is.docs.wso2.com/en/5.10.0/learn/testing-oidc-encrypted-id-token-with-is/#enable-id-token-encryption), which is in the WSO2 Identity Server 5.10.0 documentation, and apply the relevant configurations in the `<IS_HOME>/repository/conf/deployment.toml` file to enable the feature.
+7. If you wish to encrypt the OAuth2 Keys (access tokens, client secrets, and authorization codes), follow the steps given in [Encrypting OAuth Keys](https://is.docs.wso2.com/en/5.10.0/learn/testing-oidc-encrypted-id-token-with-is/#enable-id-token-encryption), which is in the Choreo Identity Server 5.10.0 documentation, and apply the relevant configurations in the `<IS_HOME>/repository/conf/deployment.toml` file to enable the feature.
 
 8. If you are using the existing keystore and truststore (with self signed certificate) shipped by default with the product distributions, replace the keystore in `<IS_HOME>/repository/resources/security/wso2carbon.jks` and trustore in `<IS_HOME>/repository/resources/security/client-truststore.jks` with the ``<APIM_HOME>/repository/resources/security/wso2carbon.jks` and  `<APIM_HOME>/repository/resources/security/client-truststore.jks` respectively. Make sure to follow this step before starting either of the servers for the first time. (Please note that in a production environment, it is not recommended to use the default keystores. Instead, it is recommended to [create new keystores]({{base_path}}/install-and-setup/setup/security/configuring-keystores/keystore-basics/creating-new-keystores/) with new keys and certificates.)
 
-9. Add the below configuration in the `<IS_HOME>/repository/conf/deployment.toml` file to disable group and role separation in WSO2 Identity Server.
+9. Add the below configuration in the `<IS_HOME>/repository/conf/deployment.toml` file to disable group and role separation in Choreo Identity Server.
     ``` toml
     [authorization_manager.properties]
     GroupAndRoleSeparationEnabled = false
     ```
    
     !!! Note
-        This configuration is required to disable group and role separation in the WSO2 Identity Server since this is enabled by default.
+        This configuration is required to disable group and role separation in the Choreo Identity Server since this is enabled by default.
 
 ## Step 5 - Configure Choreo API-M with the WSO2 IS
 
-1. By default, Choreo API Manager and WSO2 Identity Server come with a JDBC User Store as the primary userstore. If you wish to use any other type of user store (e.g., LDAP, Active Directory, etc.) in WSO2 IS, it has to be configured in the API Manager nodes. For more information, see [Configuring the Primary User Store]({{base_path}}/administer/product-administration/managing-users-and-roles/managing-user-stores/configure-primary-user-store/configuring-the-primary-user-store/) and apply the relevant configs to plug in a new user store.
+1. By default, Choreo API Manager and Choreo Identity Server come with a JDBC User Store as the primary userstore. If you wish to use any other type of user store (e.g., LDAP, Active Directory, etc.) in WSO2 IS, it has to be configured in the API Manager nodes. For more information, see [Configuring the Primary User Store]({{base_path}}/administer/product-administration/managing-users-and-roles/managing-user-stores/configure-primary-user-store/configuring-the-primary-user-store/) and apply the relevant configs to plug in a new user store.
   
     Add below configuration in `<APIM_HOME>/repository/conf/deployment.toml`
   
@@ -289,7 +289,7 @@ Follow the instructions below to set up and configure the databases for the WSO2
     type = "WSO2-IS"
     ```
    
-2. The token exchange grant type is enabled by default in Choreo API-M 4.1.0 onwards. But the corresponding grant type is currently not supported by the WSO2 Identity Server. You need to modify the `[oauth.grant_type.token_exchange]` config in the `<APIM_HOME>/repository/conf/deployment.toml` file as follows.
+2. The token exchange grant type is enabled by default in Choreo API-M 4.1.0 onwards. But the corresponding grant type is currently not supported by the Choreo Identity Server. You need to modify the `[oauth.grant_type.token_exchange]` config in the `<APIM_HOME>/repository/conf/deployment.toml` file as follows.
     ```
     [oauth.grant_type.token_exchange]
     enable = false
@@ -303,11 +303,11 @@ Follow the instructions below to set up and configure the databases for the WSO2
 
 1.  Make a copy of the active instance configured above and use this copy as the second Key Manager active instance.
 
-2.  Configure a Load Balancer to front the two WSO2 Identity Server nodes.
+2.  Configure a Load Balancer to front the two Choreo Identity Server nodes.
 
 ## Step 7 - Start the Identity Server(s)
 
-Start WSO2 Identity Server for the changes to take effect. For more information, see [Running the Product](https://is.docs.wso2.com/en/5.10.0/setup/running-the-product/) in the WSO2 Identity Server documentation.
+Start Choreo Identity Server for the changes to take effect. For more information, see [Running the Product](https://is.docs.wso2.com/en/5.10.0/setup/running-the-product/) in the Choreo Identity Server documentation.
 
    -   [**Linux/Mac OS**](#Linux-Mac)
         ``` java
@@ -323,7 +323,7 @@ Start WSO2 Identity Server for the changes to take effect. For more information,
 
     !!! Troubleshooting
 
-        If you have configured the hostnames for Choreo API Manager and WSO2 Identity Server, during the server startup, you will see the following warning in the Choreo API Manager backend logs.
+        If you have configured the hostnames for Choreo API Manager and Choreo Identity Server, during the server startup, you will see the following warning in the Choreo API Manager backend logs.
 
         ``` java
         WARN {org.wso2.carbon.apimgt.gateway.throttling.util.BlockingConditionRetriever} -  Failed retrieving Blocking Conditions from remote endpoint: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target. Retrying after 15 seconds... {org.wso2.carbon.apimgt.gateway.throttling.util.BlockingConditionRetriever}
@@ -339,7 +339,7 @@ Start WSO2 Identity Server for the changes to take effect. For more information,
 
     !!! Important
 
-        When WSO2 Identity Server (IS) is configured as the resident key manager, the IS acts as the default key manager component. This key manager component authenticates users when they are using OAuth2 authentication and not basic authentication. Hence for users who exist in a secondary user store within the key manager component, basic authentication will not work. Therefore if basic authentication should be used, the user needs to be added to the API Control Plane (ACP) component for authentication.
+        When Choreo Identity Server (IS) is configured as the resident key manager, the IS acts as the default key manager component. This key manager component authenticates users when they are using OAuth2 authentication and not basic authentication. Hence for users who exist in a secondary user store within the key manager component, basic authentication will not work. Therefore if basic authentication should be used, the user needs to be added to the API Control Plane (ACP) component for authentication.
 
 Follow the instructions below to configure the other Choreo API-M components, namely the Publisher, Developer Portal, Traffic Manager, and Gateway:
 

@@ -34,7 +34,7 @@
             <td>4.7.0</td>
         </tr>
         <tr>
-            <td colspan="2">WSO2 Identity Server</td>
+            <td colspan="2">Choreo Identity Server</td>
             <td>6.1.0, 7.0.0, 7.1.0, 7.2.0</td>
         </tr>
     </tbody>

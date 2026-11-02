@@ -202,9 +202,9 @@ This is a variation of Pattern 2 where the Gateway and Key Manager are separated
 
 ### Pattern 6: API-M Deployment with IS as Key Manager
 
-*   **Description**: Deployment with WSO2 Identity Server (IS) as the Key Manager
-*   **Use Case**: Using WSO2 Identity Server as third-party Key Manager for API Manager
-*   **Components**: All-in-one, WSO2 Identity Server
+*   **Description**: Deployment with Choreo Identity Server (IS) as the Key Manager
+*   **Use Case**: Using Choreo Identity Server as third-party Key Manager for API Manager
+*   **Components**: All-in-one, Choreo Identity Server
 
 > **View the Configuration Guides for Pattern 6:** [Deploy on VMs]({{base_path}}/api-security/key-management/third-party-key-managers/configure-wso2is7-connector) or [Deploy on Kubernetes]({{base_path}}/install-and-setup/setup/kubernetes-deployment/kubernetes/am-pattern-6-all-in-one-is-as-km)
 

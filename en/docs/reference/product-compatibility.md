@@ -46,7 +46,7 @@ The following is a list of other WSO2 products and components that have been tes
 #### Compatible WSO2 Identity Servers (as Key Manager)
 
 !!! Note 
-    From API Manager 3.2.0 onwards, WSO2 Identity Server is not packaged as a Key Manager. A remote WSO2 Identity Server instance should be used as the Key Manager.
+    From API Manager 3.2.0 onwards, Choreo Identity Server is not packaged as a Key Manager. A remote Choreo Identity Server instance should be used as the Key Manager.
 
 <table>
 <thead>

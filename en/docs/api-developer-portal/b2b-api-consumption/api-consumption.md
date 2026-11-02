@@ -9,16 +9,16 @@ Before API-M 4.5.0, Choreo API Manager operated without a defined organizational
 
 ## Set Up an Organization-Supported Identity Server
 
-The Choreo API Manager B2B Organization feature is compatible with any Identity Server that supports organization hierarchies. To utilize the Identity Server's organization hierarchy within API Manager, we need to configure it as a federated identity provider. This documentation uses WSO2 Identity Server 7.1.0 as an example, due to its built-in organization support.
+The Choreo API Manager B2B Organization feature is compatible with any Identity Server that supports organization hierarchies. To utilize the Identity Server's organization hierarchy within API Manager, we need to configure it as a federated identity provider. This documentation uses Choreo Identity Server 7.1.0 as an example, due to its built-in organization support.
 
-For more information on setting up WSO2 Identity Server 7.1.0, see [Setup WSO2 Identity Server as a federated authenticator]({{base_path}}/manage-apis/design/b2b-api-management/setup-identity-server/)
+For more information on setting up Choreo Identity Server 7.1.0, see [Setup Choreo Identity Server as a federated authenticator]({{base_path}}/manage-apis/design/b2b-api-management/setup-identity-server/)
 
 
 ## Set Up Choreo API Manager
 
 1. Import the Key Manager certificate into the Choreo API Manager `client-truststore.jks` file.
 
-    Export the WSO2 Identity Server certificate.
+    Export the Choreo Identity Server certificate.
     ``` bash
     openssl s_client -connect localhost:9444 -servername wso2is7 | openssl x509 > is7.cert
     ```
@@ -113,7 +113,7 @@ First, map the organizations in the Identity Server to API Manager.
 WSO2 IS 7.1 provides the capability to register OAuth applications within organizations. As a result, it will have organization-specific URLs for OAuth-related operations. We will register organization-specific key managers and set visibility exclusively for users within the organization.
 
 1. Log in to the Admin Portal using `orgadmin`, go to the `Key Managers` section, and add a new key manager.
-2. Provide a name and display name. Select the key manager type as `WSO2 Identity Server 7`.
+2. Provide a name and display name. Select the key manager type as `Choreo Identity Server 7`.
 3. Fill in the form as follows. Replace `org_id` with the external reference ID used during organization registration. You can use [https://localhost:9444/oauth2/token/.well-known/openid-configuration](https://localhost:9444/oauth2/token/.well-known/openid-configuration) as the well-known URL and then update the following endpoints.
 
     | Endpoint | URL |
@@ -127,8 +127,8 @@ WSO2 IS 7.1 provides the capability to register OAuth applications within organi
     | Display Revoke Endpoint | `https://localhost:9444/t/carbon.super/o/<org_id>/oauth2/revoke` |
     | Authorize Endpoint | `https://localhost:9444/t/carbon.super/o/<org_id>/oauth2/authorize` |
     | Scope Management Endpoint | `https://localhost:9444/api/identity/oauth2/v1.0/scopes` |
-    | WSO2 Identity Server 7 API Resource Management Endpoint | `https://localhost:9444/api/server/v1/api-resources` |
-    | WSO2 Identity Server 7 Roles Endpoint | `https://localhost:9444/scim2/v2/Roles` |
+    | Choreo Identity Server 7 API Resource Management Endpoint | `https://localhost:9444/api/server/v1/api-resources` |
+    | Choreo Identity Server 7 Roles Endpoint | `https://localhost:9444/scim2/v2/Roles` |
 
 
 4. Under the `Available Organizations` section, select the organization.
@@ -185,7 +185,7 @@ You can set APIs to be visible to users in all organizations, the current organi
 7. Logout and attempt to log in again with a different user from another organization.
 
     !!! note
-        When running both API Manager and WSO2 Identity Server on the same host (localhost), you may encounter an issue where a Developer Portal user does not log out when switching between two users within the same organization. This occurs due to both servers sharing the same host. In a production setup, this issue does not arise as the servers are hosted separately. To overcome this issue, you can use a private browser window for testing locally or set up WSO2 Identity Server on a different host.
+        When running both API Manager and Choreo Identity Server on the same host (localhost), you may encounter an issue where a Developer Portal user does not log out when switching between two users within the same organization. This occurs due to both servers sharing the same host. In a production setup, this issue does not arise as the servers are hosted separately. To overcome this issue, you can use a private browser window for testing locally or set up Choreo Identity Server on a different host.
 
         If the Identity Server is running on a **different host** and you encounter an issue with logout session removal, set `logoutSessionStateAppender` to an empty value in the following files.
 

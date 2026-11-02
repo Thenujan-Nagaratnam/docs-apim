@@ -1,6 +1,6 @@
 # Configuring Identity Server as External IDP using OIDC
 
-Choreo API Manager uses the OIDC Single Sign-On feature by default. This document explains how to connect WSO2 Identity Server (or WSO2 Identity Server as a Keymanager) as a third party Identity provider to API-Manager.
+Choreo API Manager uses the OIDC Single Sign-On feature by default. This document explains how to connect Choreo Identity Server (or Choreo Identity Server as a Keymanager) as a third party Identity provider to API-Manager.
 
 ## prerequisites
 
@@ -8,7 +8,7 @@ Choreo API Manager uses the OIDC Single Sign-On feature by default. This documen
 -   Download the Identity Server distribution from [https://wso2.com/identity-and-access-management/](https://wso2.com/identity-and-access-management/).
 
     !!! Tip
-        For **testing purposes** if you want to run both the Choreo API Manager and WSO2 Identity Server on the same server, go to the `<IS_HOME>/repository/conf/deployment.toml` file and offset the port by 1 as by adding following configuration:
+        For **testing purposes** if you want to run both the Choreo API Manager and Choreo Identity Server on the same server, go to the `<IS_HOME>/repository/conf/deployment.toml` file and offset the port by 1 as by adding following configuration:
 
         ``` toml
         [server]
@@ -236,7 +236,7 @@ Import the Keymanager certificate to the Choreo API Manager `client-truststore.j
 
 3.  Repeat the same step for `apim_devportal` Service Provider as well.
 
-Now you will be able to login to Publisher and Devportal using the users in WSO2 Identity Server.
+Now you will be able to login to Publisher and Devportal using the users in Choreo Identity Server.
 
 !!! note "For secondary user stores"
     If your Identity Provider has multiple secondary user stores (such as LDAP) and you want to include the user domain in the subject identifier (`LDAP_DOMAIN/username`), you must also connect the same user stores to the API Manager in read-only mode. This is required when the secondary user stores contain users with the same name and you cannot provision those users to the API Manager primary user store.

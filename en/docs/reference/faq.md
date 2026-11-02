@@ -80,11 +80,11 @@ This is not recommended in a production environment involving multiple transacti
 
 ### Can I install features of other WSO2 products to the API Manager?
 
-Yes, you can do this using the management console. The API Manager already has features of WSO2 Identity Server, WSO2 Governance Registry, WSO2 ESB etc. embedded in it. However, if you require more features of a certain product, it is recommended to use a separate instance of it rather than install its features to the API Manager.
+Yes, you can do this using the management console. The API Manager already has features of Choreo Identity Server, WSO2 Governance Registry, WSO2 ESB etc. embedded in it. However, if you require more features of a certain product, it is recommended to use a separate instance of it rather than install its features to the API Manager.
 
 ### How can I continue to use my email address as the username in a distributed API-M deployment?
 
-To enable using your email (e.g., `admin@wso2.com`) as your username when deploying Choreo API-M and WSO2 Identity Server (WSO2 IS), while doing master configurations, do the following in the `<API-M_HOME>/repository/conf/deployment toml` file. 
+To enable using your email (e.g., `admin@wso2.com`) as your username when deploying Choreo API-M and Choreo Identity Server (WSO2 IS), while doing master configurations, do the following in the `<API-M_HOME>/repository/conf/deployment toml` file. 
 
 ```
 [apim.throttling.jms]
@@ -169,7 +169,7 @@ Example:
 
 ### How can I manage authentication centrally in a clustered environment?
 
-You can enable centralized authentication using a WSO2 Identity Server based [security and identity gateway solution](https://wso2.com/whitepapers/wso2-security-and-identity-gateway-solution/), which [enables SSO](https://is.docs.wso2.com/en/latest/learn/configuring-saml2-single-sign-on-across-different-wso2-products/) (Single Sign On) across all the servers.
+You can enable centralized authentication using a Choreo Identity Server based [security and identity gateway solution](https://wso2.com/whitepapers/wso2-security-and-identity-gateway-solution/), which [enables SSO](https://is.docs.wso2.com/en/latest/learn/configuring-saml2-single-sign-on-across-different-wso2-products/) (Single Sign On) across all the servers.
 
 ### How can I manage the API permissions/visibility?
 
@@ -189,7 +189,7 @@ To disable the self signup capability, open the API-M management console and cli
 
 ### Is there a way to lock a user's account after a certain number of failed login attempts to the Developer Portal ?
 
-If your identity provider is WSO2 Identity Server, this facility comes out of the box. If not, install the **Account Recovery and Credentials Management** feature (available under the User Management category) to the API Manager and configure it. For more information, see [User Account Locking and Account Disabling](https://is.docs.wso2.com/en/5.10.0/learn/user-account-locking-and-account-disabling/) in the Identity Server documentation. For more information on installing features, see [Working with features](https://docs.wso2.com/display/ADMIN44x/Installing+Features+using+pom+Files) in the Admin Guide.
+If your identity provider is Choreo Identity Server, this facility comes out of the box. If not, install the **Account Recovery and Credentials Management** feature (available under the User Management category) to the API Manager and configure it. For more information, see [User Account Locking and Account Disabling](https://is.docs.wso2.com/en/5.10.0/learn/user-account-locking-and-account-disabling/) in the Identity Server documentation. For more information on installing features, see [Working with features](https://docs.wso2.com/display/ADMIN44x/Installing+Features+using+pom+Files) in the Admin Guide.
 
 ### How do I change the default admin password?
 

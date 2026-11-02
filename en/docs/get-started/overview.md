@@ -56,7 +56,7 @@ Multi-layered security with flexible authentication and authorization:
 
 - **Authentication Methods**: OAuth 2.0, API Keys, Mutual SSL, Basic Authentication, and Certificate Bound Access Tokens
 - **Authorization**: Role-based access control (RBAC), OAuth scopes, XACML policies, and application scopes
-- **Key Manager Integration**: Built-in key manager plus third-party support for WSO2 Identity Server, Keycloak, Okta, Auth0, PingFederate, ForgeRock, and Azure AD
+- **Key Manager Integration**: Built-in key manager plus third-party support for Choreo Identity Server, Keycloak, Okta, Auth0, PingFederate, ForgeRock, and Azure AD
 - **Threat Protection**: Regular expression, JSON, and XML threat protectors, plus bot detection
 - **OPA Validation**: Open Policy Agent integration for policy-based validation
 - **Security Audit**: Design-time security audits and runtime validation

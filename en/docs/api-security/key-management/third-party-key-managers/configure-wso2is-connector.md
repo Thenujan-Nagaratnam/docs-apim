@@ -1,15 +1,15 @@
 # Configure WSO2 IS 6.x as a Key Manager
 
-Choreo API Manager supports multiple Key Managers. As a result, Choreo API Manager is prepacked with an inbuilt resident Key Manager and it has the inbuilt capability of configuring WSO2 Identity Server (WSO2 IS) as a Key Manager.
+Choreo API Manager supports multiple Key Managers. As a result, Choreo API Manager is prepacked with an inbuilt resident Key Manager and it has the inbuilt capability of configuring Choreo Identity Server (WSO2 IS) as a Key Manager.
 
 Follow the steps given below to configure WSO2 IS 6.x as a Key Manager component
 
 !!! info
-    This document provides instructions on configuring **WSO2 Identity Server versions before 7.x** as a Key Manager. If you are using **WSO2 Identity Server 7.x**, see [Configure WSO2 IS Key Manager]({{base_path}}/api-security/key-management/third-party-key-managers/configure-wso2is7-connector).
+    This document provides instructions on configuring **Choreo Identity Server versions before 7.x** as a Key Manager. If you are using **Choreo Identity Server 7.x**, see [Configure WSO2 IS Key Manager]({{base_path}}/api-security/key-management/third-party-key-managers/configure-wso2is7-connector).
 
 ## Step 1 - Configure WSO2 IS
 
-1. Download and install the [WSO2 Identity Server 6.0.0 or 6.1.0](https://wso2.com/identity-server/).
+1. Download and install the [Choreo Identity Server 6.0.0 or 6.1.0](https://wso2.com/identity-server/).
      
       If you downloaded the archive, extract it.
      `<IS_HOME>` refers to the root folder of the extracted WSO2 IS.
@@ -95,7 +95,7 @@ Follow the steps given below to configure WSO2 IS 6.x as a Key Manager component
 
 5. Add `keymanager-operations.war` to the `<IS_HOME>/repository/deployment/server/webapps` directory.
 
-6. Start WSO2 Identity Server with a port offset.
+6. Start Choreo Identity Server with a port offset.
    portOffset is required only if you are running both API-M and IS in the same JVM.
 
       `sh wso2server.sh -DportOffset=1`
@@ -147,7 +147,7 @@ Follow the steps given below to configure WSO2 IS 6.x as a Key Manager component
       <tr class="even">
       <td>Key Manager Type</td>
       <td>The type of the Key Manager to be selected.</br>
-       e.g., WSO2 Identity Server</td>
+       e.g., Choreo Identity Server</td>
       <td>Mandatory</td>
       </tr>
       <tr class="odd">
@@ -352,4 +352,4 @@ Follow the steps given below to configure WSO2 IS 6.x as a Key Manager component
       </tbody>
       </table>
 
-You can also configure the WSO2 Identity Server as the identity provider. For more information on how to do this, see [Configuring WSO2 Identity Server as an Identity Provider]({{base_path}}/reference/customize-product/extending-api-manager/saml2-sso/configuring-identity-server-as-idp-for-sso/#configuring-choreo-identity-server-as-a-saml-20-sso-identity-provider).
+You can also configure the Choreo Identity Server as the identity provider. For more information on how to do this, see [Configuring Choreo Identity Server as an Identity Provider]({{base_path}}/reference/customize-product/extending-api-manager/saml2-sso/configuring-identity-server-as-idp-for-sso/#configuring-choreo-identity-server-as-a-saml-20-sso-identity-provider).

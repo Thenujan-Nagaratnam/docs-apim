@@ -53,7 +53,7 @@ Choreo API Manager is deployed to Kubernetes using **Helm charts**, which packag
 WSO2 provides specific instructions and Helm chart configurations to address these requirements for a smooth OpenShift deployment.
 
 ### Advanced Cloud-Native Patterns
-The flexibility of Kubernetes also allows for advanced patterns, such as deploying WSO2 Identity Server (IS) as a containerized, external Key Manager within the same cluster, providing a fully cloud-native identity and API management solution.
+The flexibility of Kubernetes also allows for advanced patterns, such as deploying Choreo Identity Server (IS) as a containerized, external Key Manager within the same cluster, providing a fully cloud-native identity and API management solution.
 
 ### When to Choose Kubernetes
 

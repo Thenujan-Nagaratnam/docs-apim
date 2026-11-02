@@ -6,7 +6,7 @@ Choreo API Manager provides the capability to authorize users based on [OAuth 2.
 
 ### How XACML is used with Choreo API Manager
 
-The diagram shown below depicts the scenario where Choreo API Manager uses the XACML entitlement server to validate API requests that come into the API Manager. In this case, WSO2 Identity Server has been used as the XACML entitlement server.
+The diagram shown below depicts the scenario where Choreo API Manager uses the XACML entitlement server to validate API requests that come into the API Manager. In this case, Choreo Identity Server has been used as the XACML entitlement server.
 
 ![]({{base_path}}/assets/img/learn/xacml-with-apim.png)
 
@@ -16,7 +16,7 @@ The API Manager acts as the policy enforcement point (PEP). Whenever an API invo
 
 ### Enabling role-based access control
 
-The steps below demonstrate how WSO2 Identity Server, acting as a XACML entitlement server, can validate authentication requests from the API Manager based on a set of predefined XACML entitlement policies. This allows a standardized way of defining entitlement policies that can be enforced from Choreo API Manager. For detailed information on XACML, see [XACML Architecture](https://is.docs.wso2.com/en/5.10.0/get-started/access-control-and-entitlement-management/) in the WSO2 Identity Server documentation.
+The steps below demonstrate how Choreo Identity Server, acting as a XACML entitlement server, can validate authentication requests from the API Manager based on a set of predefined XACML entitlement policies. This allows a standardized way of defining entitlement policies that can be enforced from Choreo API Manager. For detailed information on XACML, see [XACML Architecture](https://is.docs.wso2.com/en/5.10.0/get-started/access-control-and-entitlement-management/) in the Choreo Identity Server documentation.
 
 Let’s take the following requirement in exposing an API via the API manager.
 
@@ -24,7 +24,7 @@ Let’s take the following requirement in exposing an API via the API manager.
 
 Based on the requirement, a single API is exposed to add or retrieve order information. Each member type (webuser or admin) is identified from the resource path. The operation (GET or POST) that needs to be performed is distinguished by the HTTP verb. Follow the steps below to implement this kind of role-based access control.
 
-1.  Let's start by creating the required users. First, you need to link both the API Manager and the Identity Server to the same user store in order to share users, roles and other related information. This can be done by linking the API manager with the LDAP user store within WSO2 Identity Server. For more information, see [Configuring an external LDAP or Active Directory Userstore]({{base_path}}/administer/managing-users-and-roles/managing-user-stores/configure-primary-user-store/configuring-a-read-write-ldap-user-store/) . For this you can create a read write LDAP user store.
+1.  Let's start by creating the required users. First, you need to link both the API Manager and the Identity Server to the same user store in order to share users, roles and other related information. This can be done by linking the API manager with the LDAP user store within Choreo Identity Server. For more information, see [Configuring an external LDAP or Active Directory Userstore]({{base_path}}/administer/managing-users-and-roles/managing-user-stores/configure-primary-user-store/configuring-a-read-write-ldap-user-store/) . For this you can create a read write LDAP user store.
 
     !!! note
         By default, in API Manager JDBCUserStore is enabled. When you are moving to the ReadWriteLDAPUserStore, make sure you have commented the configuration of JDBCUserStore and keep only one user store configuration `<API-M_HOME>/repository/conf/user-mgt.xml` in both nodes.
@@ -42,7 +42,7 @@ Based on the requirement, a single API is exposed to add or retrieve order info
 3.  When adding the webuser role, set the **Login** and **Subscribe** permissions from permission tree.  
     ![]({{base_path}}/assets/img/learn/login-and-subscribe-permission.png)
 
-4.  Start the WSO2 Identity Server and log in to its Admin Console.
+4.  Start the Choreo Identity Server and log in to its Admin Console.
 
     !!! tip
 
@@ -52,7 +52,7 @@ Based on the requirement, a single API is exposed to add or retrieve order info
 5.  Under the **Entitlement** section, click **Policy Administration &gt; Add New Entitlement Policy** .
     ![]({{base_path}}/assets/img/learn/policy-administration.png)
     ![]({{base_path}}/assets/img/learn/add-new-entitlement-policy.png)
-6.  You are redirected to a page listing all available policy editors. Select **Standard Policy Editor** from the list and add the values shown below in the policy editor. Refer [Creating a XACML Policy](https://is.docs.wso2.com/en/5.10.0/learn/creating-a-xacml-policy/) in WSO2 Identity Server for more information.
+6.  You are redirected to a page listing all available policy editors. Select **Standard Policy Editor** from the list and add the values shown below in the policy editor. Refer [Creating a XACML Policy](https://is.docs.wso2.com/en/5.10.0/learn/creating-a-xacml-policy/) in Choreo Identity Server for more information.
     1.  **Entitlement Policy Name:** PizzaShackPolicy
     2.  **Rule Combining Algorithm:** Deny unless Permit
 
@@ -109,7 +109,7 @@ Based on the requirement, a single API is exposed to add or retrieve order info
     Keep the default selected values in the Publish Policy window and select publish.
 
     !!! tip
-        You can test the service by clicking **Try** option in front of the entitlement policy. It is the tryIt tool developed for XACML in WSO2 Identity Server and you can access the same tryIt tool by navigating to **Tools &gt; XACML &gt; TryIt** .
+        You can test the service by clicking **Try** option in front of the entitlement policy. It is the tryIt tool developed for XACML in Choreo Identity Server and you can access the same tryIt tool by navigating to **Tools &gt; XACML &gt; TryIt** .
 
     ![]({{base_path}}/assets/img/learn/test-service-by-try-option.png)
 
@@ -129,12 +129,12 @@ Based on the requirement, a single API is exposed to add or retrieve order info
     ```
 
     !!! note
-        The **Entitlement Mediator** intercepts requests and evaluates the actions performed by a user against an [eXtensible Access Control Markup Language (XACML)](http://en.wikipedia.org/wiki/XACML) policy. Here, WSO2 Identity Server is used as the XACML Policy Decision Point (PDP) where the policy is set, and Choreo API Manager serves as the XACML Policy Enforcement Point (PEP) where the policy is enforced. Refer [Entitlement Mediator](https://docs.wso2.com/display/ESB500/Entitlement+Mediator) for more information on parameters and usage of this mediator.
+        The **Entitlement Mediator** intercepts requests and evaluates the actions performed by a user against an [eXtensible Access Control Markup Language (XACML)](http://en.wikipedia.org/wiki/XACML) policy. Here, Choreo Identity Server is used as the XACML Policy Decision Point (PDP) where the policy is set, and Choreo API Manager serves as the XACML Policy Enforcement Point (PEP) where the policy is enforced. Refer [Entitlement Mediator](https://docs.wso2.com/display/ESB500/Entitlement+Mediator) for more information on parameters and usage of this mediator.
 
     !!! info
         The attributes in the &lt;entitlementService&gt; element above should be modified according to the services' endpoint configuration as follows.
 
-        remoteServiceUrl - Service URL of WSO2 Identity Server, acting as the XACML entitlement server in this scenario.
+        remoteServiceUrl - Service URL of Choreo Identity Server, acting as the XACML entitlement server in this scenario.
 
         remoteServiceUserName - Username
 
