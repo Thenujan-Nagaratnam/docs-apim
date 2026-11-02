@@ -80,7 +80,7 @@ This will remove the old and invalid tokens, sessions, and Auth codes, which can
      For more information on setting up a database dump, go to the [MySQL](https://dev.mysql.com/doc/refman/5.7/en/mysqldump.html#mysqldump-syntax), [SQL Server](https://docs.microsoft.com/en-us/sql/relational-databases/backup-restore/create-a-full-database-backup-sql-server), and [Oracle](https://docs.oracle.com/cd/E11882_01/backup.112/e10642/rcmbckba.htm#BRADV8138) official documentation.
 
     !!! tip
-        WSO2 recommends testing the cleanup scripts and stored procedures before running or configuring them against your production database server.
+        Choreo Labs recommends testing the cleanup scripts and stored procedures before running or configuring them against your production database server.
 
 3. Select the appropriate cleanup script, based on your database, from [here](https://github.com/wso2/carbon-identity-framework/tree/master/features/identity-core/org.wso2.carbon.identity.core.server.feature/resources/dbscripts/stored-procedures), and run it on the production database. 
 

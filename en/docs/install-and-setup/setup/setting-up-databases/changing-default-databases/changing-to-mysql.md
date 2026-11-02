@@ -18,7 +18,7 @@ The following sections describe how to set up a MySQL database to replace the de
 Follow the  instructions below to set up a MySQL database:
 
 !!! note
-    WSO2 recommends that you use Failover configuration over Load Balanced configuration with the MySQL clusters.
+    Choreo Labs recommends that you use Failover configuration over Load Balanced configuration with the MySQL clusters.
 
 1.  Define the hostname for configuring permissions for the new database in the `/etc/hosts` file.
 

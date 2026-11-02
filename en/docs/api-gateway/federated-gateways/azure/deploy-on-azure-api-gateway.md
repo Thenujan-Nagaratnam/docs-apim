@@ -100,4 +100,4 @@ By default, APIs will be deployed in Azure without any security. But the capabil
     Please note that only REST APIs are supported for deployment to Azure API Gateway.
 
 !!!note
-    Out of the policies that are supported by Azure, WSO2 supports enable-jwt (which is the aforementioned OAuth policy), set-header, rate-limit, and CORS. They behave the same as their Azure counterparts. Adding an Azure policy to a flow in an Azure API in WSO2 Publisher portal will add the same to Azure when deployed.
+    Out of the policies that are supported by Azure, Choreo Labs supports enable-jwt (which is the aforementioned OAuth policy), set-header, rate-limit, and CORS. They behave the same as their Azure counterparts. Adding an Azure policy to a flow in an Azure API in WSO2 Publisher portal will add the same to Azure when deployed.

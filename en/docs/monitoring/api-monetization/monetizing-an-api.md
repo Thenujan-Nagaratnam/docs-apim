@@ -739,7 +739,7 @@ You can use the admin REST API, which is available in Choreo API Manager, to pub
       https://localhost:9443/client-registration/v0.17/register
     ```
 
-    - `<base64encoded-admin-account-credentials>` — base64 encoded admin user account credentials (in `<username>:<password>` format). WSO2 does not recommend the use of online base64 encoders for this purpose.
+    - `<base64encoded-admin-account-credentials>` — base64 encoded admin user account credentials (in `<username>:<password>` format). Choreo Labs does not recommend the use of online base64 encoders for this purpose.
     - `payload.json` should take the following format:
         ```json
         {
@@ -759,7 +759,7 @@ You can use the admin REST API, which is available in Choreo API Manager, to pub
       -d 'grant_type=password&username=admin&password=admin&scope=apim:monetization_usage_publish'
     ```
 
-    - `<base64encoded-registration-credentials>` — base64 encoded client credentials received as the response in the client registration step (in `<client-id>:<client-secret>` format). WSO2 does not recommend the use of online base64 encoders for this purpose.
+    - `<base64encoded-registration-credentials>` — base64 encoded client credentials received as the response in the client registration step (in `<client-id>:<client-secret>` format). Choreo Labs does not recommend the use of online base64 encoders for this purpose.
 
 3. Publish usage data to the Stripe billing engine.
 

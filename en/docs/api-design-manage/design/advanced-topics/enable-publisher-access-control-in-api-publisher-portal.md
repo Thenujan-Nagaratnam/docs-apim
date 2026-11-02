@@ -68,4 +68,4 @@ Note that the roles must be valid. If the API creator is not an API-M admin they
     enable = false
     ```
 
-    Note that if this is disabled, it results in lowering performance due to repeatedly accessing the Key Manager. Therefore, WSO2 recommends that you keep it enabled.
+    Note that if this is disabled, it results in lowering performance due to repeatedly accessing the Key Manager. Therefore, Choreo Labs recommends that you keep it enabled.

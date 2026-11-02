@@ -24,7 +24,7 @@ Over the course of its lifetime, Choreo API Manager has changed significantly. T
 
 ## Get started
 
-To make sure that the upgrade process is smooth and you have the best experience, WSO2 recommends that you reach out to WSO2 Support in order to upgrade Choreo API Manager with minimal difficulty.
+To make sure that the upgrade process is smooth and you have the best experience, Choreo Labs recommends that you reach out to WSO2 Support in order to upgrade Choreo API Manager with minimal difficulty.
 
 If you are ready to start the upgrading process, follow the instructions given below.
 

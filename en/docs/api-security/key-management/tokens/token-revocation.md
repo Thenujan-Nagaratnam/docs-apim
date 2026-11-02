@@ -12,7 +12,7 @@ The parameters required to invoke the following API are as follows:
 
 -   `token` - The token to be revoked
 
--   `<base64 encoded (clientId:clientSecret)>` - Use a base64 encoder to encode your client ID and client secret using the following format. WSO2 does not recommend the use of online base64 encoders for this purpose.
+-   `<base64 encoded (clientId:clientSecret)>` - Use a base64 encoder to encode your client ID and client secret using the following format. Choreo Labs does not recommend the use of online base64 encoders for this purpose.
 
      `<clientId>:<clientSecret>` Thereafter, enter the encoded value for this parameter.
 

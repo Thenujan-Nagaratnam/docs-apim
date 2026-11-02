@@ -32,9 +32,9 @@ Given below are the security guidelines for the API-M runtime.
 </ul>
 <p><strong>Note the following:</strong></p>
 <ul>
-<li>WSO2 releases security patch notifications monthly via the Support Portal. However, WSO2 issues patches immediately to customers if there are highly 
+<li>Choreo Labs releases security patch notifications monthly via the Support Portal. However, WSO2 issues patches immediately to customers if there are highly 
 critical issues.</li>
-<li>WSO2 does not issue patches publicly for older product versions. Community users are encouraged to use the 
+<li>Choreo Labs does not issue patches publicly for older product versions. Community users are encouraged to use the 
 latest product version to receive all the security issues resolved until that particular product release.</li>
 </ul>
 </td>
@@ -257,7 +257,7 @@ been removed from Hotspot JVM.</p>
 <td><p>Use a separate admin user account to login into the system</p>
 <p><br />
 </p></td>
-<td><p>WSO2 recommends that you use two separate admin user accounts in production - one account for logging into the system and the other one as the system user doing configurations (for internal service communications).</p>
+<td><p>Choreo Labs recommends that you use two separate admin user accounts in production - one account for logging into the system and the other one as the system user doing configurations (for internal service communications).</p>
 <p>For more information regarding admin user accounts, see <a href="{{base_path}}/reference/config-catalog/#super-admin-configurations">super admin configurations</a>.</p>
 </td>
 </tr>

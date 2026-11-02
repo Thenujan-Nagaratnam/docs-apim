@@ -1958,7 +1958,7 @@ expiry_time = "900s"
                                         
                                     </div>
                                     <div class="param-description">
-                                        <p>Enable the gateway token cache. WSO2 recommends to enable this feature by default. The token validation request checks with the cached value.</p>
+                                        <p>Enable the gateway token cache. Choreo Labs recommends to enable this feature by default. The token validation request checks with the cached value.</p>
                                     </div>
                                 </div>
                             </div><div class="param">
@@ -2091,7 +2091,7 @@ expiry_time = "15m"</code></pre>
                                         
                                     </div>
                                     <div class="param-description">
-                                        <p>Enable the Key Manager token cache. The token validation request checks with the value cached at the Key Manager. At any given time you should only have one cache enabled, which is either the Key Manager cache or the API Gateway cache. WSO2 does not recommend using both caches at the same time.</p>
+                                        <p>Enable the Key Manager token cache. The token validation request checks with the value cached at the Key Manager. At any given time you should only have one cache enabled, which is either the Key Manager cache or the API Gateway cache. Choreo Labs does not recommend using both caches at the same time.</p>
                                     </div>
                                 </div>
                             </div><div class="param">
@@ -9244,7 +9244,7 @@ re_indexing = 1</code></pre>
                                         </div>
                                     </div>
                                     <div class="param-description">
-                                        <p>Enable registry indexing, which indexes the APIs in the registry. Required only to be true on the API Publisher and Developer Portal nodes. WSO2 recommends disabling this on other nodes (Gateways, Traffic Managers, and Key Managers).</p>
+                                        <p>Enable registry indexing, which indexes the APIs in the registry. Required only to be true on the API Publisher and Developer Portal nodes. Choreo Labs recommends disabling this on other nodes (Gateways, Traffic Managers, and Key Managers).</p>
                                     </div>
                                 </div>
                             </div><div class="param">
@@ -16810,7 +16810,7 @@ key_password = "wso2carbon"</code></pre>
                                         
                                     </div>
                                     <div class="param-description">
-                                        <p>The private key password of the Keystore (WSO2 recommends that you maintain the identical Keystore password and key password due to known limitations).</p>
+                                        <p>The private key password of the Keystore (Choreo Labs recommends that you maintain the identical Keystore password and key password due to known limitations).</p>
                                     </div>
                                 </div>
                             </div>

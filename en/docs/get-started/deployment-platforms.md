@@ -50,7 +50,7 @@ Choreo API Manager is deployed to Kubernetes using **Helm charts**, which packag
 
 *   **Security Contexts**: The Helm charts must be configured to work with OpenShift's security model, which often runs containers with an arbitrary user ID.
 *   **Custom Docker Images**: The standard Docker images may need to be modified to ensure correct file permissions and group ownership (GID 0) to function within OpenShift's security constraints.
-WSO2 provides specific instructions and Helm chart configurations to address these requirements for a smooth OpenShift deployment.
+Choreo Labs provides specific instructions and Helm chart configurations to address these requirements for a smooth OpenShift deployment.
 
 ### Advanced Cloud-Native Patterns
 The flexibility of Kubernetes also allows for advanced patterns, such as deploying Choreo Identity Server (IS) as a containerized, external Key Manager within the same cluster, providing a fully cloud-native identity and API management solution.
