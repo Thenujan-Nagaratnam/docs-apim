@@ -146,7 +146,7 @@ The OAuth 2.0 security policy takes in a **Lambda ARN** and a **Lambda Invoke Ro
 - A **Lambda function ARN**: the custom authorizer logic that validates incoming tokens.
 - A **Lambda Invoke Role ARN**: an IAM role that allows API Gateway to invoke the Lambda authorizer.
 
-This pattern is used when you're integrating AWS API Gateway with a third-party OAuth 2.0 Identity Provider (IdP) like Okta, Azure AD, Google, or WSO2, rather than Amazon Cognito.
+This pattern is used when you're integrating AWS API Gateway with a third-party OAuth 2.0 Identity Provider (IdP) like Okta, Azure AD, Google, or Choreo Labs, rather than Amazon Cognito.
 
 Main steps involved are:
 

@@ -33,7 +33,7 @@ In summary, multi-datacenter architectures are adopted to improve reliability, s
 
 ## How Choreo API Manager Supports Multi-DC deployment?
 
-In WSO2, multi-data center deployments support two primary patterns, each catering to specific use cases and requirements. Choosing the right pattern is essential to meet the needs of your deployment. When scaling a deployment to a new region, a suitable pattern can be selected based on the requirements.
+In Choreo Labs, multi-data center deployments support two primary patterns, each catering to specific use cases and requirements. Choosing the right pattern is essential to meet the needs of your deployment. When scaling a deployment to a new region, a suitable pattern can be selected based on the requirements.
 
 Take into account the following set of criteria for your new regional deployment
 

@@ -122,7 +122,7 @@ In this example, **Choreo Identity Server 5.7.0** is used as the IdP to get a SA
 
     [![]({{base_path}}/assets/img/learn/service-provider-saml-config.png)]({{base_path}}/assets/img/learn/service-provider-saml-config.png)
     
-    Let's see how to get a signed SAML2 token (encoded assertion value) when authenticating against a SAML2 IDP. With the authentication request, you pass attributes such as the SAML2 issuer name, token endpoint and the restricted audience. In this guide, we use a command-line client program developed by WSO2 to create the 64-bit, URL-encoded SAML assertion.
+    Let's see how to get a signed SAML2 token (encoded assertion value) when authenticating against a SAML2 IDP. With the authentication request, you pass attributes such as the SAML2 issuer name, token endpoint and the restricted audience. In this guide, we use a command-line client program developed by Choreo Labs to create the 64-bit, URL-encoded SAML assertion.
 
 ### Invoking the Token API to generate tokens
 
