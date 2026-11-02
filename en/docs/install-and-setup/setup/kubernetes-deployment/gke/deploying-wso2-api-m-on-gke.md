@@ -7,11 +7,11 @@ This guide provides a step-by-step approach to deploying WSO2 API Manager on Goo
 
 ## Contents
 
-- [Deploying WSO2 API Manager on Google Cloud GKE](#deploying-wso2-api-manager-on-google-cloud-gke)
+- [Deploying WSO2 API Manager on Google Cloud GKE](#deploying-choreo-api-manager-on-google-cloud-gke)
   - [Contents](#contents)
   - [Prerequisites](#prerequisites)
     - [Google Cloud Requirements](#google-cloud-requirements)
-    - [WSO2 Requirements](#wso2-requirements)
+    - [WSO2 Requirements](#choreo-requirements)
   - [Architecture Overview](#architecture-overview)
   - [Step 1: Create and Prepare the GKE Cluster](#step-1-create-and-prepare-the-gke-cluster)
   - [Step 2: Install Envoy Gateway API Controller](#step-2-install-envoy-gateway-api-controller)
@@ -25,7 +25,7 @@ This guide provides a step-by-step approach to deploying WSO2 API Manager on Goo
   - [Step 5: Generate Keystore and Truststore](#step-5-generate-keystore-and-truststore)
   - [Step 6: Deploy Helm Charts](#step-6-deploy-helm-charts)
     - [Connect to GKE Cluster](#connect-to-gke-cluster)
-    - [Add WSO2 Helm Repository](#add-wso2-helm-repository)
+    - [Add WSO2 Helm Repository](#add-choreo-helm-repository)
     - [Create Kubernetes Secret for Keystores](#create-kubernetes-secret-for-keystores)
     - [Configure values.yaml](#configure-valuesyaml)
     - [Deploy the Helm Chart](#deploy-the-helm-chart)

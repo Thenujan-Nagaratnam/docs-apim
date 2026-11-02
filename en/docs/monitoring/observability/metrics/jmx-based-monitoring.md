@@ -4,7 +4,7 @@ Java Management Extensions (JMX) is a technology that lets you implement managem
 
 ## Configuring JMX in a WSO2 product
 
-JMX is enabled in WSO2 products by default, which ensures that the JMX server starts automatically when you start a particular product.  Additionally, you can enable JMX separately for the various datasources that are used by the product. Once JMX is enabled, you can log in to the JConsole tool and monitor your product as explained in the [next section](#monitoring-a-wso2-product-with-jconsole).
+JMX is enabled in WSO2 products by default, which ensures that the JMX server starts automatically when you start a particular product.  Additionally, you can enable JMX separately for the various datasources that are used by the product. Once JMX is enabled, you can log in to the JConsole tool and monitor your product as explained in the [next section](#monitoring-a-choreo-product-with-jconsole).
 
 ### Configuring JMX ports for the server
 
@@ -54,7 +54,7 @@ First, start the WSO2 product:
 2.  Execute the product startup script (`api-manager.sh` for Linux and `api-manager.bat` for Windows) to start the server.
 
     !!! info
-        If [JMX is enabled](#configuring-jmx-in-a-wso2-product), the **JMX server URL** will be published on the console when the server starts, as shown below.
+        If [JMX is enabled](#configuring-jmx-in-a-choreo-product), the **JMX server URL** will be published on the console when the server starts, as shown below.
 
     ``` java
     INFO {org.wso2.carbon.core.init.CarbonServerManager} -  JMX Service URL  : service:jmx:rmi://<your-ip>:11111/jndi/rmi://<your-ip>:9999/jmxrmi
@@ -69,7 +69,7 @@ Once the product server is started, you can start the JConsole tool as follows:
     
 3.  Enter the connection details in the above screen as follows:
     
-     1.  Enter the **JMX server URL** in the **Remote Process** field. This URL is published on the command prompt when you start the WSO2 server as explained [above](#starting-the-wso2-product-with-jmx).
+     1.  Enter the **JMX server URL** in the **Remote Process** field. This URL is published on the command prompt when you start the WSO2 server as explained [above](#starting-the-choreo-product-with-jmx).
 
         !!! info
             If you are connecting with a remote IP address instead of localhost, you need to bind the JMX service to the externally accessible IP address by adding the following system property to the product startup script stored in the `<API-M_HOME>/bin` directory (`api-manager.sh` for Linux and `api-manager.bat` for Windows). For more information, read [Troubleshooting Connection Problems in JConsole](https://newbedev.com/debugging-jconsole-connection-failed).

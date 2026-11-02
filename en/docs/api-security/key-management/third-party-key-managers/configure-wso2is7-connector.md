@@ -14,7 +14,7 @@ Data models of WSO2 API Manager {{site_version}} and WSO2 Identity Server 7.x ar
 {{site_version}} with WSO2 Identity Server 7.x as the key manager,
 
 - **Tenant sharing has to be configured.** Please refer [**Tenant sharing between WSO2 API Manager and WSO2 IS 7.x**]({{base_path}}/administer/multitenancy/tenant-sharing-with-wso2is7/)
-- To configure WSO2 IS 7.x as default key manager please refer [**Configuring WSO2 IS 7.x as the default key manager**]({{base_path}}/administer/multitenancy/tenant-sharing-with-wso2is7/#configuring-wso2-is-7x-as-the-default-key-manager).
+- To configure WSO2 IS 7.x as default key manager please refer [**Configuring WSO2 IS 7.x as the default key manager**]({{base_path}}/administer/multitenancy/tenant-sharing-with-wso2is7/#configuring-choreo-is-7x-as-the-default-key-manager).
 
 
 Follow the steps given below to configure WSO2 IS 7.x as a Key Manager component.

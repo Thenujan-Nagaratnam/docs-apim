@@ -7,14 +7,14 @@ This guide provides a step-by-step approach to deploying WSO2 API Manager on Ama
 
 ## Contents
 
-- [Deploying WSO2 API Manager on AWS EKS](#deploying-wso2-api-manager-on-aws-eks)
+- [Deploying WSO2 API Manager on AWS EKS](#deploying-choreo-api-manager-on-aws-eks)
   - [Contents](#contents)
   - [Prerequisites](#prerequisites)
     - [AWS Requirements](#aws-requirements)
-    - [WSO2 Requirements](#wso2-requirements)
+    - [WSO2 Requirements](#choreo-requirements)
   - [Architecture Overview](#architecture-overview)
     - [AWS Deployment Architecture](#aws-deployment-architecture)
-    - [WSO2 API Manager Deployment Architecture](#wso2-api-manager-deployment-architecture)
+    - [WSO2 API Manager Deployment Architecture](#choreo-api-manager-deployment-architecture)
   - [Step 1: Create and Prepare the EKS Cluster](#step-1-create-and-prepare-the-eks-cluster)
   - [Step 2: Configure the Databases](#step-2-configure-the-databases)
     - [Create Database Instances](#create-database-instances)
@@ -28,7 +28,7 @@ This guide provides a step-by-step approach to deploying WSO2 API Manager on Ama
     - [Import Certificate to Truststore](#import-certificate-to-truststore)
   - [Step 5: Deploy Helm Charts](#step-5-deploy-helm-charts)
     - [Connect to EKS Cluster](#connect-to-eks-cluster)
-    - [Add WSO2 Helm Repository](#add-wso2-helm-repository)
+    - [Add WSO2 Helm Repository](#add-choreo-helm-repository)
     - [Create Kubernetes Secret for Keystores](#create-kubernetes-secret-for-keystores)
     - [Configure values.yaml](#configure-valuesyaml)
     - [Deploy the Helm Chart](#deploy-the-helm-chart)

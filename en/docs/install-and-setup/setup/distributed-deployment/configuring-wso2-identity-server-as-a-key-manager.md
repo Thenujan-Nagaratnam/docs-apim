@@ -5,11 +5,11 @@ Follow the instructions below to configure WSO2 Identity Server (WSO2 IS) as the
 !!! warning
     WSO2 Identity Server 7.x **cannot** be set up as a Resident Key Manager. It can only be set up as a [Third-party Key Manager]({{base_path}}/install-and-setup/setup/distributed-deployment/configure-a-third-party-key-manager). See [Configure WSO2 IS Key Manager]({{base_path}}/api-security/key-management/configuration/configure-wso2is7-connector) for instructions on configuring WSO2 Identity Server 7.x as a Third-party Key Manager.
 
-- [Step 1 - Download and install WSO2 IS](#step-1-download-and-install-wso2-is)
-- [Step 2 - Optionally, configure port offset for WSO2 IS](#step-2-optionally-configure-port-offset-for-wso2-is)
+- [Step 1 - Download and install WSO2 IS](#step-1-download-and-install-choreo-is)
+- [Step 2 - Optionally, configure port offset for WSO2 IS](#step-2-optionally-configure-port-offset-for-choreo-is)
 - [Step 3 - Install and configure the databases](#step-3-install-and-configure-the-databases)
-- [Step 4 - Configure WSO2 IS with WSO2 API-M](#step-4-configure-wso2-is-with-wso2-api-m)
-- [Step 5 - Configure WSO2 API-M with the WSO2 IS](#step-5-configure-wso2-api-m-with-the-wso2-is)
+- [Step 4 - Configure WSO2 IS with WSO2 API-M](#step-4-configure-choreo-is-with-wso2-api-m)
+- [Step 5 - Configure WSO2 API-M with the WSO2 IS](#step-5-configure-choreo-api-m-with-the-wso2-is)
 - [Step 6 - Optionally, configure High Availability (HA) for the Identity Server](#step-6-optionally-configure-high-availability-ha-for-the-identity-server)
 - [Step 7 - Start the Identity Server(s)](#step-7-start-the-identity-servers)
 

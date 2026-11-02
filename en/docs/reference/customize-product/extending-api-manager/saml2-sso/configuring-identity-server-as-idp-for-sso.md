@@ -8,9 +8,9 @@ The **Single Sign-On with SAML 2.0** feature in the API Manager is implemented a
 The topics below explain the configurations.
 
 - [Configuring Identity Server as IDP for SSO](#configuring-identity-server-as-idp-for-sso)
-  - [Configuring WSO2 API Manager as Service Provider for Identity Server](#configuring-wso2-api-manager-as-service-provider-for-identity-server)
-  - [Configuring WSO2 Identity Server as a SAML 2.0 SSO Identity Provider](#configuring-wso2-identity-server-as-a-saml-20-sso-identity-provider)
-  - [Configuring WSO2 API Manager apps as SAML 2.0 SSO service providers](#configuring-wso2-api-manager-apps-as-saml-20-sso-service-providers)
+  - [Configuring WSO2 API Manager as Service Provider for Identity Server](#configuring-choreo-api-manager-as-service-provider-for-identity-server)
+  - [Configuring WSO2 Identity Server as a SAML 2.0 SSO Identity Provider](#configuring-choreo-identity-server-as-a-saml-20-sso-identity-provider)
+  - [Configuring WSO2 API Manager apps as SAML 2.0 SSO service providers](#configuring-choreo-api-manager-apps-as-saml-20-sso-service-providers)
 
 !!! tip
     In this documentation, MySQL is used as the database to configure WSO2 API Manager with WSO2 Identity Server. For instructions on replacing the default H2 database with MySQL, see [Setting up MySQL]({{base_path}}/install-and-setup/setup/setting-up-databases/changing-default-databases/changing-to-mysql/#setting-up-mysql).

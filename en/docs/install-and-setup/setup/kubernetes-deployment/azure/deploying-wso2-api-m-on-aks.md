@@ -7,14 +7,14 @@ This guide provides a step-by-step approach to deploying WSO2 API Manager on Azu
 
 ## Contents
 
-- [Deploying WSO2 API Manager on Azure AKS](#deploying-wso2-api-manager-on-azure-aks)
+- [Deploying WSO2 API Manager on Azure AKS](#deploying-choreo-api-manager-on-azure-aks)
   - [Contents](#contents)
   - [Prerequisites](#prerequisites)
     - [Azure Requirements](#azure-requirements)
-    - [WSO2 Requirements](#wso2-requirements)
+    - [WSO2 Requirements](#choreo-requirements)
   - [Architecture Overview](#architecture-overview)
     - [Azure Deployment Architecture](#azure-deployment-architecture)
-    - [WSO2 API Manager Deployment Architecture](#wso2-api-manager-deployment-architecture)
+    - [WSO2 API Manager Deployment Architecture](#choreo-api-manager-deployment-architecture)
   - [Step 1: Create and Prepare the AKS Cluster](#step-1-create-and-prepare-the-aks-cluster)
   - [Step 2: Install Envoy Gateway API Controller](#step-2-install-envoy-gateway-api-controller)
   - [Step 3: Configure the Databases](#step-3-configure-the-databases)
@@ -30,7 +30,7 @@ This guide provides a step-by-step approach to deploying WSO2 API Manager on Azu
     - [Import Certificate to Truststore](#import-certificate-to-truststore)
   - [Step 6: Deploy Helm Charts](#step-6-deploy-helm-charts)
     - [Connect to AKS Cluster](#connect-to-aks-cluster)
-    - [Add WSO2 Helm Repository](#add-wso2-helm-repository)
+    - [Add WSO2 Helm Repository](#add-choreo-helm-repository)
     - [Create Kubernetes Secret for Keystores](#create-kubernetes-secret-for-keystores)
     - [Configure values.yaml](#configure-valuesyaml)
     - [Deploy the Helm Chart](#deploy-the-helm-chart)

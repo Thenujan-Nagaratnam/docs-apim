@@ -146,7 +146,7 @@ Now you have a registered identity provider and as well as a service provider wi
     !!! note
         - The **-u** flag should specify the “ `<Client Id>:<Client Secret>` ” value.
          
-         You can use the **OAuth Client Key** and an **OAuth Client Secret** that we obtained at the end of [Step 2](#step-2-configure-an-identity-provider-and-a-service-provider-in-wso2-api-m) here). 
+         You can use the **OAuth Client Key** and an **OAuth Client Secret** that we obtained at the end of [Step 2](#step-2-configure-an-identity-provider-and-a-service-provider-in-choreo-api-m) here). 
         
         - The assertion parameter value (`<JWT>`) is the signed base64 encoded JWT.
         

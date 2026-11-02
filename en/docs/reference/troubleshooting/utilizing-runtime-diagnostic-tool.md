@@ -2,7 +2,7 @@
 
 WSO2 Runtime Diagnostic Tool is a lightweight and easy-to-use tool for generating diagnostic details. It simplifies the data collection process to minimize user involvement. The tool is capable of preemptive data collection for certain types of issues, such as OOM errors. It also captures significant changes in Passthrough metrics for better insight into specific issues.
 
-The tool can be configured using the [Configuration Guide](#configuration-guide) provided below. The output of the tool can be analyzed using the [Analysis Guide](#analysing-runtime-issues-with-the-wso2-runtime-diagnostic-tool) provided below.
+The tool can be configured using the [Configuration Guide](#configuration-guide) provided below. The output of the tool can be analyzed using the [Analysis Guide](#analysing-runtime-issues-with-the-choreo-runtime-diagnostic-tool) provided below.
 
 ## Components
 

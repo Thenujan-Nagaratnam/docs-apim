@@ -25,7 +25,7 @@ It is <b>not recommended to use Apache DS</b> in a production environment due to
 <li><p>On a production deployment, it is recommended that WSO2 products are installed on the latest releases of RedHat Enterprise Linux or Ubuntu Server LTS.</p></li>
 <li>
 <p>For environments that WSO2 products are tested with, see 
-<a href="{{base_path}}/install-and-setup/setup/reference/product-compatibility/#tested-wso2-products">Compatibility of WSO2 Products</a>.</p></li>
+<a href="{{base_path}}/install-and-setup/setup/reference/product-compatibility/#tested-choreo-products">Compatibility of WSO2 Products</a>.</p></li>
 <li><p>
 If you have difficulty in setting up any WSO2 product in a specific platform or database, please <a href="https://wso2.com/subscription/">contact us</a>.</p>
 </li>
