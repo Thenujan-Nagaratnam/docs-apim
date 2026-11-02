@@ -64,9 +64,9 @@ Once the token is validated, the Classic Gateway acts upon the API request befor
 
 #### Kubernetes Gateway
 
-WSO2 Kubernetes Gateway is WSO2's cloud native API management platform. It is designed to help you build, deploy, and manage APIs in a cloud environment. This is built on top of a microservices architecture and uses containerization technologies to ensure scalability and flexibility. With features like automatic failover and load balancing, this platform is designed to be highly available and able to handle large numbers of API requests without performance degradation. There is added support for continuous delivery and deployment, so you can quickly and easily push updates to your API services. 
+Choreo Kubernetes Gateway is WSO2's cloud native API management platform. It is designed to help you build, deploy, and manage APIs in a cloud environment. This is built on top of a microservices architecture and uses containerization technologies to ensure scalability and flexibility. With features like automatic failover and load balancing, this platform is designed to be highly available and able to handle large numbers of API requests without performance degradation. There is added support for continuous delivery and deployment, so you can quickly and easily push updates to your API services. 
 
-Please refer the WSO2 Kubernetes Gateway [Quick Start Guide](https://apk.docs.wso2.com/en/1.3.0/get-started/quick-start-guide/) for trying out the product.
+Please refer the Choreo Kubernetes Gateway [Quick Start Guide](https://apk.docs.wso2.com/en/1.3.0/get-started/quick-start-guide/) for trying out the product.
 
 #### Immutable Gateway
 

@@ -22,7 +22,7 @@
             <td>4.7.0</td>
         </tr>
         <tr>
-            <td colspan="2">WSO2 Kubernetes Gateway</td>
+            <td colspan="2">Choreo Kubernetes Gateway</td>
             <td>1.3.0</td>
         </tr>
         <tr>
