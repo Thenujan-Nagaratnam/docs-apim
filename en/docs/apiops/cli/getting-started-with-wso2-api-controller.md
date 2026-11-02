@@ -187,7 +187,7 @@ For more information, see [Download and Initialize the apictl](#download-and-ini
         !!! info
             **Flags:**  
             
-            **To add a WSO2 API-M**
+            **To add a Choreo API-M**
 
             -    Required :     
                 (either)     
@@ -211,11 +211,11 @@ For more information, see [Download and Initialize the apictl](#download-and-ini
 
         !!! note
             You can either provide only the flag `--apim` , or all the other 4 flags (`--registration`, `--publisher`, `--devportal`, `--admin`) without providing `--apim` flag.
-            If you are omitting any of `--registration`, `--publisher`, `--devportal`, `--admin` flags, you need to specify `--apim` flag with the WSO2 API-M endpoint.
+            If you are omitting any of `--registration`, `--publisher`, `--devportal`, `--admin` flags, you need to specify `--apim` flag with the Choreo API-M endpoint.
             In both of the above cases `--token`  flag is optional and can be used to provide a user-preferred token endpoint.
             You can use the `--mi` flag to add a Micro Integrator instance to an environment.
 
-    -   Adding a WSO2 API-M to an environment using `--apim` flag
+    -   Adding a Choreo API-M to an environment using `--apim` flag
 
         !!! example
 
@@ -230,7 +230,7 @@ For more information, see [Download and Initialize the apictl](#download-and-ini
                 apictl add env dev --apim https://localhost:9443 
                 ```               
 
-    -   Adding a WSO2 API-M to an environment using `--registration`, `--publisher`, `--devportal`, `--admin` flags
+    -   Adding a Choreo API-M to an environment using `--registration`, `--publisher`, `--devportal`, `--admin` flags
 
         !!! example
 
@@ -249,7 +249,7 @@ For more information, see [Download and Initialize the apictl](#download-and-ini
                 apictl add env production --registration https://idp.com:9444  --admin https://apim.com:9444 --publisher https://apim.com:9444 --devportal https://apps.com:9444 --token https://apim.com:9444/oauth2/token
                 ```  
 
-    -   Adding a WSO2 API-M to an environment using some of the `--registration`, `--publisher`, `--devportal`, `--admin` flags along with `--apim` flag
+    -   Adding a Choreo API-M to an environment using some of the `--registration`, `--publisher`, `--devportal`, `--admin` flags along with `--apim` flag
 
         !!! example
 
@@ -281,7 +281,7 @@ For more information, see [Download and Initialize the apictl](#download-and-ini
                 apictl add env dev --mi https://localhost:9164
                 ```
 
-    -   Adding both WSO2 API-M and WSO2 MI to an environment
+    -   Adding both Choreo API-M and WSO2 MI to an environment
 
         !!! example
 
@@ -314,7 +314,7 @@ For more information, see [Download and Initialize the apictl](#download-and-ini
 
 ## Remove an environment
 
-1.  Make sure that the WSO2 API-M is started and that the apictl is set up.  
+1.  Make sure that the Choreo API-M is started and that the apictl is set up.  
 For more information, see [Download and Initialize the apictl](#download-and-initialize-the-apictl).
 2.  Run the following apictl command to remove an environment.
 
@@ -345,7 +345,7 @@ For more information, see [Download and Initialize the apictl](#download-and-ini
 
 ## Get environments
 
-1.  Make sure that the WSO2 API-M is started and that the apictl is set up.    
+1.  Make sure that the Choreo API-M is started and that the apictl is set up.    
 For more information, see [Download and Initialize the apictl](#download-and-initialize-the-apictl).
 2.  Run the following apictl command to list the environments.  
 
@@ -386,9 +386,9 @@ For more information, see [Download and Initialize the apictl](#download-and-ini
 
 ## Login to an environment
 
-After adding an environment, you can log in to the WSO2 API-M instance in that environment using credentials.
+After adding an environment, you can log in to the Choreo API-M instance in that environment using credentials.
 
-1.  Make sure that the WSO2 API-M is started and that the apictl is set up.   
+1.  Make sure that the Choreo API-M is started and that the apictl is set up.   
 For more information, see [Download and Initialize the apictl](#download-and-initialize-the-apictl).
 2.  Run any of the following apictl commands to log in to the environment.
 
@@ -459,10 +459,10 @@ For more information, see [Download and Initialize the apictl](#download-and-ini
 
 ## Logout from an environment
 
-1.  Make sure that the WSO2 API-M is started and that the apictl is set up.   
+1.  Make sure that the Choreo API-M is started and that the apictl is set up.   
 For more information, see [Download and Initialize the apictl](#download-and-initialize-the-apictl).
 
-2.  Run the following command to log out from the current session of the WSO2 API-M environment.
+2.  Run the following command to log out from the current session of the Choreo API-M environment.
 
     -   **Command** 
 
@@ -554,10 +554,10 @@ Run the following apictl command to change the default location of the export di
             Default : `/home/.wso2apictl/exported`
             
             
-## Import SSL certificates for Secure HTTP communication with WSO2 API-M
+## Import SSL certificates for Secure HTTP communication with Choreo API-M
 
-Different environments of WSO2 API-M can have different SSL certificates for secure HTTP communications. The default
-certificate of WSO2 API-M is a self-signed certificate and in production environments, it is advised to use a
+Different environments of Choreo API-M can have different SSL certificates for secure HTTP communications. The default
+certificate of Choreo API-M is a self-signed certificate and in production environments, it is advised to use a
 different certificate than the default.   
 
 If the certificate is the default WSO2 certificate or a CA-signed certificate of a CA (Certificate Authority) trusted by

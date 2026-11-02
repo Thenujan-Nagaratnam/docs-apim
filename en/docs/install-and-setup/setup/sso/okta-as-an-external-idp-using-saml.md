@@ -124,7 +124,7 @@ Before you begin, make sure you do the following.
 
 4. Add an Identity Provider.
 
-    1. Sign in to the WSO2 API-M Management Console.
+    1. Sign in to the Choreo API-M Management Console.
         `https://localhost:9443/carbon`
         
     2. Click **Main** and then click **Add** under **Identity Providers**. 

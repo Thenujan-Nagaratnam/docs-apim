@@ -12,8 +12,8 @@ This will be valid for applications belonging to the Resident Key Manager and th
 
 Follow the instructions below to upgrade the token type of your legacy applications to JWT.
 
-1.  Start the WSO2 API-M Server.
-2.  Sign in to the WSO2 API-M Admin Portal using admin credentials.
+1.  Start the Choreo API-M Server.
+2.  Sign in to the Choreo API-M Admin Portal using admin credentials.
 
     `https://<APIM-hostname>:9443/admin`
 

@@ -77,7 +77,7 @@ A datasource is used to establish the connection to a database. By default, `W
 After setting up the IBM DB2 database to replace the default H2 database, either change the default configurations of the `WSO2_SHARED_DB` and `WSO2AM_DB` datasource, or configure a new datasource to point it to the new database as explained below.
 
 !!! note
-    **If you are configuring API-M in a distributed setup**, do the changes in all the WSO2 API-M components.
+    **If you are configuring API-M in a distributed setup**, do the changes in all the Choreo API-M components.
 
 Follow the instructions below to change the type of the default datasource.
 

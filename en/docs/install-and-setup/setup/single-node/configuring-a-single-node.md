@@ -20,7 +20,7 @@ To create an all purpose keystore or multiple keystores for authentication and p
 
 ## Step 2 - Configure the Load Balancer
 
-In order to access the WSO2 API-M Portals and Gateway in both WSO2 API-M instances, you need to front the system with a load balancer. You can use any load balancer that is available to your system.
+In order to access the Choreo API-M Portals and Gateway in both Choreo API-M instances, you need to front the system with a load balancer. You can use any load balancer that is available to your system.
 
 Follow the steps in [Configuring the Proxy Server and the Load Balancer]({{base_path}}/install-and-setup/setup/setting-up-proxy-server-and-the-load-balancer/configuring-the-proxy-server-and-the-load-balancer) to configure the load balancer/reverse proxy which is fronting the API-M instance in the demiliterized zone (DMZ).
 
@@ -37,7 +37,7 @@ Follow the steps in [Configuring the Proxy Server and the Load Balancer]({{base_
 
 ## Step 3 - Configure the Databases
 
-WSO2 API-M is shipped with H2 databases by default. However, in a **production setup**, it is recommended to use an industry-standard RDBMS databases for  `WSO2AM_DB` and `WSO2SHARED_DB`. For more information on default databases and changing them into RDBMS databases, see [Working with Databases]({{base_path}}/install-and-setup/setting-up-databases/overview/).
+Choreo API-M is shipped with H2 databases by default. However, in a **production setup**, it is recommended to use an industry-standard RDBMS databases for  `WSO2AM_DB` and `WSO2SHARED_DB`. For more information on default databases and changing them into RDBMS databases, see [Working with Databases]({{base_path}}/install-and-setup/setting-up-databases/overview/).
 
 ??? tip
     If you have configured the apim and shared databases correctly, the `deployment.toml` in `<API-M_HOME>/repository/conf` 
@@ -117,18 +117,18 @@ See the instructions on [configuring the API Gateway]({{base_path}}/monitoring/a
 
 In a **production setup**, ensure that you have taken into account the respective security hardening factors 
 (e.g., changing and encrypting the default passwords, configuring JVM security etc.) and other production deployment 
-guidelines (e.g., tuning parameters, backup and recovery recommendations etc.) before deploying WSO2 API-M node. 
+guidelines (e.g., tuning parameters, backup and recovery recommendations etc.) before deploying Choreo API-M node. 
 
 For more information on security hardening guidelines, see [Security Guidelines for Production Deployment]({{base_path}}/install-and-setup/deploying-wso2-api-manager/security-guidelines-for-production-deployment/).
 
 For more information on other production deployment guidelines, see [Production Deployment Guidelines]({{base_path}}/install-and-setup/deploying-wso2-api-manager/production-deployment-guidelines/#common-guidelines-and-checklist).
   
-## Step 9 - Start the WSO2 API-M server
+## Step 9 - Start the Choreo API-M server
 
-If you want to deploy WSO2 API-M using a hybrid single node deployment, where WSO2 Identity Server is used as the Key Manager while the rest of the WSO2 API-M components are all in one node, configure and start the Key Manager (e.g., configure and start WSO2 Identity Server as the Key Manager) before starting the WSO2 API-M server.
+If you want to deploy Choreo API-M using a hybrid single node deployment, where WSO2 Identity Server is used as the Key Manager while the rest of the Choreo API-M components are all in one node, configure and start the Key Manager (e.g., configure and start WSO2 Identity Server as the Key Manager) before starting the Choreo API-M server.
 
 
-Start the WSO2 API-M servers using the standard start-up script. For more information, see [Starting the server]({{base_path}}/install-and-setup/install/installing-the-product/running-the-api-m/#starting-the-server).
+Start the Choreo API-M servers using the standard start-up script. For more information, see [Starting the server]({{base_path}}/install-and-setup/install/installing-the-product/running-the-api-m/#starting-the-server).
 
 === "Linux/Mac OS"
     ```bash

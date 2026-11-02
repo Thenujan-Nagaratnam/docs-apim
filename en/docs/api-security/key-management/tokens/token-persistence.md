@@ -51,7 +51,7 @@ In large-scale deployments of Choreo API Manager, when there are millions of use
 
 ## Opaque tokens
 
-By default, the API-M stores opaque tokens directly in the database, preserving their original form. The OAuth2 component in Choreo API Manager(WSO2 API-M) has two implementations you can use to handle opaque token persistence in the database, which are namely synchronous and asynchronous token persistence.
+By default, the API-M stores opaque tokens directly in the database, preserving their original form. The OAuth2 component in Choreo API Manager(Choreo API-M) has two implementations you can use to handle opaque token persistence in the database, which are namely synchronous and asynchronous token persistence.
 
 The following sections guide you through the difference between these two approaches and how to configure them in a production environment.
 
@@ -65,7 +65,7 @@ The following sections guide you through the difference between these two approa
 The flow of synchronous token persistence is as follows:
 
 1.  The client sends an access token request.
-2.  The OAuth2 component in WSO2 API-M checks for an existing active access token for the given client/user/scope.
+2.  The OAuth2 component in Choreo API-M checks for an existing active access token for the given client/user/scope.
     It first checks the cache and if an active token is not found, it then checks the database.
 
 3.  If an active access token is found, the token is returned to the client.
@@ -127,7 +127,7 @@ The above scenario is unlikely, because in practice an application is usually de
 For instance, if the violation mentioned above occurs with two nodes of a cluster receiving identical access token requests, the flow of the asynchronous token persistence is as follows:
 
 1.  The client sends an access token request.
-2.  The OAuth2 component in both nodes of WSO2 API-M checks for an existing active access token for the given client/user/scope. Both nodes first check the cache and if an active token is not found, the it checks the database.
+2.  The OAuth2 component in both nodes of Choreo API-M checks for an existing active access token for the given client/user/scope. Both nodes first check the cache and if an active token is not found, the it checks the database.
 
 3.  If an existing active access token is found, the token is returned to the client.
 4.  Alternatively, if an existing access token is not found, the OAuth2 component in **both nodes** creates a new access token and adds it to the persisting queue.
@@ -157,7 +157,7 @@ To handle this situation, Choreo API Manager has a recovery flow for token persi
 The flow of the synchronous token persistence when receiving two identical access token requests is as follows:
 
 1.  The client sends an access token request.
-2.  The OAuth2 component in both nodes of WSO2 API-M checks for an existing active access token for the given client/user/scope. Both nodes first check the cache and if an active token is not found, the database is checked.
+2.  The OAuth2 component in both nodes of Choreo API-M checks for an existing active access token for the given client/user/scope. Both nodes first check the cache and if an active token is not found, the database is checked.
 
 3.  If an existing active access token is found, the token is returned to the client.
 4.  Alternatively, if an existing access token is not found, the OAuth2 component in **both nodes** creates a new access token and persists the access token to the database using the same thread.

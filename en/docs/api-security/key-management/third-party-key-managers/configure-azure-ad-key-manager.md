@@ -2,7 +2,7 @@
 
 Choreo API Manager supports multiple Key Managers. As a result, Choreo API Manager is prepacked with an inbuilt resident Key Manager and with the use of connectors it is capable of supporting any authorization server as a Key Manager.
 
-Therefore, Choreo API Manager can connect Azure AD out-of-the-box using the [WSO2 API-M KM Azure AD Connector](https://github.com/wso2-extensions/apim-km-azure-ad/).
+Therefore, Choreo API Manager can connect Azure AD out-of-the-box using the [Choreo API-M KM Azure AD Connector](https://github.com/wso2-extensions/apim-km-azure-ad/).
 
 Follow the instructions given below to configure AzureAD as a third-party Key Manager. 
 

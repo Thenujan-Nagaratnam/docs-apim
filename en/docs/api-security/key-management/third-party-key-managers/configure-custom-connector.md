@@ -103,7 +103,7 @@ You need to write a custom Key Manager connector as explained below.
 
       This will create a custom Key Manager connector JAR.
      
-## Step 2 - Deploy the bundle in the WSO2 API-M Server
+## Step 2 - Deploy the bundle in the Choreo API-M Server
 
 1. Stop the API-M server if it is already running. 
 

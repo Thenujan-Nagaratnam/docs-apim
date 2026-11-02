@@ -13,7 +13,7 @@ Example usecase:
 
 First enable the approve workflow executor for application creation.
 
-1.  Sign in to WSO2 API-M Management Console (`https://<Server-Host>:9443/carbon`).
+1.  Sign in to Choreo API-M Management Console (`https://<Server-Host>:9443/carbon`).
 
 2. Click **Main** --> **Registry** --> **Browse**.
 

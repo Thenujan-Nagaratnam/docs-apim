@@ -31,7 +31,7 @@ Follow the  instructions below to set up a MySQL database:
 
 1.  Start the MySQL service.
 
-1.  Install a mysql-client in each of the API-M servers in which WSO2 API-M is deployed.
+1.  Install a mysql-client in each of the API-M servers in which Choreo API-M is deployed.
 
 1.  Enter the following command in a command prompt, where `USER_NAME` is the username that you will use to access the databases and `MYSQL_HOST_IP` is the IP of the host.
 
@@ -148,7 +148,7 @@ Follow the  instructions below to set up a MySQL database:
     ERROR ApplicationRegistry org.wso2.andes.kernel.AndesException: Connecting to database failed with jndi lookup : WSO2MBStoreDB. data source username : wso2carbon. SQL Error message : General error: java.lang.ArrayIndexOutOfBoundsException
     ```
 
-     1. Replace the MB store database with the default H2 MB store database from a fresh WSO2 API-M distribution.
+     1. Replace the MB store database with the default H2 MB store database from a fresh Choreo API-M distribution.
 
      2. Restart the server.
 
@@ -335,7 +335,7 @@ A datasource is used to establish a connection to a database. By default, `WSO
 After setting up the MySQL database to replace the default H2 database, either change the default configurations of the `WSO2_SHARED_DB` and `WSO2AM_DB` datasources, or configure a new datasource to point it to the new database as explained below.
 
 !!! note
-    **If you are configuring API-M in a distributed setup**, do the changes in all the WSO2 API-M components.
+    **If you are configuring API-M in a distributed setup**, do the changes in all the Choreo API-M components.
 
 Follow the  instructions below to change the type of the default datasources.
 

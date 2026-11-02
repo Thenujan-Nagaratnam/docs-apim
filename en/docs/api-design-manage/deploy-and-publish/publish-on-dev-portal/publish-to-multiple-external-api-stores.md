@@ -39,7 +39,7 @@ In this guide, let's use two separate instances of Choreo API Manager, and let's
 
      Let's consider the second instance as the external API Developer Portal. Let's publish from the first instance of Choreo API Manager to the Developer Portal of the second instance.
 
-4.  Sign in to the WSO2 API-M management console of the **first** instance (`https://<server-host>:9443/carbon`) as `admin`.
+4.  Sign in to the Choreo API-M management console of the **first** instance (`https://<server-host>:9443/carbon`) as `admin`.
 
     !!! tip
         In a **multi-tenant environment**, you must sign in using the tenant's credentials.
@@ -74,7 +74,7 @@ In this guide, let's use two separate instances of Choreo API Manager, and let's
 
     - `https://localhost:9444/devportal` is the API Developer Portal of the second Choreo API Manager instance.
     -   You publish to its super tenant's Developer Portal (admin/admin).
-    -   For this tutorial, change the `DisplayName` to `DeveloperPortal2` , so that it is clear that we are referring to the second WSO2 API-M instance, which we are using as the external Developer Portal.
+    -   For this tutorial, change the `DisplayName` to `DeveloperPortal2` , so that it is clear that we are referring to the second Choreo API-M instance, which we are using as the external Developer Portal.
     -   The port is 9444 as you incremented it by 1 in step 2.
     -   If the second Choreo API Manager instance has multiple tenants and you want to publish to a tenant's Developer Portal, the tenant's Developer Portal URL and credentials must be given here.
 

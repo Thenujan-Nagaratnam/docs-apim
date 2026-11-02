@@ -30,9 +30,9 @@ Not only are you allowed, but also encouraged. You can start by subscribing to t
 
 The default communication protocol is [Thrift](http://thrift.apache.org/static/files/thrift-20070401.pdf).
 
-### Does WSO2 API-M support HTTP pipelining?
+### Does Choreo API-M support HTTP pipelining?
 
-No, currently WSO2 API-M does not support [HTTP pipelining](https://en.wikipedia.org/wiki/HTTP_pipelining).
+No, currently Choreo API-M does not support [HTTP pipelining](https://en.wikipedia.org/wiki/HTTP_pipelining).
 
 ------------------------------------------------------------------------
 
@@ -84,7 +84,7 @@ Yes, you can do this using the management console. The API Manager already has f
 
 ### How can I continue to use my email address as the username in a distributed API-M deployment?
 
-To enable using your email (e.g., `admin@wso2.com`) as your username when deploying WSO2 API-M and WSO2 Identity Server (WSO2 IS), while doing master configurations, do the following in the `<API-M_HOME>/repository/conf/deployment toml` file. 
+To enable using your email (e.g., `admin@wso2.com`) as your username when deploying Choreo API-M and WSO2 Identity Server (WSO2 IS), while doing master configurations, do the following in the `<API-M_HOME>/repository/conf/deployment toml` file. 
 
 ```
 [apim.throttling.jms]

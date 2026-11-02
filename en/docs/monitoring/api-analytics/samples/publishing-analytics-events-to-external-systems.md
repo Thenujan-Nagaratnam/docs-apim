@@ -140,7 +140,7 @@ This section will guide you through the steps required to visualize the publishe
 
 #### Step 3.1.4 - Collect Log Data
 
-1. Add the following configurations to feed WSO2 API-M logs in to Filebeat.
+1. Add the following configurations to feed Choreo API-M logs in to Filebeat.
 
     ??? info "API-M Gateway"
          

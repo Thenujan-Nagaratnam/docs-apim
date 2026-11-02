@@ -6,7 +6,7 @@ Therefore, you can use the respective services to either create REST APIs or Str
 
 ## Step 1 - Create and publish your service to the service catalog
 
-Create and publish your integration service or streaming integration service to the **Service Catalog** of the WSO2 API-M layer via the integration layer.
+Create and publish your integration service or streaming integration service to the **Service Catalog** of the Choreo API-M layer via the integration layer.
 
 More information:
 

@@ -81,7 +81,7 @@ Follow the  instructions below to set up the PostgreSQL database and users.
     ERROR ApplicationRegistry org.wso2.andes.kernel.AndesException: Connecting to database failed with jndi lookup : WSO2MBStoreDB. data source username : wso2carbon. SQL Error message : General error: java.lang.ArrayIndexOutOfBoundsException
     ```
 
-     1. Replace the MB store database with the default H2 MB store database from a fresh WSO2 API-M distribution.
+     1. Replace the MB store database with the default H2 MB store database from a fresh Choreo API-M distribution.
 
      2. Restart the server.
 
@@ -99,7 +99,7 @@ A datasource is used to establish the connection to a database. By default, `W
 After setting up the PostgreSQL database to replace the default H2 database, either change the default configurations of the `WSO2_SHARED_DB` and `WSO2AM_DB` datasources, or configure a new datasource to point it to the new database as explained below.
 
 !!! note
-    **If you are configuring API-M in a distributed setup**, do the changes in all the WSO2 API-M components.
+    **If you are configuring API-M in a distributed setup**, do the changes in all the Choreo API-M components.
 
 Follow the instructions below to change the type of the default datasource.
 

@@ -2,7 +2,7 @@
 
 Choreo API Manager supports multiple Key Managers at the same time. As a result, Choreo API Manager is prepacked with an inbuilt resident Key Manager, and with the use of connectors, it is capable of supporting any authorization server as a Key Manager.  
 
-Choreo API Manager can connect Asgardeo by WSO2 out-of-the-box using the [WSO2 API-M Asgardeo Connector](https://github.com/wso2-extensions/apim-km-asgardeo).  
+Choreo API Manager can connect Asgardeo by WSO2 out-of-the-box using the [Choreo API-M Asgardeo Connector](https://github.com/wso2-extensions/apim-km-asgardeo).  
 
 Follow the instructions given below to configure Asgardeo as a third-party Key Manager:
 

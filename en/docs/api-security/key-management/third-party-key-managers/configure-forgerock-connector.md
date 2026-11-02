@@ -2,7 +2,7 @@
 
 Choreo API Manager has the capability to support multiple Key Managers at the same time. So with the use of connectors, it is capable of supporting any authorization server as a Key Manager. Additionally, Choreo API Manager is prepacked with an inbuilt resident Key Manager.
 
-Choreo API Manager can connect to ForgeRock out-of-the-box using the [WSO2 API-M ForgeRock Connector](https://github.com/wso2-extensions/apim-km-forgerock).
+Choreo API Manager can connect to ForgeRock out-of-the-box using the [Choreo API-M ForgeRock Connector](https://github.com/wso2-extensions/apim-km-forgerock).
 
 Follow the instructions given below to configure ForgeRock as a third-party Key Manager:
 
@@ -172,7 +172,7 @@ Follow the instructions given below to configure Choreo API Manager to work with
 
 1. [Start Choreo API Manager]({{base_path}}/install-and-setup/install/installing-the-product/running-the-api-m/#starting-the-server).
 
-     `<API-M_HOME>` refers to the root folder of the extracted WSO2 API-M distribution.
+     `<API-M_HOME>` refers to the root folder of the extracted Choreo API-M distribution.
 
 2. Add a Key Manager.
 

@@ -189,7 +189,7 @@ By default, anonymous access to the Developer Portal is enabled. Therefore, user
 
 Follow the instructions below to disable anonymous access to the Developer Portal for a particular tenant:
 
-1. Sign in to the WSO2 API-M Admin Console as a tenant admin user.
+1. Sign in to the Choreo API-M Admin Console as a tenant admin user.
 
     `https://<API-M_host>:<API-M_port>/admin`
 

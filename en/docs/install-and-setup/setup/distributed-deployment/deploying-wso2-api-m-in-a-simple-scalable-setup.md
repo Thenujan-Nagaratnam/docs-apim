@@ -1,6 +1,6 @@
 # Pattern 2: Simple Scalable Setup
 
-WSO2 API-M can be deployed as an [all-in-one deployment]({{base_path}}/install-and-setup/setup/single-node/all-in-one-deployment-overview) or as a distributed deployment. In the distributed setup, the respective component distributions, namely Choreo API Manager All-in-One, and WSO2 Classic Gateway (Universal) are deployed as separate nodes.
+Choreo API-M can be deployed as an [all-in-one deployment]({{base_path}}/install-and-setup/setup/single-node/all-in-one-deployment-overview) or as a distributed deployment. In the distributed setup, the respective component distributions, namely Choreo API Manager All-in-One, and WSO2 Classic Gateway (Universal) are deployed as separate nodes.
 
 Given below are the API-M nodes you can have in a distributed deployment by default.
 
@@ -36,7 +36,7 @@ Given below are the API-M nodes you can have in a distributed deployment by defa
 
 <a href="{{base_path}}/assets/img/setup-and-install/simple-distributed.png"><img src="{{base_path}}/assets/img/setup-and-install/simple-distributed.png" width="100%"></a>
 
-### Step 1 - Install WSO2 API-M
+### Step 1 - Install Choreo API-M
 
 To install and set up the API-M servers:
 
@@ -50,7 +50,7 @@ For information, see [Installing and Configuring the Databases]({{base_path}}/in
 
 ### Step 3 - Configure your deployment with production hardening
 
-Ensure that you have taken into account the respective security hardening factors (e.g., changing and encrypting the default passwords, configuring JVM security, etc.) before deploying WSO2 API-M.
+Ensure that you have taken into account the respective security hardening factors (e.g., changing and encrypting the default passwords, configuring JVM security, etc.) before deploying Choreo API-M.
 
 For more information, see [Production Deployment Guidelines]({{base_path}}/install-and-setup/deploying-wso2-api-manager/production-deployment-guidelines/#common-guidelines-and-checklist).
 
@@ -59,7 +59,7 @@ For more information, see [Production Deployment Guidelines]({{base_path}}/insta
 
 ### Step 4 - Create and import SSL certificates
 
-Create an SSL certificate for each of the WSO2 API-M nodes and import them to the keystore and the truststore. This ensures that hostname mismatch issues in the certificates will not occur.
+Create an SSL certificate for each of the Choreo API-M nodes and import them to the keystore and the truststore. This ensures that hostname mismatch issues in the certificates will not occur.
 
 For more information, see [Creating SSL Certificates]({{base_path}}/install-and-setup/setup/security/configuring-keystores/keystore-basics/creating-new-keystores/).
 

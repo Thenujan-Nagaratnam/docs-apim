@@ -583,7 +583,7 @@ wso2:
 
 #### 2.2 Update Keystore Passwords
 
-If you are mounting custom keystores (see [section 3.1](#section-3-1)), update the passwords here to match. If left as defaults while using custom keystores, WSO2 API-M will fail to start due to password mismatch.
+If you are mounting custom keystores (see [section 3.1](#section-3-1)), update the passwords here to match. If left as defaults while using custom keystores, Choreo API-M will fail to start due to password mismatch.
 
 ```yaml
 wso2:

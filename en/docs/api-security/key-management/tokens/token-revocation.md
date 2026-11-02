@@ -64,9 +64,9 @@ The parameters required to invoke the following API are as follows:
 
 ## Revoking tokens with third party Key Managers
 
-There may be situations where immediate token revocation is needed in each Gateway node's token cache when a user logs out, credentials change, etc. Immediate token revocation is supported in WSO2 API-M when using the in-built resident Key Manager or WSO2 Identity Server as Key Manager.
+There may be situations where immediate token revocation is needed in each Gateway node's token cache when a user logs out, credentials change, etc. Immediate token revocation is supported in Choreo API-M when using the in-built resident Key Manager or WSO2 Identity Server as Key Manager.
 
-If you are using any other third party Key Manager with WSO2 API-M, follow the instructions below to configure immediate token revocation:
+If you are using any other third party Key Manager with Choreo API-M, follow the instructions below to configure immediate token revocation:
 
 !!! info
     For more information on configuring third party key managers, see [Third-Party Key Manager Integration]({{base_path}}/api-security/key-management/third-party-key-managers/overview/).

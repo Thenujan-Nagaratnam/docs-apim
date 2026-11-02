@@ -14,7 +14,7 @@ Note that most of the **runtime ports** change automatically based on the offset
 
 ## Changing the default API-M ports
 
-The default port offset in the WSO2 API-M runtime is `0`. Use one of the following two methods to apply an offset to the API-M runtime.
+The default port offset in the Choreo API-M runtime is `0`. Use one of the following two methods to apply an offset to the API-M runtime.
 
 #### Update the server configurations
 

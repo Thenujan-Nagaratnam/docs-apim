@@ -106,7 +106,7 @@ The following diagram shows the communication/network paths that occur when an A
             ```
 
     !!! info
-        The default value for `http.socket.timeout` differs between WSO2 products. In WSO2 API-M, the default value for `http.socket.timeout` is 180000ms.
+        The default value for `http.socket.timeout` differs between WSO2 products. In Choreo API-M, the default value for `http.socket.timeout` is 180000ms.
 
 
 ### General API-M-level recommendations

@@ -2,7 +2,7 @@
 
 API Security has become an important concern in recent times as organizations are more cautious about exposing raw, sensitive data via APIs. Therefore, it is important that APIs adhere to the OpenAPI Specification (OAS) to ensure API security.
 
-WSO2 API-M has partnered with [42Crunch](https://42crunch.com/), the only enterprise API security platform, to bring in the ability to conduct a security audit on the OpenAPI Specification definition and to obtain an audit report.
+Choreo API-M has partnered with [42Crunch](https://42crunch.com/), the only enterprise API security platform, to bring in the ability to conduct a security audit on the OpenAPI Specification definition and to obtain an audit report.
 
 ## Step 1 - Enable Audit API
 
@@ -45,9 +45,9 @@ Follow the instructions below to obtain the API token and collection ID from 42C
 
      [![copy collection id]({{base_path}}/assets/img/learn/collection-copy-id.png)]({{base_path}}/assets/img/learn/collection-copy-id.png)
 
-### Step 1.2 - Configure WSO2 API-M
+### Step 1.2 - Configure Choreo API-M
 
-You need to add the API Token and Collection ID properties inside the configuration files in WSO2 API-M in order to configure WSO2 API-M with the retrieved properties. Use one of the following methods to carry out this process.
+You need to add the API Token and Collection ID properties inside the configuration files in Choreo API-M in order to configure Choreo API-M with the retrieved properties. Use one of the following methods to carry out this process.
 
 #### Enable Audit API for all tenants
 

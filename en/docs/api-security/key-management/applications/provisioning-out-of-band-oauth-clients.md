@@ -2,12 +2,12 @@
 
 When application keys are generated, an OAuth2 client is created underneath. The consumer key and consumer secret that appears under a key type belong to the OAuth2 client. There can be situations where an OAuth2 client is created elsewhere but needs to be associated with an application in the Developer Portal. These types of OAuth2 clients are referred to as **Out-of-Band OAuth2 Clients**. 
 
-For instance, in an organization where WSO2 Identity Server (WSO2 IS) is used as the authoritative server, OAuth2 clients may only be created through the Identity Server. Similarly, when you use a third-party OAuth2 provider, you may also want to use the previously created OAuth2 clients with Choreo API Manager. In such a scenario, you need to provision the OAuth2 clients that you created outside the Developer Portal into Choreo API Manager (WSO2 API-M) by associating the OAuth2 client with an application in the Developer Portal. After the mapping is completed, the third-party OAuth2 client will work in a similar manner to an OAuth2 client that was created via the Developer Portal.
+For instance, in an organization where WSO2 Identity Server (WSO2 IS) is used as the authoritative server, OAuth2 clients may only be created through the Identity Server. Similarly, when you use a third-party OAuth2 provider, you may also want to use the previously created OAuth2 clients with Choreo API Manager. In such a scenario, you need to provision the OAuth2 clients that you created outside the Developer Portal into Choreo API Manager (Choreo API-M) by associating the OAuth2 client with an application in the Developer Portal. After the mapping is completed, the third-party OAuth2 client will work in a similar manner to an OAuth2 client that was created via the Developer Portal.
 
 
-Follow the instructions below to provision an OAuth2 client that was created outside the Developer Portal into the WSO2 API-M.
+Follow the instructions below to provision an OAuth2 client that was created outside the Developer Portal into the Choreo API-M.
 
-In this example, let's use WSO2 IS configured as a third-party Key Manager. An OAuth2 client will be created in its Management Console and will be provisioned into WSO2 API-M by associating it with an application in the Developer Portal.
+In this example, let's use WSO2 IS configured as a third-party Key Manager. An OAuth2 client will be created in its Management Console and will be provisioned into Choreo API-M by associating it with an application in the Developer Portal.
 
 ## Step 1 - Configure a third-party key manager
 
@@ -28,7 +28,7 @@ Under the **Advanced Configurations** section, enable **Out Of Band Provisioning
           enable_key_provisioning = true
           ```
 
-In this example, it will be assumed that WSO2 IS and WSO2 API-M are up and running in `https://<Server Host>:9444` and `https://<Server Host>:9443` respectively.
+In this example, it will be assumed that WSO2 IS and Choreo API-M are up and running in `https://<Server Host>:9444` and `https://<Server Host>:9443` respectively.
 
 ## Step 2 - Create an external OAuth2 client
 

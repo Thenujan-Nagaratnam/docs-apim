@@ -356,7 +356,7 @@ wso2:
 
 #### 2.3 Update Keystore Passwords
 
-If you are mounting custom keystores (see [section 3.1](#section-3-1)), update the passwords here to match. If left as defaults while using custom keystores, WSO2 API-M will fail to start due to password mismatch.
+If you are mounting custom keystores (see [section 3.1](#section-3-1)), update the passwords here to match. If left as defaults while using custom keystores, Choreo API-M will fail to start due to password mismatch.
 
 ```yaml
 wso2:
@@ -676,7 +676,7 @@ See [Deploy through multiple API Gateways](https://apim.docs.wso2.com/en/latest/
 
 #### 5.2 Configure User Store Properties
 
-By default, WSO2 API-M uses a JDBC-based user store. Configure this section if you need to connect to an external user store such as LDAP or Active Directory, or if you need to customise how users and groups are read and managed.
+By default, Choreo API-M uses a JDBC-based user store. Configure this section if you need to connect to an external user store such as LDAP or Active Directory, or if you need to customise how users and groups are read and managed.
 
 ```yaml
 userStore:

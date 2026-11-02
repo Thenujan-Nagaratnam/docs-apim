@@ -106,7 +106,7 @@ Let's use the Star Wars sample backend server as the backend for the GraphQL API
       <p>
       <ul>
       <li>
-      When you provide the HTTP URL as the backend endpoint, WSO2 API-M will internally derive the corresponding WebSocket URL <code>ws://localhost:8080/graphql</code>.</li><li>
+      When you provide the HTTP URL as the backend endpoint, Choreo API-M will internally derive the corresponding WebSocket URL <code>ws://localhost:8080/graphql</code>.</li><li>
       Thereafter, the API Gateway will use this WebSocket URL as the backend subscription endpoint of the GraphQL API.</li> 
       </ul></p>
       </div>

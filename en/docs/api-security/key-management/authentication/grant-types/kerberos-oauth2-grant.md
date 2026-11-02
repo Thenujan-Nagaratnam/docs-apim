@@ -6,7 +6,7 @@ Kerberos is a security protocol that has support built into various operating sy
 
 The following section describes the flow involved in exchanging a Kerberos ticket for an OAuth2 token.
 
-![Kerberos-OAuth2 Grant Flow when using WSO2 API-M]({{base_path}}/assets/img/learn/kerberos-grant-flow.png)
+![Kerberos-OAuth2 Grant Flow when using Choreo API-M]({{base_path}}/assets/img/learn/kerberos-grant-flow.png)
 
 1.  The Kerberos client requests the Kerberos Service Ticket from the Kerberos Key Distribution Center (KDC) to invoke the service.
 

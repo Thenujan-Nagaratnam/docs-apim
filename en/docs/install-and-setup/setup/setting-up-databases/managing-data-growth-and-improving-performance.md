@@ -1,6 +1,6 @@
 # Managing Data Growth and Improving Performance
 
-Choreo API Manager (WSO2 API-M) when in use, will store metadata and runtime data in its connected databases. For example, it stores APIs, applications, subscriptions, and tokens that are created by users. Metadata related to applications and APIs are not been written to the databases frequently. However, as runtime data depends on different attributes such as the number of users, number of connected applications, and usage patterns, having a considerable load on the system will result in runtime data accumulating slowly over time. This will result in high data growth of the tables and this in return will negatively impact the performance of the system. 
+Choreo API Manager (Choreo API-M) when in use, will store metadata and runtime data in its connected databases. For example, it stores APIs, applications, subscriptions, and tokens that are created by users. Metadata related to applications and APIs are not been written to the databases frequently. However, as runtime data depends on different attributes such as the number of users, number of connected applications, and usage patterns, having a considerable load on the system will result in runtime data accumulating slowly over time. This will result in high data growth of the tables and this in return will negatively impact the performance of the system. 
 
 Invalid access tokens, revoked access tokens, Registry transaction-related logs, authorization codes, and user sessions are some of the runtime data that gets stored in these databases. When you carefully analyze this data, you will see that you do not always need to keep this data, other than for audit purposes. Therefore, this data could be cleaned up periodically.
 
@@ -15,12 +15,12 @@ Regular cleanup is good for regular housekeeping which will slow down unused tok
     The deep cleaning removes unused tokens, sessions, and registry data, and prevent the tables from continuously growing, which can improve performance in the production servers. Choose the appropriate cleanup method based on the server's traffic level.
 
 ## Regular Cleaning
-This cleanup is done within the product. It cleans up unused token related data during the runtime. This is an event-based cleaning process that involves the cleaning of specific entries based on specific user actions. For example, when an access token is revoked, the token will be picked from the `IDN_OAUTH2_ACCESS_TOKEN` table and moved into the `IDN_OAUTH2_ACCESS_TOKEN_AUDIT` table to be audited. In addition to revoked tokens,  inactive and expired tokens also accumulate in this table. This table is not used by WSO2 API-M. These tokens are kept in the database for logging and audit purposes, but they can have a negative impact on the server's performance over time. Therefore, it is recommended to clean them.
+This cleanup is done within the product. It cleans up unused token related data during the runtime. This is an event-based cleaning process that involves the cleaning of specific entries based on specific user actions. For example, when an access token is revoked, the token will be picked from the `IDN_OAUTH2_ACCESS_TOKEN` table and moved into the `IDN_OAUTH2_ACCESS_TOKEN_AUDIT` table to be audited. In addition to revoked tokens,  inactive and expired tokens also accumulate in this table. This table is not used by Choreo API-M. These tokens are kept in the database for logging and audit purposes, but they can have a negative impact on the server's performance over time. Therefore, it is recommended to clean them.
 
 !!! note
     From Choreo API Manager 2.6.0 onwards it is configured by default to trigger token clean up during token generation, token refreshing, and token revocation. Therefore, when the state of the token (`TOKEN_STATE`) is changed during any of the latter mentioned processes for tokens that were in the `ACTIVE` state before, by default, such tokens will be removed from the `IDN_OAUTH2_ACCESS_TOKEN` table and stored in an audit table. Therefore, you don't need to manually clean up the unused tokens as guided below from API-M 2.6.0 onwards. However, you need to [configure Choreo API Manager to perform regular cleaning](#configuring-choreo-api-m-to-perform-regular-cleaning).
    
-### Configuring WSO2 API-M to perform regular cleaning
+### Configuring Choreo API-M to perform regular cleaning
 
 Choreo API Manager triggers token cleanup during the following instances.
 
@@ -132,9 +132,9 @@ Replace `WSO2AM_DB` with the name of your Choreo API Manager database in the abo
 
 ## Registry database cleanup
 
-Creating and updating APIs and adding tags and ratings cause different registry properties to be added to the Registry database (Registry DB) in WSO2 API-M. When `Registry Versioning` is enabled, older properties are persisted in the database leading to unnecessary record growth in the Registry tables in the database. This directly affects the performance of the product if the number of records increase beyond a certain amount. Due to this limitation, registry versioning is disabled by default in Choreo API Manager 3.0.0 onwards to prevent unnecessary database growth.
+Creating and updating APIs and adding tags and ratings cause different registry properties to be added to the Registry database (Registry DB) in Choreo API-M. When `Registry Versioning` is enabled, older properties are persisted in the database leading to unnecessary record growth in the Registry tables in the database. This directly affects the performance of the product if the number of records increase beyond a certain amount. Due to this limitation, registry versioning is disabled by default in Choreo API Manager 3.0.0 onwards to prevent unnecessary database growth.
 
-In WSO2 API-M versions preceding 3.0.0 (2.x.x and 1.x.x), `Registry Versioning` is enabled by default, therefore you need to cleanup the Registry DB if there are large tables with millions of records.
+In Choreo API-M versions preceding 3.0.0 (2.x.x and 1.x.x), `Registry Versioning` is enabled by default, therefore you need to cleanup the Registry DB if there are large tables with millions of records.
 
 You can cleanup the following tables in the Registry DB without affecting the functionality of the product.
 -   REG_LOG

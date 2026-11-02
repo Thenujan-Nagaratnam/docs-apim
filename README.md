@@ -6,9 +6,9 @@
 
 ---
 
-## Contributing to WSO2 API-M documentation
+## Contributing to Choreo API-M documentation
 
-As an open source project, WSO2 API-M welcomes contributions from the community. To start contributing, read these contribution guidelines for information on how you should go about contributing to our project.
+As an open source project, Choreo API-M welcomes contributions from the community. To start contributing, read these contribution guidelines for information on how you should go about contributing to our project.
 
 1. Accept the Contributor License Agreement (CLA)
 
@@ -16,7 +16,7 @@ As an open source project, WSO2 API-M welcomes contributions from the community.
 
     If the CLA gets changed for some (unlikely) reason, you will be presented with the new CLA text after sending your first PR after the change.
 
-2. Fork this repository, make your changes, and send in a pull request (PR). Make sure you are contributing to the correct branch (for example, if your change is relevant to WSO2 API-M 4.7.0 documentation, you should commit your changes to the 4.7.0 branch).
+2. Fork this repository, make your changes, and send in a pull request (PR). Make sure you are contributing to the correct branch (for example, if your change is relevant to Choreo API-M 4.7.0 documentation, you should commit your changes to the 4.7.0 branch).
 
 3. Send multiple pull requests to all the relevant branches.
 

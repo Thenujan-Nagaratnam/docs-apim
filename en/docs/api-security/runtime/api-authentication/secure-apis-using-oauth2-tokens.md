@@ -38,7 +38,7 @@ For more information, see [Customizing Authorization Header](#customizing-the-au
 
 ## Customizing the authorization header
 
-If the value of the authorization header needs to be changed due to organizational policies, legacy APIs, or for any other reason, it can be done at three levels in Choreo API Manager (WSO2 API-M) as described below.
+If the value of the authorization header needs to be changed due to organizational policies, legacy APIs, or for any other reason, it can be done at three levels in Choreo API Manager (Choreo API-M) as described below.
 
 -   [Customize across all Tenants](#customize-across-all-tenants)
 -   [Customize per Tenant](#customize-per-tenant)

@@ -41,7 +41,7 @@ The actions a **topic** allows you to do are "Subscribe" and/or "Publish".
 - **Subscribe** - A topic of this type allows traffic from the server (backend) to the client. 
 - **Publish** - A topic of this type allows traffic from the client to the server.
 
-The Streaming Integrator component in Choreo API Manager (WSO2 API-M) supports Streaming APIs via the following main protocols, which are compatible with HTTP.
+The Streaming Integrator component in Choreo API Manager (Choreo API-M) supports Streaming APIs via the following main protocols, which are compatible with HTTP.
 
 - **[WebSocket](../../../../design/create-api/create-streaming-api/create-a-websocket-streaming-api)**
 - **[WebSub (WebHook)](../../../../design/create-api/create-streaming-api/create-a-websub-streaming-api)**

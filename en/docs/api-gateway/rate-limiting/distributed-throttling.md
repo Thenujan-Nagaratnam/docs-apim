@@ -13,7 +13,7 @@ Follow the instructions below to configure a Redis cluster with API Manager:
 
 Refer to the [official Redis documentation](https://redis.io/docs/latest/operate/rc/rc-quickstart/) to set up and start the Redis server.
 
-#### Step 2 - Configure the Redis server with WSO2 API-M
+#### Step 2 - Configure the Redis server with Choreo API-M
 
 Follow the instructions below to configure the Redis server with Choreo API Manager.
 
@@ -55,7 +55,7 @@ Follow the instructions below to configure the Redis server with Choreo API Mana
     type = "loadbalance"
 
     ```
-#### Step 3 - Start the WSO2 API-M server
+#### Step 3 - Start the Choreo API-M server
 
 For more information, see [Running the API Manager Runtime]({{base_path}}/install-and-setup/install/installing-the-product/running-the-api-m/).
 

@@ -155,4 +155,4 @@ Follow the instructions below to view the service catalog entry in Choreo API Ma
 
 - [Learn more on the available Streaming APIs]({{base_path}}/manage-apis/design/create-api/create-streaming-api/streaming-api-overview). 
 
-- [Learn how you can use a **third-party Streaming Provider** together with the Streaming Integrator in WSO2 API-M to create a Streaming API](https://apim.docs.wso2.com/en/4.3.0/get-started/streaming-quick-start-guide/).
+- [Learn how you can use a **third-party Streaming Provider** together with the Streaming Integrator in Choreo API-M to create a Streaming API](https://apim.docs.wso2.com/en/4.3.0/get-started/streaming-quick-start-guide/).

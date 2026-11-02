@@ -57,7 +57,7 @@ Let's get started...
 
 ### Step 1: Create, Deploy and Publish an API
 
-Follow the instructions below to create, deploy and publish an API via the Publisher Portal of WSO2 API-M.
+Follow the instructions below to create, deploy and publish an API via the Publisher Portal of Choreo API-M.
 
 1. Navigate to the Publisher Portal.
    
@@ -112,7 +112,7 @@ Follow the instructions below to create, deploy and publish an API via the Publi
 
 ### Step 2: Subscribe to the API
 
-Follow the instructions below to subscribe to the API via the Developer Portal of WSO2 API-M.
+Follow the instructions below to subscribe to the API via the Developer Portal of Choreo API-M.
 
 1. Navigate to the Developer Portal.
 

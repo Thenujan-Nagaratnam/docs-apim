@@ -318,7 +318,7 @@ nav:
                 - Publish an API: api-design-manage/deploy-and-publish/publish-on-dev-portal/publish-an-api.md
                 - Add a Third-party API: api-design-manage/deploy-and-publish/publish-on-dev-portal/third-party-api-support.md
                 - Publish to Multiple External API Developer Portals: api-design-manage/deploy-and-publish/publish-on-dev-portal/publish-to-multiple-external-api-stores.md
-                - Import APIs From AWS API-Gateway to WSO2 API-M: api-design-manage/deploy-and-publish/publish-on-dev-portal/publish-aws-apis-in-the-dev-portal.md
+                - Import APIs From AWS API-Gateway to Choreo API-M: api-design-manage/deploy-and-publish/publish-on-dev-portal/publish-aws-apis-in-the-dev-portal.md
 
     - API Developer Portal:
         - Publish an API to Developer Portal: api-developer-portal/publish-an-api-to-dev-portal.md
@@ -772,7 +772,7 @@ nav:
             - Work with the Source Code: reference/working-with-the-source-code.md
             - Java Documentation: reference/java-documentation.md
         - Best Practices:
-            - WSO2 API-M Best Practices: reference/wso2-api-manager-best-practices.md
+            - Choreo API-M Best Practices: reference/wso2-api-manager-best-practices.md
             - Best Practices for Working with Endpoints: reference/best-practices-endpoints.md
         - Accessibility Compliance: reference/accessibility-compliance.md
         - Guides:

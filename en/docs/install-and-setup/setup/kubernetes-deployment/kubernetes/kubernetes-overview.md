@@ -1,13 +1,13 @@
 # Deploying Choreo API Manager on Kubernetes
 
-Choreo API Manager (WSO2 API-M) can be deployed on Kubernetes using Helm charts, making it easy to manage, scale, and maintain in cloud-native environments.
+Choreo API Manager (Choreo API-M) can be deployed on Kubernetes using Helm charts, making it easy to manage, scale, and maintain in cloud-native environments.
 
 !!! tip "Just want to try it out?"
     Follow the [Quick Start Guide](kubernetes-quick-start.md) to get Choreo API Manager running on Kubernetes in minutes with zero configuration.
 
 ## Deployment Patterns
 
-WSO2 API-M offers several deployment patterns to suit different use cases — from local evaluation to large-scale production environments.
+Choreo API-M offers several deployment patterns to suit different use cases — from local evaluation to large-scale production environments.
 
 ### All-in-One Deployments
 

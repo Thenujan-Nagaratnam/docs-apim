@@ -10,7 +10,7 @@ Note: Deleting the application is still permitted while it is in the UPDATE PEND
 
 First, enable the approval workflow executor for application update.
 
-1. Sign in to WSO2 API-M Management Console (https://<Server-Host>:9443/carbon). 
+1. Sign in to Choreo API-M Management Console (https://<Server-Host>:9443/carbon). 
 
 2.  Click Main → Registry → Browse.
 

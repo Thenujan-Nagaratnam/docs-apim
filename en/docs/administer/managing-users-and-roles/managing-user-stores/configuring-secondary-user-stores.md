@@ -12,7 +12,7 @@ There are two approaches to configure a secondary user store. It can be configur
 
 ## Configuring secondary user stores via the management console
 
-1. Sign in to the WSO2 API-M Management Console 
+1. Sign in to the Choreo API-M Management Console 
 
 2. Click **Main** --> **User Stores** --> **Add**.
 
@@ -86,7 +86,7 @@ There are two approaches to configure a secondary user store. It can be configur
 
 8. Check if the user store is successfully added.
 
-     If the new user store is successfully added, it will appear in the **User Stores** page. Click **Main** --> **User Stores** --> **List** in the WSO2 API-M management console to view the newly created user store.
+     If the new user store is successfully added, it will appear in the **User Stores** page. Click **Main** --> **User Stores** --> **List** in the Choreo API-M management console to view the newly created user store.
 
 9. After adding the user store to the server, edit the properties of the new secondary user store, and enable/disable it in a dynamic manner.
 

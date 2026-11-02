@@ -60,7 +60,7 @@ This guide provides step-by-step instructions for creating and deploying a custo
 
     This will create a custom AI service provider connector JAR.
 
-## Step 2 - Deploy the bundle in the WSO2 API-M Server
+## Step 2 - Deploy the bundle in the Choreo API-M Server
 
 1. Stop the API-M server if it is already running. 
 

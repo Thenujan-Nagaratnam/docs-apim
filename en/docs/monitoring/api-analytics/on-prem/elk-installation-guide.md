@@ -13,7 +13,7 @@ ELK based Choreo API Manager On-Premise Analytics deployment architecture has 4 
 3. Elasticsearch
 4. Kibana
 
-This section will cover the steps required to configure the WSO2 API-M and then publish it to an external ELK cluster. 
+This section will cover the steps required to configure the Choreo API-M and then publish it to an external ELK cluster. 
 
 !!! note
     The solution is developed on ELK 8.1.0 and will only be supported in Kibana versions 8.0.0 and higher.

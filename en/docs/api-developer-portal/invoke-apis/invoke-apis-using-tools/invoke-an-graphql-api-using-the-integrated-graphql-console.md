@@ -1,6 +1,6 @@
 # Test a GraphQL API Using the Integrated GraphQL Console
 
-Choreo API Manager (WSO2 API-M) has an Integrated GraphiQL UI for the GraphQL APIs.
+Choreo API Manager (Choreo API-M) has an Integrated GraphiQL UI for the GraphQL APIs.
 
 [GraphQL](https://github.com/graphql/graphiql) is the graphical, interactive, web-based GraphQL integrated development environment (IDE) for GraphQL query and it has a reference implementation from the GraphQL Foundation. 
 

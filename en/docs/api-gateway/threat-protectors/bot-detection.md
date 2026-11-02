@@ -1,6 +1,6 @@
 # Bot Detection
 
-There is a possibility that hackers may invoke services without any proper authentication by using tools such as port scanning. Therefore, Choreo API Manager (WSO2 API-M) provides a bot detection mechanism in place. There is an unadvertised service deployed in the Gateway that logs and sends events to API-M Analytics if it receives any traffic. Thereby, this helps Publishers to protect their data from bot attackers and improve the security of the data.
+There is a possibility that hackers may invoke services without any proper authentication by using tools such as port scanning. Therefore, Choreo API Manager (Choreo API-M) provides a bot detection mechanism in place. There is an unadvertised service deployed in the Gateway that logs and sends events to API-M Analytics if it receives any traffic. Thereby, this helps Publishers to protect their data from bot attackers and improve the security of the data.
 
 If hackers (e.g., bot attackers) try to invoke the unadvertised service, Choreo API Manager will log the API calls in the `<API-M_HOME>/repository/logs/wso2-BotDetectedData.log` file. The following is a sample log record.
 ```

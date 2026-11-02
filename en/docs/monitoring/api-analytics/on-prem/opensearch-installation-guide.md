@@ -12,7 +12,7 @@ OpenSearch based Choreo API Manager On-Premise Analytics deployment architecture
 2. OpenSearch
 3. OpenSearch Dashboards
 
-This section will cover the steps required to configure the WSO2 API-M and then publish it to an external OpenSearch cluster. 
+This section will cover the steps required to configure the Choreo API-M and then publish it to an external OpenSearch cluster. 
 
 ### Step 1 - Configuring API Manager
 

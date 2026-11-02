@@ -1,6 +1,6 @@
 # Production Deployment Checklist
 
-Given below is a checklist that will guide you to set up your production environment for WSO2 API-M.
+Given below is a checklist that will guide you to set up your production environment for Choreo API-M.
 
 <table>
    <thead>
@@ -77,7 +77,7 @@ Given below is a checklist that will guide you to set up your production environ
                <p>Most of the performance tuning recommendations are common to all WSO2 products. However, each WSO2 product may have additional guidelines for optimizing the performance of product-specific features.</p>
                <ul>
                   <li>
-                     Performance Tuning - WSO2 API-M runtime
+                     Performance Tuning - Choreo API-M runtime
                   </li>
                   <li>
                      Performance tuning - WSO2 Micro Integrator

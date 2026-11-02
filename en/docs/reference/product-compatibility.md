@@ -1,6 +1,6 @@
 # Product Compatibility
 
-Given below are the compatibility details of the Choreo API Manager (WSO2 API-M) 4.7.0 runtimes.
+Given below are the compatibility details of the Choreo API Manager (Choreo API-M) 4.7.0 runtimes.
 
 !!! Note
     Even though the tested operating systems are listed in compatibility sections for each product, ideally WSO2 products relies on the tested versions of the JDK.
@@ -20,7 +20,7 @@ As Choreo API Manager is a Java application, you can generally run it on most op
 
 #### Tested JDKs
 
-The **WSO2 API-M** runtime has been tested with the following JDKs:
+The **Choreo API-M** runtime has been tested with the following JDKs:
 
 |**JDKS**            |**Versions**|
 |--------------------|-----------|
@@ -28,7 +28,7 @@ The **WSO2 API-M** runtime has been tested with the following JDKs:
 
 #### Tested DBMSs
 
-The **WSO2 API-M** runtime is tested with the following databases:
+The **Choreo API-M** runtime is tested with the following databases:
 
 |**DBMS**     | **Versions**            |
 |--------------|-------------------------|
@@ -51,7 +51,7 @@ The following is a list of other WSO2 products and components that have been tes
 <table>
 <thead>
 <tr class="header" >
-<th>WSO2 API-M</th>
+<th>Choreo API-M</th>
 <th>WSO2 IS-KM</th>
 </tr>
 </thead>

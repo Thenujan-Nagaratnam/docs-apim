@@ -4,7 +4,7 @@ Users who have the view/read only permissions can only view the API, API Product
 
 The read only user should have the following scopes - `apim:api_view` and `apim:publisher_settings`
 
-WSO2 API-M provides a pre-defined role named **internal/observer**, which is used to group all the read-only users.
+Choreo API-M provides a pre-defined role named **internal/observer**, which is used to group all the read-only users.
 
 ## Accessing the Publisher portal in read-only mode 
 

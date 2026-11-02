@@ -1,6 +1,6 @@
 # Basic Health Checks
 
-WSO2 API-M exposes health check APIs as explained below.
+Choreo API-M exposes health check APIs as explained below.
 
 ## API-M runtime health checks
 

@@ -182,7 +182,7 @@ Before you begin, make sure you do the following.
 
 ## Step 2 - Configure API Manager
 
-1. Sign in to the WSO2 API-M Management Console.
+1. Sign in to the Choreo API-M Management Console.
 
      `https://localhost:9443/carbon`.
 
@@ -441,7 +441,7 @@ Before you begin, make sure you do the following.
 
 4. Add an Identity Provider.
 
-     1. Sign in to the WSO2 API-M Management Console.
+     1. Sign in to the Choreo API-M Management Console.
      
          `https://localhost:9443/carbon`. 
      
@@ -541,7 +541,7 @@ Before you begin, make sure you do the following.
 
 5. Update the Service Providers.
 
-    1. Click **Service Providers** -> **List** in the WSO2 API-M Management Console.
+    1. Click **Service Providers** -> **List** in the Choreo API-M Management Console.
         
         There are two service providers available by default; `apim_publisher` and `apim_devportal`. 
         

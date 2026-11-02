@@ -123,4 +123,4 @@ In the preceding steps, you changed the product interface after copying the JAR 
 2.  Change the name of the ZIP file to `org.wso2.carbon.ui_<version-number>.jar` and `org.wso2.am.styles_<version-number>.jar` respectively.
 3.  Copy two new JAR files to the
     `<API-M_HOME>/repository/components/plugins/` directory in your product installation.
-4.  Start the WSO2 API-M server.
+4.  Start the Choreo API-M server.
