@@ -47,7 +47,7 @@ All nodes should show a `Ready` status before proceeding.
 
 ---
 
-## Step 1 — Add the WSO2 Helm Repository
+## Step 1 — Add the Choreo Helm Repository
 
 ```bash
 helm repo add wso2 https://helm.wso2.com && helm repo update

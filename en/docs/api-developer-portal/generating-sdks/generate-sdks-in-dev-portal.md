@@ -6,7 +6,7 @@ A Software Development Kit (SDK) is a set of software development tools that all
 
 Follow the instructions below to generate and download client-side SDKs via the Developer Portal:
 
-1.  Sign in to the WSO2 API Developer Portal.
+1.  Sign in to the Choreo API Developer Portal.
 
       (`https://<hostname>:<port>/devportal`)
 

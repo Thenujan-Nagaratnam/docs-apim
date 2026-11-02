@@ -6,7 +6,7 @@ This section describes some recommended performance tuning configurations to opt
     Performance tuning requires you to modify important system files, which affect all programs running on the server. Choreo Labs recommends that you familiarize yourself with these files using Unix/Linux documentation before editing them.
 
 !!! info
-    The values that WSO2 discusses here are general recommendations. They might not be the optimal values for the specific hardware configurations in your environment. Choreo Labs recommends that you carry out load tests on your environment to tune the API Manager accordingly.
+    The values that Choreo discusses here are general recommendations. They might not be the optimal values for the specific hardware configurations in your environment. Choreo Labs recommends that you carry out load tests on your environment to tune the API Manager accordingly.
 
 !!! note
     Over time, databases accumulate large volumes of data including invalid access tokens, revoked access tokens, registry transaction-related logs, authorization codes, and user sessions. Therefore, cleaning up outdated and unnecessary data helps maintain optimal database performance by reducing storage overhead, improving query execution times, and ensuring that the system can handle higher loads effectively. Choreo API Manager provides mechanisms to [manage data growth and improve performance](#configuring-choreo-api-m-to-perform-regular-cleaning).
@@ -16,7 +16,7 @@ This section describes some recommended performance tuning configurations to opt
 When it comes to performance, the OS that the server runs plays an important role.
 
 !!! info
-    If you are running MacOS Sierra and experiencing long startup times for WSO2 products, try mapping your Mac hostname to 127.0.0.1 and ::1 in the `/etc/hosts` file as described. For example, if your Macbook hostname is "john-mbpro. local", then add the mapping to the canonical 127.0.0.1 address in the `/etc/hosts` file, as shown in the example below.
+    If you are running MacOS Sierra and experiencing long startup times for Choreo products, try mapping your Mac hostname to 127.0.0.1 and ::1 in the `/etc/hosts` file as described. For example, if your Macbook hostname is "john-mbpro. local", then add the mapping to the canonical 127.0.0.1 address in the `/etc/hosts` file, as shown in the example below.
 
     ``` java
     127.0.0.1 localhost john-mbpro.local
@@ -106,7 +106,7 @@ The following diagram shows the communication/network paths that occur when an A
             ```
 
     !!! info
-        The default value for `http.socket.timeout` differs between WSO2 products. In Choreo API-M, the default value for `http.socket.timeout` is 180000ms.
+        The default value for `http.socket.timeout` differs between Choreo products. In Choreo API-M, the default value for `http.socket.timeout` is 180000ms.
 
 
 ### General API-M-level recommendations

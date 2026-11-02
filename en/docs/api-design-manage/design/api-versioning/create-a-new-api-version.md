@@ -12,7 +12,7 @@ A prototype can be used for testing, without a subscription, along with the publ
 
 Follow the instructions below to create a new version of an existing API:
 
-1.  Sign in to the WSO2 API Publisher.
+1.  Sign in to the Choreo API Publisher.
      
      `https://<hostname>:9443/publisher` 
      

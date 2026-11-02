@@ -9,12 +9,12 @@ Follow the instructions below to configure and deploy API-M by using an Active-A
 ## Step 1 - Create an SSL Certificate
 
 !!! info   
-    All WSO2 products are by default shipped with a keystore file and truststore file stored in the 
-    `<PRODUCT_HOME>/repository/resources/security/` directory. The default keystore that is shipped with a WSO2 product, 
+    All Choreo products are by default shipped with a keystore file and truststore file stored in the 
+    `<PRODUCT_HOME>/repository/resources/security/` directory. The default keystore that is shipped with a Choreo product, 
     `wso2carbon.jks` is configured with private key and self signed public key pair for all purposes, such as encrypting 
     sensitive information, communicating over SSL etc. 
     
-    In a **production setup**, it is advised to set up several different keystores with separate trust chains for different use cases. For more information, see [Recommendations for setting up keystores in WSO2 products]({{base_path}}/install-and-setup/setup/security/configuring-keystores/configuring-keystores-in-wso2-api-manager/#recommendations-for-setting-up-keystores).
+    In a **production setup**, it is advised to set up several different keystores with separate trust chains for different use cases. For more information, see [Recommendations for setting up keystores in Choreo products]({{base_path}}/install-and-setup/setup/security/configuring-keystores/configuring-keystores-in-wso2-api-manager/#recommendations-for-setting-up-keystores).
 
 To create an all purpose keystore or multiple keystores for authentication and protection of data, follow the steps in [Creating New Keystores]({{base_path}}/install-and-setup/setup/security/configuring-keystores/keystore-basics/creating-new-keystores/). 
 
@@ -146,7 +146,7 @@ In this case, let's use `gw.am.wso2.com` as the hostname.
     
     1. You need to update these configurations so that the Gateway can publish data to the Traffic Manager in its own node and the Traffic Manager in the other node, so that the same event is sent to both servers at the same time. 
 
-        The WSO2 Complex Event Processor (WSO2 CEP) component that lies within the Traffic Manager acts as the data receiver and processes the data to come up with Throttling decisions.
+        The Choreo Complex Event Processor (Choreo CEP) component that lies within the Traffic Manager acts as the data receiver and processes the data to come up with Throttling decisions.
 
         Node1
 

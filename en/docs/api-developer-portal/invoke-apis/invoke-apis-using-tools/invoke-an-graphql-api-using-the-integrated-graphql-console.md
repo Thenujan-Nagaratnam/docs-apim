@@ -17,7 +17,7 @@ Follow the instructions below to use the GraphQL Console, which is in the Choreo
 
 The examples here use the `StarWarsAPI` GraphQL API, which was created in [Create a GraphQL API]({{base_path}}/manage-apis/design/create-api/create-a-graphql-api/).
 
-1. Sign in to the WSO2 Developer Portal and click on an API (e.g., `StarWarsAPI`).
+1. Sign in to the Choreo Developer Portal and click on an API (e.g., `StarWarsAPI`).
 
      `https://<hostname>:9443/devportal`
 
@@ -123,7 +123,7 @@ Follow the instructios below to invoke a **GraphQL Subscription operation** usin
 
      [![Response of GraphQL Subscription]({{base_path}}/assets/img/consume/invoke-apis/graphql-console/graphql-sub-init-response.png)]({{base_path}}/assets/img/consume/invoke-apis/graphql-console/graphql-sub-init-response.png)
 
-     Now a successful WebSocket connection is established between the client and backend via WSO2 API Gateway.
+     Now a successful WebSocket connection is established between the client and backend via Choreo API Gateway.
 
     !!! info "Troubleshooting"
         If you **cannot invoke the API's WSS endpoint during handshake** (this causes the **SSLPeerUnverified exception**), it could be because the security certificate issued by the server is not trusted by your browser. 

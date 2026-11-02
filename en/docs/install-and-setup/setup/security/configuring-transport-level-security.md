@@ -80,7 +80,7 @@ To prevent these types of security attacks, it is encouraged to disable the weak
 
 ## Changing the server name in HTTP response headers
 
-By default, all WSO2 products pass "Choreo Carbon Server" as the server value in HTTP headers when sending HTTP responses. This means that information about the WSO2 product stack will be exposed through HTTP responses. It is recommended to change this by configuring the server name in the `deployment.toml` file.
+By default, all Choreo products pass "Choreo Carbon Server" as the server value in HTTP headers when sending HTTP responses. This means that information about the Choreo product stack will be exposed through HTTP responses. It is recommended to change this by configuring the server name in the `deployment.toml` file.
 
 1.  Open the `<PRODUCT_HOME>/repository/conf/deployment.toml` file.
 2.  Add a new server name using the `server` property (under the relevant Tomcat connector configuration):

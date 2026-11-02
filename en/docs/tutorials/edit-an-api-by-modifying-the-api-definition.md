@@ -40,8 +40,8 @@ This tutorial shows how to add interactive documentation to an API by editing th
             In the code below, note that you have a resource defined with the URL pattern `/order/{orderId}` under the `paths` object. This is followed by the HTTP methods GET and PUT. For each HTTP method, the following parameters are defined.
             
             -   **responses:** An object to hold responses that can be used across operations. See the Swagger specification for details.
-            -   **x-auth-type** : WSO2-specific object to define the authentication type of the method.
-            -   **x-throttling-tier** : WSO2-specific object to define the throttling tier of the method.
+            -   **x-auth-type** : Choreo-specific object to define the authentication type of the method.
+            -   **x-throttling-tier** : Choreo-specific object to define the throttling tier of the method.
     
         ``` java
         /order/{orderId}: 
@@ -195,4 +195,4 @@ This tutorial shows how to add interactive documentation to an API by editing th
 In this tutorial, you have seen how the integrated Swagger Editor can be used to design, describe, and document your API, so that the API consumers get a better understanding of the API's functionality.
 
 !!! note
-    Vendor extension-related entries (such as `x-auth-type` and `x-throttling-tier`) cannot be modified directly through the Swagger Editor, as these are tightly integrated with WSO2’s internal functionalities.
+    Vendor extension-related entries (such as `x-auth-type` and `x-throttling-tier`) cannot be modified directly through the Swagger Editor, as these are tightly integrated with Choreo’s internal functionalities.

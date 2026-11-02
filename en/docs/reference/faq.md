@@ -12,11 +12,11 @@ Choreo API Manager is a complete solution for creating, publishing and managing 
 
 ### Is there commercial support available for Choreo API Manager?
 
-It is completely supported from evaluation to production. For more details, see [WSO2 Support](https://wso2.com/subscription/).
+It is completely supported from evaluation to production. For more details, see [Choreo Support](https://wso2.com/subscription/).
 
 ### What are the default ports opened in the API Manager?
 
-For a list of all default ports available, see [Default Ports of WSO2 Products]({{base_path}}/install-and-setup/setup/reference/default-product-ports/#api-manager).
+For a list of all default ports available, see [Default Ports of Choreo Products]({{base_path}}/install-and-setup/setup/reference/default-product-ports/#api-manager).
 
 ### What are the technologies used underneath Choreo API Manager?
 
@@ -74,13 +74,13 @@ See [Deploying Choreo API Manager]({{base_path}}/install-and-setup/setup/deploym
 
 Docker, and Kubernetes are supported.
 
-### Is it recommended to run multiple WSO2 products on a single server?
+### Is it recommended to run multiple Choreo products on a single server?
 
-This is not recommended in a production environment involving multiple transactions. If you want to start several WSO2 products on a single server, you must change their default ports to avoid port conflicts. See [Changing the Default Ports with Offset]({{base_path}}/install-and-setup/setup/deployment-best-practices/changing-the-default-ports-with-offset).
+This is not recommended in a production environment involving multiple transactions. If you want to start several Choreo products on a single server, you must change their default ports to avoid port conflicts. See [Changing the Default Ports with Offset]({{base_path}}/install-and-setup/setup/deployment-best-practices/changing-the-default-ports-with-offset).
 
-### Can I install features of other WSO2 products to the API Manager?
+### Can I install features of other Choreo products to the API Manager?
 
-Yes, you can do this using the management console. The API Manager already has features of Choreo Identity Server, WSO2 Governance Registry, Choreo ESB etc. embedded in it. However, if you require more features of a certain product, it is recommended to use a separate instance of it rather than install its features to the API Manager.
+Yes, you can do this using the management console. The API Manager already has features of Choreo Identity Server, Choreo Governance Registry, Choreo ESB etc. embedded in it. However, if you require more features of a certain product, it is recommended to use a separate instance of it rather than install its features to the API Manager.
 
 ### How can I continue to use my email address as the username in a distributed API-M deployment?
 
@@ -134,7 +134,7 @@ HttpsProtocols = "TLSv1.2,TLSv1.3"
 
 ### How can I extend the default API Manager server by installing new features?
 
-See [Working with Features](https://docs.wso2.com/display/ADMIN44x/Working+with+Features) in the WSO2 Admin Guide.
+See [Working with Features](https://docs.wso2.com/display/ADMIN44x/Working+with+Features) in the Choreo Admin Guide.
 
 ### How can I preserve the CDATA element tag in API responses?
 
@@ -250,7 +250,7 @@ password = "<![CDATA[your-password]]>"
 
 ### How can I protect my product server from security attacks caused by weak ciphers?
 
-You can protect your server from attacks such as the Logjam attack (Man-in-the-Middle attack) by disabling weak ciphers. For more details, see [Disable weak ciphers]({{base_path}}/install-and-setup/setup/security/configuring-transport-level-security/#disabling-weak-ciphers) in the WSO2 Admin Guide.
+You can protect your server from attacks such as the Logjam attack (Man-in-the-Middle attack) by disabling weak ciphers. For more details, see [Disable weak ciphers]({{base_path}}/install-and-setup/setup/security/configuring-transport-level-security/#disabling-weak-ciphers) in the Choreo Admin Guide.
 
 ### How can I distinguish between expired and invalid tokens in an authentication failure scenario?
 
@@ -292,9 +292,9 @@ If you get the following error: `org.wso2.carbon.server.admin.module.handler.Aut
 
 **Reason for occurrence**
 
-The *`javax.net.ssl.SSLException: hostname in certificate didn't match: <ip address> != <localhost>         `* exception is a very common exception that occurs whenever the WSO2 product server is accessed using a different IP address (e.g., `https://10.100.0.77:9443/publisher`) except localhost (e.g., `https://localhost:9443/publisher`).
+The *`javax.net.ssl.SSLException: hostname in certificate didn't match: <ip address> != <localhost>         `* exception is a very common exception that occurs whenever the Choreo product server is accessed using a different IP address (e.g., `https://10.100.0.77:9443/publisher`) except localhost (e.g., `https://localhost:9443/publisher`).
 
-The reason that the exception occurs is because the self-signed certificate that is shipped with WSO2 products is configured using the hostname as `localhost`, and as a result Apache Shindig does not allow any other HTTP requests that originate from other hostnames/IP addresses other than localhost.
+The reason that the exception occurs is because the self-signed certificate that is shipped with Choreo products is configured using the hostname as `localhost`, and as a result Apache Shindig does not allow any other HTTP requests that originate from other hostnames/IP addresses other than localhost.
 
 **Overcoming the issue**
 
@@ -354,7 +354,7 @@ You have to create and add a certificate for the IP/domain name in order to over
 
 **Step 2 - Configure the SSL KeyStore**
 
-Follow the instructions to configure the WSO2 product with the generated KeyStore:
+Follow the instructions to configure the Choreo product with the generated KeyStore:
 
 1.  Copy the generated self-signed keystore, `foo.jks`, which was created in [step 1](#FAQ-Step1-CreateaselfsignedJavaKeyStorefileandincludeyourdomainastheCN), into the `<API-M_HOME>/repository/resources/security` directory.
 2.  Export the public certificate from the keystore and import that certificate to the `client­-truststore.jks` file.

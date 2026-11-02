@@ -22,12 +22,12 @@ Databases</p>
 </li>
 <li><p>
 It is <b>not recommended to use Apache DS</b> in a production environment due to scalability issues. Instead, use an LDAP like OpenLDAP for user management.</p></li>
-<li><p>On a production deployment, it is recommended that WSO2 products are installed on the latest releases of RedHat Enterprise Linux or Ubuntu Server LTS.</p></li>
+<li><p>On a production deployment, it is recommended that Choreo products are installed on the latest releases of RedHat Enterprise Linux or Ubuntu Server LTS.</p></li>
 <li>
-<p>For environments that WSO2 products are tested with, see 
-<a href="{{base_path}}/install-and-setup/setup/reference/product-compatibility/#tested-choreo-products">Compatibility of WSO2 Products</a>.</p></li>
+<p>For environments that Choreo products are tested with, see 
+<a href="{{base_path}}/install-and-setup/setup/reference/product-compatibility/#tested-choreo-products">Compatibility of Choreo Products</a>.</p></li>
 <li><p>
-If you have difficulty in setting up any WSO2 product in a specific platform or database, please <a href="https://wso2.com/subscription/">contact us</a>.</p>
+If you have difficulty in setting up any Choreo product in a specific platform or database, please <a href="https://wso2.com/subscription/">contact us</a>.</p>
 </li>
 </ul>
 </td></tr></table></html>
@@ -52,7 +52,7 @@ Check the following system requirements for the API-M.
 <li>10 GB free disk space</li>
 <li>  ~ Recommended minimum - 2 Cores. For high concurrency and better performance - 4 Cores.
 
-Disk space is based on the expected storage requirements that are calculated by considering the file uploads and the backup policies. For example, if three WSO2 product instances are running in a single machine, it requires a 4 GHz CPU, 8 GB RAM (2 GB for the operating system and 6 GB (2 GB for each WSO2 product instance)) and 30 GB of free space.</li></ul>
+Disk space is based on the expected storage requirements that are calculated by considering the file uploads and the backup policies. For example, if three Choreo product instances are running in a single machine, it requires a 4 GHz CPU, 8 GB RAM (2 GB for the operating system and 6 GB (2 GB for each Choreo product instance)) and 30 GB of free space.</li></ul>
 </td>
 </tr>
 <tr>
@@ -68,7 +68,7 @@ Disk space is based on the expected storage requirements that are calculated by 
 <li>One CPU unit for the operating system and one for JVM.</li>
 </ul>
 <p>
-Three WSO2 product instances running would require VM of 4 compute units, 8 GB RAM, and 30 GB free space.
+Three Choreo product instances running would require VM of 4 compute units, 8 GB RAM, and 30 GB free space.
 </p>
 <p>~ 512 MB heap size. This is generally sufficient to process typical SOAP messages but the requirements vary with larger message sizes and  the number of messages processed concurrently.</p>
 </td>
@@ -77,9 +77,9 @@ Three WSO2 product instances running would require VM of 4 compute units, 8 GB R
 <td><p>EC2</p> </td>
 <td>
 
--   1 c5.large instance to run one WSO2 product instance.
+-   1 c5.large instance to run one Choreo product instance.
 
-Three WSO2 product instances can be run in 1 EC2 Extra-Large instance. Based on the I/O performance of the c5.large instance, it is recommended to run multiple instances in a larger instance (c5.xlarge).
+Three Choreo product instances can be run in 1 EC2 Extra-Large instance. Based on the I/O performance of the c5.large instance, it is recommended to run multiple instances in a larger instance (c5.xlarge).
 </td></tr>
 </table>
 </html>

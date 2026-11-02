@@ -5,7 +5,7 @@ Choreo API Manager (Choreo API-M) provides extension points for integrating user
 You can use these extension points to:
 
 - Add optional user-specific properties to the request payload sent by API-M to an AI service.
-- Replace the WSO2-managed AI backend with a user-owned implementation for one or more AI features.
+- Replace the Choreo-managed AI backend with a user-owned implementation for one or more AI features.
 - Use both approaches when a user-owned service also requires additional request properties.
 
 | Requirement | Extension to use |
@@ -182,7 +182,7 @@ API-M can invoke user-owned implementations of Marketplace Assistant, Design Ass
 
 The public contracts, reference implementations, and full deployment instructions are available in the [API-M AI services deployment guide](https://github.com/wso2/samples-apim/blob/master/apim-ai-deployments/README.md).
 
-The reference source demonstrates how the WSO2 services are implemented. It is provided as development guidance and is not a packaged service that users are expected to deploy unchanged.
+The reference source demonstrates how the Choreo services are implemented. It is provided as development guidance and is not a packaged service that users are expected to deploy unchanged.
 
 ### Available service contracts
 
@@ -246,7 +246,7 @@ This step is required only when Marketplace Assistant is enabled.
 
 API-M does not set the required `keyID` query parameter through the AI service configuration. Add a Gateway policy that reads the client identifier from the validated access token and appends it as `keyID` before forwarding the request.
 
-In WSO2 API Gateway, use the `api.ut.consumerKey` property. For another Gateway, use the `azp` claim from the validated token.
+In Choreo API Gateway, use the `api.ut.consumerKey` property. For another Gateway, use the `azp` claim from the validated token.
 
 Apply the policy to Marketplace Assistant chat, indexing, removal, count, and bulk indexing operations. The value must remain identical across all operations and must not change after APIs have been indexed.
 

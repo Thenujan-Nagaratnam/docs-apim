@@ -137,7 +137,7 @@ The GC Throughput was calculated for each test to check whether GC operations ar
 
 The following chart depicts the GC Throughput (%) based on the number of concurrent users for the PassThrough scenario (Echo API) for different payload sizes.
 
-[![Lineplot WSO2 Api Manager GC throughput 2G 50B 0ms]({{base_path}}/assets/img/setup-and-install/performance-test-results/gc_0ms.png)]({{base_path}}/assets/img/setup-and-install/performance-test-results/gc_0ms.png)
+[![Lineplot Choreo Api Manager GC throughput 2G 50B 0ms]({{base_path}}/assets/img/setup-and-install/performance-test-results/gc_0ms.png)]({{base_path}}/assets/img/setup-and-install/performance-test-results/gc_0ms.png)
 
 ## Comparison of results
 

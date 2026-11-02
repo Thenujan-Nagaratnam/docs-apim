@@ -1,6 +1,6 @@
 # Create and Publish an AWS Lambda API
 
-When using AWS Lambda, you can execute your code without having to manage or provision servers. For more information on AWS Lambda, see [What is AWS Lambda?](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html). Choreo API Manager has integrated the support for invoking AWS Lambda functions through WSO2 API Gateway to get the benefits of AWS Lambda. Follow the steps below to create and publish an AWS Lambda API.
+When using AWS Lambda, you can execute your code without having to manage or provision servers. For more information on AWS Lambda, see [What is AWS Lambda?](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html). Choreo API Manager has integrated the support for invoking AWS Lambda functions through Choreo API Gateway to get the benefits of AWS Lambda. Follow the steps below to create and publish an AWS Lambda API.
 
 ## Step 1 - Create a REST API
 

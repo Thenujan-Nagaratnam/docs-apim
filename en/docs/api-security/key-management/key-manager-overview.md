@@ -1,8 +1,8 @@
-# WSO2 Key Manager
+# Choreo Key Manager
 
 Production API deployments face authentication and authorization challenges: token management complexity, OAuth application lifecycle overhead, inconsistent security policies across providers, and the need for enterprise-grade access control systems.
 
-**WSO2 Key Manager** serves as the authentication and authorization service (STS) that the API Gateway and AI Gateway use to secure API runtimes within the Choreo API Manager platform.
+**Choreo Key Manager** serves as the authentication and authorization service (STS) that the API Gateway and AI Gateway use to secure API runtimes within the Choreo API Manager platform.
 
 As the central security authority for API access, it enables:
 

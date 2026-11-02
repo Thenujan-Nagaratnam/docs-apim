@@ -434,7 +434,7 @@ Once the above steps are completed, role mapping needs to be configured in Kiban
 
     <a href="{{base_path}}/assets/img/analytics/cloud/mapping-rules.png"><img src="{{base_path}}/assets/img/analytics/cloud/mapping-rules.png" width="50%" alt=""></a>
 
-5. Logout from the Kibana and re-login by selecting the **Log in with WSO2** option.
+5. Logout from the Kibana and re-login by selecting the **Log in with Choreo** option.
 
     <a href="{{base_path}}/assets/img/analytics/cloud/login-elastic.png"><img src="{{base_path}}/assets/img/analytics/cloud/login-elastic.png" width="50%" alt=""></a>
 

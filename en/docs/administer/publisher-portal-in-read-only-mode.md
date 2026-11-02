@@ -14,7 +14,7 @@ Let's create a read-only user and experience the Publisher portal in read-only m
 
 Follow the instructions below to create a Read only user:
 
-1. Sign in to the WSO2 Management Console (`https://<APIM_host>:<APIM_port>/carbon`) as the admin (default credentials are `admin`/`admin`).
+1. Sign in to the Choreo Management Console (`https://<APIM_host>:<APIM_port>/carbon`) as the admin (default credentials are `admin`/`admin`).
 
 2. Create a user (Chris) and assign the **observer** default role.
 

@@ -17,7 +17,7 @@ Follow the instructions below to create the custom event publisher.
 
 2. Add the required dependency.
      
-     The Maven-based Java project uses the [WSO2 Analytics Publisher](https://maven.wso2.org/nexus/content/repositories/releases/org/wso2/am/analytics/publisher/) library, which is available in the WSO2 Nexus repository. Therefore, you need to add this library as a dependency.
+     The Maven-based Java project uses the [Choreo Analytics Publisher](https://maven.wso2.org/nexus/content/repositories/releases/org/wso2/am/analytics/publisher/) library, which is available in the Choreo Nexus repository. Therefore, you need to add this library as a dependency.
 
      1. Navigate and open the `<PROJECT_DIR>/pom.xml` file.
      
@@ -81,11 +81,11 @@ You need to implement two interfaces from the above dependency, (i.e., `CounterM
 
 After the project is implemented and built, you need to deploy and configure the resulting library within Choreo API Manager. This section will guide you through the steps required to deploy and configure the above-created library in Choreo API Manager Gateway.
 
-Follow the instructions below to configure WSO2 API Gateway for the sample created above:
+Follow the instructions below to configure Choreo API Gateway for the sample created above:
 
 ??? info "API Manager Gateway"
     
-    Follow the instructions below to configure WSO2 API Gateway for the sample created above:
+    Follow the instructions below to configure Choreo API Gateway for the sample created above:
 
     1. Copy the JAR file to the `<API-M_HOME>/repository/components/lib` directory.
     2. Open the `<API-M_HOME>/repository/conf/deployment.toml` file in a text editor and modify the `apim.analytics` section as follows:

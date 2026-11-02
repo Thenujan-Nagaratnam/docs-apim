@@ -1,4 +1,4 @@
-# WSO2's Centralized API Management: The Single Control Plane for Multiple Gateways
+# Choreo's Centralized API Management: The Single Control Plane for Multiple Gateways
 
 ## Introduction
 Choreo API Manager’s architecture comprises the control plane (CP), gateway (GW), and traffic manager (TM). This post outlines how a single control plane can be used to manage multiple gateways.
@@ -21,11 +21,11 @@ Here are the three main API gateways in Choreo API Manager:
 
 - **Classic Gateway (Universal)**: This is the default, core API gateway that handles all incoming API traffic, processes requests according to policies defined in the control plane (like API security, throttling), and routes requests to backend services. The Classic Gateway is typically deployed as a standalone gateway in a single environment or as part of a larger distributed system in multiple regions or data centers.
 - **Kubernetes Gateway**: The cloud native gateway deployment option is designed for Kubernetes environments. It integrates with cloud native platforms, such as Kubernetes clusters, and leverages containers to manage API gateway deployments.
-- **Immutable Gateway**: The WSO2 Microgateway is a lightweight, low-latency API gateway designed specifically for microservices-based architectures. It is designed to be used in environments where APIs are deployed in containerized or serverless setups. It is typically deployed as part of a microservices architecture where each service has its own gateway, running in isolated environments or as sidecars to microservices.
+- **Immutable Gateway**: The Choreo Microgateway is a lightweight, low-latency API gateway designed specifically for microservices-based architectures. It is designed to be used in environments where APIs are deployed in containerized or serverless setups. It is typically deployed as part of a microservices architecture where each service has its own gateway, running in isolated environments or as sidecars to microservices.
 
-For details on selecting the appropriate self-managed WSO2 API Gateway, refer to the [Choosing the Right Self-Managed WSO2 API Gateway for Your Needs](https://wso2.com/library/blogs/choosing-the-right-self-managed-wso2-api-gateway-for-your-needs/). This tutorial will offer a comprehensive guide for each gateway, explaining how to utilize the API control plane (ACP) to manage APIs deployed within them.
+For details on selecting the appropriate self-managed Choreo API Gateway, refer to the [Choosing the Right Self-Managed Choreo API Gateway for Your Needs](https://wso2.com/library/blogs/choosing-the-right-self-managed-wso2-api-gateway-for-your-needs/). This tutorial will offer a comprehensive guide for each gateway, explaining how to utilize the API control plane (ACP) to manage APIs deployed within them.
 
-## WSO2’s Single Control Plane for Multiple Gateways
+## Choreo’s Single Control Plane for Multiple Gateways
 
 A platform engineer must be able to manage APIs from a single Choreo API Manager control plane. These APIs should be exposed through various gateway types (Classic, Kubernetes, and Immutable). This capability will enable support for diverse deployment targets, such as VMs, containers, and cloud native environments.
 

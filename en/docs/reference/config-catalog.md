@@ -100,9 +100,9 @@ disable_restart_from_ui = false</code></pre>
                                         
                                     </div>
                                     <div class="param-description">
-                                        <p>Port offset allows you to run multiple WSO2 products, multiple instances of a WSO2 product, or multiple WSO2 product clusters on the same server or virtual machine (VM). 
+                                        <p>Port offset allows you to run multiple Choreo products, multiple instances of a Choreo product, or multiple Choreo product clusters on the same server or virtual machine (VM). 
 
- Port offset defines the number by which all ports defined in the runtime such as the HTTP/S ports will be offset. For example, if the default HTTP port is 9443 and the port offset is 1, the effective HTTP port will be 9444. Therefore, for each additional WSO2 product instance, set the port offset to a unique value so that they can all run on the same server without any port conflicts.</p>
+ Port offset defines the number by which all ports defined in the runtime such as the HTTP/S ports will be offset. For example, if the default HTTP port is 9443 and the port offset is 1, the effective HTTP port will be 9444. Therefore, for each additional Choreo product instance, set the port offset to a unique value so that they can all run on the same server without any port conflicts.</p>
                                     </div>
                                 </div>
                             </div><div class="param">
@@ -4236,7 +4236,7 @@ organization = "carbon.super"
                                         
                                     </div>
                                     <div class="param-description">
-                                        <p>The gateway's registration token, in <code>&lt;token-id&gt;.&lt;plain-token&gt;</code> format. Choose any value for <code>&lt;token-id&gt;</code> (for example a UUID) and <code>&lt;plain-token&gt;</code> (for example a random string) - this token is defined here, not copied from the Admin Portal. Configure the same value as <code>GATEWAY_REGISTRATION_TOKEN</code> on the gateway. Reference it with WSO2's <code>$env{...}</code> syntax (as shown above) rather than a literal value in <code>deployment.toml</code>, especially when <code>deployment.toml</code> is checked into version control.</p>
+                                        <p>The gateway's registration token, in <code>&lt;token-id&gt;.&lt;plain-token&gt;</code> format. Choose any value for <code>&lt;token-id&gt;</code> (for example a UUID) and <code>&lt;plain-token&gt;</code> (for example a random string) - this token is defined here, not copied from the Admin Portal. Configure the same value as <code>GATEWAY_REGISTRATION_TOKEN</code> on the gateway. Reference it with Choreo's <code>$env{...}</code> syntax (as shown above) rather than a literal value in <code>deployment.toml</code>, especially when <code>deployment.toml</code> is checked into version control.</p>
                                     </div>
                                 </div>
                             </div><div class="param">
@@ -15955,7 +15955,7 @@ UserCoreCacheTimeOut = 5 </code></pre>
                                         
                                     </div>
                                     <div class="param-description">
-                                        <p>Controls the number of users listed in the user store of a WSO2 product. This is useful when you have a large number of users and don't want to list them all. Setting this property to 0 displays all users.</p>
+                                        <p>Controls the number of users listed in the user store of a Choreo product. This is useful when you have a large number of users and don't want to list them all. Setting this property to 0 displays all users.</p>
                                     </div>
                                 </div>
                             </div><div class="param">
@@ -15993,7 +15993,7 @@ UserCoreCacheTimeOut = 5 </code></pre>
                                         
                                     </div>
                                     <div class="param-description">
-                                        <p>The username used to connect to the database and perform various operations. This user does not have to be an administrator in the user store or have an administrator role in the WSO2 product that you are using, but this user MUST have permissions to read the user list and users' attributes and to perform search operations on the user store. The value you specify is used as the DN ( Distinguish Name ) attribute of the user. This property is mandatory.</p>
+                                        <p>The username used to connect to the database and perform various operations. This user does not have to be an administrator in the user store or have an administrator role in the Choreo product that you are using, but this user MUST have permissions to read the user list and users' attributes and to perform search operations on the user store. The value you specify is used as the DN ( Distinguish Name ) attribute of the user. This property is mandatory.</p>
                                     </div>
                                 </div>
                             </div><div class="param">

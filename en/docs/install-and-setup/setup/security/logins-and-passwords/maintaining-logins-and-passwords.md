@@ -150,7 +150,7 @@ Follow the instructions below to change the default admin password:
     <td>Specify the username in JMS Connection URL.</br>
     <div class="admonition note">
     <p class="admonition-title">note</p>
-    <p>The "@" character is a reserved character in the WSO2 messaging component. Therefore, when specifying the username in JMS Connection URL, under <code>apim.throttling.jms.username</code> section in the <code>&lt;API-M_HOME&gt;/repository/conf/deployment.toml</code> file, "@" characters should be replaced by "!" character. An example is shown below.</br>
+    <p>The "@" character is a reserved character in the Choreo messaging component. Therefore, when specifying the username in JMS Connection URL, under <code>apim.throttling.jms.username</code> section in the <code>&lt;API-M_HOME&gt;/repository/conf/deployment.toml</code> file, "@" characters should be replaced by "!" character. An example is shown below.</br>
     <code>
     [apim.throttling.jms]
     username="admin!wso2.com!carbon.super"

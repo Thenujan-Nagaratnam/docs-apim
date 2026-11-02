@@ -2,7 +2,7 @@
 
 To install and set up the API-M servers:
 
-1.  Download the WSO2 API Control Plane, WSO2 Classic Gateway (Universal) and WSO2 Traffic Manager component distributions from the [Choreo API Manager website](https://wso2.com/api-manager/).
+1.  Download the Choreo API Control Plane, Choreo Classic Gateway (Universal) and Choreo Traffic Manager component distributions from the [Choreo API Manager website](https://wso2.com/api-manager/).
 
 ### Step 2 - Install and configure the databases
 
@@ -39,7 +39,7 @@ Let's configure the API-M nodes in the deployment.
 
 ##### Prerequisite
 
-1. Make a copy of the WSO2 API Control Plane distribution to be used as the Key Manager node.
+1. Make a copy of the Choreo API Control Plane distribution to be used as the Key Manager node.
 
 2. Create an optimized distribution for the Key Manager profile.
 
@@ -381,7 +381,7 @@ Follow the instructions given below to configure the Gateway node so that it can
 
 7. Follow the steps given below to configure High Availability (HA) for the Classic Gateway:
 
-    1. Create a copy of the WSO2 Classic Gateway node that you just configured. This is the second node of the Gateway cluster.
+    1. Create a copy of the Choreo Classic Gateway node that you just configured. This is the second node of the Gateway cluster.
 
     2. Configure a load balancer fronting the two Gateway nodes in your deployment. For instructions, see [Configuring the Proxy Server and the Load Balancer](../../../../install-and-setup/setup/setting-up-proxy-server-and-the-load-balancer/configuring-the-proxy-server-and-the-load-balancer).
 

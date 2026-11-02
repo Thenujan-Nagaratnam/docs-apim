@@ -13,7 +13,7 @@ In this setup, API traffic is served by one all-in-one instance of Choreo API Ma
 
 | Pros                                                                                                               | Cons                                                                                             |
 |--------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
-|    Production support is required only for a single API Manager node (you receive 24\*7 WSO2 production support). 
+|    Production support is required only for a single API Manager node (you receive 24\*7 Choreo production support). 
     Deployment is up and running within minutes.                                                                      
     Can handle up to 43 million API calls a day (up to 500 API calls a second)                                      
     Minimum hardware/cloud infrastructure requirements (only one node).                                             
@@ -33,7 +33,7 @@ In this setup, API traffic is served by two single node (all-in-one) instances o
 | Pros                                                                                                    | Cons                                                                        |
 |---------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
 |    The system is highly available.                                                                     
-    Production support is required for 2 API Manager nodes (you receive 24\*7 WSO2 production support).  
+    Production support is required for 2 API Manager nodes (you receive 24\*7 Choreo production support).  
     Can handle up to 86 million API calls a day ( up to 1000 API calls a second)                         
     Deployment is up and running within minutes.                                                           |    Not network friendly. Deploying on a DMZ would require a Reverse Proxy. |
 

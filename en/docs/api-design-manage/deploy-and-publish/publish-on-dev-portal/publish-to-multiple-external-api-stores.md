@@ -28,7 +28,7 @@ In this guide, let's use two separate instances of Choreo API Manager, and let's
 
 2.  Go to the `<API-M_HOME>/repository/conf/deployment.toml` file of the **second** instance and change its port by an offset of 1.
 
-     The port offset is set to avoid the port conflicts that occur when you run more than one WSO2 product on the same host.
+     The port offset is set to avoid the port conflicts that occur when you run more than one Choreo product on the same host.
 
     ``` toml
     [server]
@@ -152,12 +152,12 @@ In this guide, let's use two separate instances of Choreo API Manager, and let's
     <td><p><code>                &lt;ExternalAPIStore id=&quot;&quot; type=&quot;&quot; className=&quot;&quot;&gt;               </code></p></td>
     <td><div class="content-wrapper">
     <p><code>                 id                </code> : The external Developer Portal identifier, which is a unique value.<br />
-    <code>                 type                </code> : The type of the Developer Portal. This can be a WSO2-specific API Developer Portal or an external one, which has a different implementation from the default API Developer Portal.<br />
+    <code>                 type                </code> : The type of the Developer Portal. This can be a Choreo-specific API Developer Portal or an external one, which has a different implementation from the default API Developer Portal.<br />
     <code>                 className                </code> : The implementation class inside the Choreo API Manager distribution.</p>
 
       <div class="admonition info">
       <p class="admonition-title">Info</p>
-      <p>The default <code>className</code> specified is <code>                 org.wso2.carbon.apimgt.impl.publishers.WSO2APIPublisher</code>, which is used when WSO2 specific API Developer Portal is used. However, if you are using an external API Developer Portal, you need to customize the class by extending the <code>     org.wso2.carbon.apimgt.api.model.APIPublisher</code> interface and you should use the fully qualified class name of the new implementation as the <code>className</code> parameter.</p>
+      <p>The default <code>className</code> specified is <code>                 org.wso2.carbon.apimgt.impl.publishers.WSO2APIPublisher</code>, which is used when Choreo specific API Developer Portal is used. However, if you are using an external API Developer Portal, you need to customize the class by extending the <code>     org.wso2.carbon.apimgt.api.model.APIPublisher</code> interface and you should use the fully qualified class name of the new implementation as the <code>className</code> parameter.</p>
       </div>
         
     </div></td>

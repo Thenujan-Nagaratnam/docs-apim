@@ -1,4 +1,4 @@
-# WSO2 API Management Governance
+# Choreo API Management Governance
 
 Governing how artifacts such as APIs and MCP Servers are managed throughout their lifecycle has become a critical priority for many modern organizations. It encompasses a set of processes, practices, roles, and responsibilities aimed at ensuring the effective and efficient management of these artifacts. Establishing a governance strategy is essential for maintaining consistency, security, and compliance in artifact development, management, and consumption.
 

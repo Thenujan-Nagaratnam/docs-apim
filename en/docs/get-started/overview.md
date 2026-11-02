@@ -118,7 +118,7 @@ Complete lifecycle management with compliance controls:
 - **Lifecycle States**: CREATED, PRE-RELEASED, PUBLISHED, BLOCKED, DEPRECATED, and RETIRED
 - **Custom Lifecycles**: Tailor lifecycle states to organizational needs
 - **Workflows**: Human approval processes for API state changes, subscriptions, and applications
-- **Governance Framework**: Rule-based validation with WSO2 API Management Guidelines, REST API Design Guidelines, and OWASP Top 10 compliance
+- **Governance Framework**: Rule-based validation with Choreo API Management Guidelines, REST API Design Guidelines, and OWASP Top 10 compliance
 - **CI/CD Support**: APIOps with apictl for environment promotion and automation
 - **API Discovery**: Automatic API discovery from federated gateways
 

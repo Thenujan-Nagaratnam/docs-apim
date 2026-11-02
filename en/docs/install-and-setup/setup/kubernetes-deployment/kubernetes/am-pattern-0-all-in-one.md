@@ -28,7 +28,7 @@ This section gets Choreo API Manager running on Kubernetes with default settings
     | Tool | Purpose | Install Guide |
     | ---- | ------- | ------------- |
     | `kubectl` | Kubernetes CLI for managing cluster resources | [Install](https://kubernetes.io/docs/tasks/tools/) |
-    | `helm` (v3) | Package manager for deploying WSO2 Helm charts | [Install](https://helm.sh/docs/intro/install/) |
+    | `helm` (v3) | Package manager for deploying Choreo Helm charts | [Install](https://helm.sh/docs/intro/install/) |
 
 2. Verify all tools are installed and check their versions:
 
@@ -51,9 +51,9 @@ This section gets Choreo API Manager running on Kubernetes with default settings
 
     All nodes should show a `Ready` status.
 
-### Step 3 — Add the WSO2 Helm Repository
+### Step 3 — Add the Choreo Helm Repository
 
-1. Add the WSO2 Helm repository and update it:
+1. Add the Choreo Helm repository and update it:
 
     ```bash
     helm repo add wso2 https://helm.wso2.com && helm repo update
@@ -158,7 +158,7 @@ Choreo API Manager 4.7.0 uses Envoy Gateway by default for routing and it is the
         The default deployment uses:
 
         - Embedded H2 database (not suitable for production)
-        - Default WSO2 keystores and truststores
+        - Default Choreo keystores and truststores
         - Hostname: `am.wso2.com`
 
 ### Step 6 — Configure Local DNS
@@ -289,7 +289,7 @@ The settings below are for production deployments or scenarios where you need to
 !!! note
     Once all changes are in place, deploy using [Deploy with Custom Values](#section-6).
 
-The Helm charts for Choreo API Manager are available in the [WSO2 Helm Chart Repository](https://github.com/wso2/helm-apim/tree/4.7.x). You can use the charts directly from the repository or clone it and use a local copy.
+The Helm charts for Choreo API Manager are available in the [Choreo Helm Chart Repository](https://github.com/wso2/helm-apim/tree/4.7.x). You can use the charts directly from the repository or clone it and use a local copy.
 
 !!! note "Resource Naming Convention"
     Kubernetes resources created by the Helm charts follow this naming pattern:
@@ -301,7 +301,7 @@ The Helm charts for Choreo API Manager are available in the [WSO2 Helm Chart Rep
 
 #### 1.1 Configure Docker Image and Registry { #section-1-1 }
 
-By default, the Helm chart pulls the official WSO2 Docker image. Configure this section if you need to use a custom image — for example, if you have built an image with additional JARs, configurations, or security patches — or if your image is hosted in a private registry that requires authentication.
+By default, the Helm chart pulls the official Choreo Docker image. Configure this section if you need to use a custom image — for example, if you have built an image with additional JARs, configurations, or security patches — or if your image is hosted in a private registry that requires authentication.
 
 ```yaml
 wso2:
@@ -325,7 +325,7 @@ wso2:
 The quick start uses an embedded H2 database which is not persistent and will lose data when the pod restarts. For any environment beyond local testing, configure an external database (MySQL, PostgreSQL, Oracle, or MSSQL) to ensure data persistence and reliability.
 
 !!! warning "JDBC Driver Required"
-    The default WSO2 Docker image does not include third-party JDBC drivers. Before configuring an external database, you must rebuild the Docker image with the appropriate JDBC driver for your database (e.g. `mysql-connector-java.jar` for MySQL, `postgresql.jar` for PostgreSQL). See [section 1.1](#section-1-1) for how to configure a custom image.
+    The default Choreo Docker image does not include third-party JDBC drivers. Before configuring an external database, you must rebuild the Docker image with the appropriate JDBC driver for your database (e.g. `mysql-connector-java.jar` for MySQL, `postgresql.jar` for PostgreSQL). See [section 1.1](#section-1-1) for how to configure a custom image.
 
 ```yaml
 wso2:
@@ -388,7 +388,7 @@ All available configuration options for each Helm chart are documented in their 
 
 #### 3.1 Mount Keystore and Truststore { #section-3-1 }
 
-The default WSO2 keystores use a self-signed certificate which is fine for evaluation but not for production. Use this section to mount your own organisation-issued or CA-signed certificates so that clients can establish trusted SSL connections to your API Manager deployment. The secret must include the primary keystore, internal keystore, and truststore. You can also include keystores for HTTPS transport.
+The default Choreo keystores use a self-signed certificate which is fine for evaluation but not for production. Use this section to mount your own organisation-issued or CA-signed certificates so that clients can establish trusted SSL connections to your API Manager deployment. The secret must include the primary keystore, internal keystore, and truststore. You can also include keystores for HTTPS transport.
 
 ```bash
 kubectl create secret generic apim-keystore-secret \
@@ -515,7 +515,7 @@ You can also use `apictl` to encrypt secrets. For further guidance, refer to [En
 
 #### 3.4 Configure SSL
 
-Choreo API Manager exposes multiple services (Publisher, DevPortal, Gateway) over HTTPS. Proper SSL configuration ensures that traffic between clients and the cluster is encrypted and that certificates are trusted. For WSO2 recommended best practices, refer to the [WSO2 container guide](https://github.com/wso2/container-guide/blob/master/route/Routing.md#configuring-ssl).
+Choreo API Manager exposes multiple services (Publisher, DevPortal, Gateway) over HTTPS. Proper SSL configuration ensures that traffic between clients and the cluster is encrypted and that certificates are trusted. For Choreo recommended best practices, refer to the [Choreo container guide](https://github.com/wso2/container-guide/blob/master/route/Routing.md#configuring-ssl).
 
 #### 3.5 Configure JWKS URL
 

@@ -4,7 +4,7 @@
 
 The new configuration model, which is based on the TOML format, was introduced in Choreo API Manager 3.0.0 and is available from there onwards. In older versions of Choreo API Manager, you had to modify different configuration files based on the components corresponding to the specific feature they were configuring.
 
-However, with the new WSO2 configuration model, all configuration files have been merged to make the configuration process easier. Therefore, the `<API-M_HOME>/repository/conf/deployment.toml` file is the single source used to configure and tune the various features in Choreo API Manager.
+However, with the new Choreo configuration model, all configuration files have been merged to make the configuration process easier. Therefore, the `<API-M_HOME>/repository/conf/deployment.toml` file is the single source used to configure and tune the various features in Choreo API Manager.
 
 For more information on the configuration parameters that can be used in the `deployment.toml` file, see the [Configuration Catalog]({{base_path}}/reference/config-catalog).
 

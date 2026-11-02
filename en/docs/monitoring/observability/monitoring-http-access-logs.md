@@ -95,9 +95,9 @@ The attributes that are used by default are explained below. See the description
 
 | Property | Description |
 | -- | -- |
-| directory | The path to the directory that will store the access log file. By default, this location is set to `${carbon.home}/repository/logs` in all WSO2 products. |
+| directory | The path to the directory that will store the access log file. By default, this location is set to `${carbon.home}/repository/logs` in all Choreo products. |
 | prefix | The prefix added to the log file's name. |
-| suffix | The suffix added to the log file's name. By default, this is `.log` for all WSO2 products. |
+| suffix | The suffix added to the log file's name. By default, this is `.log` for all Choreo products. |
 | pattern | Defines the format for the access log using request/response information fields. You can use standard placeholders such as `%h` (remote host), along with Tomcat valve-supported values. Request headers can be logged using `%{xxx}i` and response headers using `%{xxx}o` (where xxx is the header name). Common predefined formats include: **Common** (Apache common log pattern): `%h %l %u %t "%r" %s %b` **Combined** (Apache combined log pattern): `%h %l %u %t "%r" %s %b "%{Referer}i" "%{User-Agent}i"` |
 | maxDays | Maximum days rotated logs are retained before deletion. By default, this value is set to `1`. |
 

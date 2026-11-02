@@ -1,6 +1,6 @@
 # Pattern 2: Simple Scalable Setup
 
-Choreo API-M can be deployed as an [all-in-one deployment]({{base_path}}/install-and-setup/setup/single-node/all-in-one-deployment-overview) or as a distributed deployment. In the distributed setup, the respective component distributions, namely Choreo API Manager All-in-One, and WSO2 Classic Gateway (Universal) are deployed as separate nodes.
+Choreo API-M can be deployed as an [all-in-one deployment]({{base_path}}/install-and-setup/setup/single-node/all-in-one-deployment-overview) or as a distributed deployment. In the distributed setup, the respective component distributions, namely Choreo API Manager All-in-One, and Choreo Classic Gateway (Universal) are deployed as separate nodes.
 
 Given below are the API-M nodes you can have in a distributed deployment by default.
 
@@ -26,7 +26,7 @@ Given below are the API-M nodes you can have in a distributed deployment by defa
     </tr>
     <tr>
         <td>
-            WSO2 Classic Gateway
+            Choreo Classic Gateway
         </td>
         <td>
             API-M nodes running the Gateway component.
@@ -40,7 +40,7 @@ Given below are the API-M nodes you can have in a distributed deployment by defa
 
 To install and set up the API-M servers:
 
-1.  Download the Choreo API Manager All-in-One and WSO2 Classic Gateway (Universal) component distributions from the [Choreo API Manager website](https://wso2.com/api-manager/).
+1.  Download the Choreo API Manager All-in-One and Choreo Classic Gateway (Universal) component distributions from the [Choreo API Manager website](https://wso2.com/api-manager/).
 
 ### Step 2 - Install and configure the databases
 
@@ -65,7 +65,7 @@ For more information, see [Creating SSL Certificates]({{base_path}}/install-and-
 
 ### Step 5 - Configure API-M Analytics
 
-API Manager Analytics is delivered via the API Manager Analytics cloud solution. You need to configure the WSO2 Classic Gateway distribution to publish analytics data to the cloud.
+API Manager Analytics is delivered via the API Manager Analytics cloud solution. You need to configure the Choreo Classic Gateway distribution to publish analytics data to the cloud.
 
 See the instructions on [configuring the Gateway]({{base_path}}/monitoring/api-analytics/moesif-analytics/moesif-integration-guide/) with the cloud-based analytics solution.
 
@@ -211,7 +211,7 @@ Follow the instructions given below to configure the Gateway node so that it can
 
 7. Follow the steps given below to configure High Availability (HA) for the Classic Gateway:
 
-    1. Create a copy of the WSO2 Classic Gateway node that you just configured. This is the second node of the Gateway cluster.
+    1. Create a copy of the Choreo Classic Gateway node that you just configured. This is the second node of the Gateway cluster.
 
     2. Configure a load balancer fronting the two Gateway nodes in your deployment. For instructions, see [Configuring the Proxy Server and the Load Balancer]({{base_path}}/install-and-setup/setup/setting-up-proxy-server-and-the-load-balancer/configuring-the-proxy-server-and-the-load-balancer).
 

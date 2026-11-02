@@ -560,7 +560,7 @@ Different environments of Choreo API-M can have different SSL certificates for s
 certificate of Choreo API-M is a self-signed certificate and in production environments, it is advised to use a
 different certificate than the default.   
 
-If the certificate is the default WSO2 certificate or a CA-signed certificate of a CA (Certificate Authority) trusted by
+If the certificate is the default Choreo certificate or a CA-signed certificate of a CA (Certificate Authority) trusted by
 the OS, these certificates will be imported by default to apictl. If the CA or the certificate is new or does
 not get imported by default, you can add the certificate to the ```certs``` directory found in 
 `APICTL_CONFIG_DIR/.wso2apictl`. 

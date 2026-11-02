@@ -146,7 +146,7 @@ For more information on Choreo API Manager, see the [overview]({{base_path}}/get
 
     **[Learn more]({{base_path}}/api-developer-portal/invoke-apis/invoke-apis-using-tools/invoke-an-api-using-a-soap-client)**
 
-## Compatible WSO2 product versions
+## Compatible Choreo product versions
 
 {!includes/compatibility-matrix.md!}
 

@@ -31,7 +31,7 @@ Follow the instructions below to use the MCP Playground to test a MCP Server:
 
 The examples here use the `Petstore` MCP Server, which was created in [Create a MCP Server from an OpenAPI definition]({{base_path}}/ai-gateway/mcp-gateway/create-from-openapi/).
 
-1. Sign in to the WSO2 Developer Portal (`https://<hostname>:9443/devportal`).
+1. Sign in to the Choreo Developer Portal (`https://<hostname>:9443/devportal`).
 
 2. Click **MCP Servers**, and click on the MCP Server that you need to invoke.
 

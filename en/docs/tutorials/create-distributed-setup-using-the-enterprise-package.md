@@ -75,7 +75,7 @@ If you want to change any deployment configurations, modify the `deployment.toml
 ## Troubleshooting
 
 - If you encounter any issues, check the logs in the `apim-distributed-dev-setup/logs` directory of each component for more information.
-- To terminate all WSO2 Java services:
+- To terminate all Choreo Java services:
     ```
     ps -ef | grep 'wso2' | grep -v grep | awk '{print $2}' | xargs -r kill -9
     ```

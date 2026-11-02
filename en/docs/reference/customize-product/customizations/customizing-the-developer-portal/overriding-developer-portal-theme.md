@@ -96,7 +96,7 @@ The following documents describe some of the most commonly used customizations, 
                  └── favicon.ico
       ```
 
-3.  Sign in to the WSO2 Admin Portal (`https://<server-host>:<server-port>/admin`) with your tenant username (format: `<username>@<domain>.com`) and password.
+3.  Sign in to the Choreo Admin Portal (`https://<server-host>:<server-port>/admin`) with your tenant username (format: `<username>@<domain>.com`) and password.
 
 4.  Click **Tenant Theme** under **Settings** category and click **Browse File to Upload** to upload your ZIP file.
     Alternatively, you can drag and drop your ZIP file to upload.
@@ -362,13 +362,13 @@ The following is the Devportal app theme object merging with the React Material 
           {
             "tag": "finance",
             "title": "Checkout our Finance APIs",
-            "description": "We offers online payment solutions and has more than 123 million customers worldwide. The WSO2 Finane API makes powerful functionality available to developers by exposing various features of our platform. Functionality includes but is not limited to invoice management, transaction processing and account management.",
+            "description": "We offers online payment solutions and has more than 123 million customers worldwide. The Choreo Finane API makes powerful functionality available to developers by exposing various features of our platform. Functionality includes but is not limited to invoice management, transaction processing and account management.",
             "maxCount": 5
           },
           {
             "tag": "weather",
             "title": "Checkout our Weather APIs",
-            "description": "We offers online payment solutions and has more than 123 million customers worldwide. The WSO2 Finane API makes powerful functionality available to developers by exposing various features of our platform. Functionality includes but is not limited to invoice management, transaction processing and account management.",
+            "description": "We offers online payment solutions and has more than 123 million customers worldwide. The Choreo Finane API makes powerful functionality available to developers by exposing various features of our platform. Functionality includes but is not limited to invoice management, transaction processing and account management.",
             "maxCount": 5
           }
         ]
@@ -520,7 +520,7 @@ The following is the Devportal app theme object merging with the React Material 
 
 1. Configure a custom URL for the tenant.
 
-2. Sign in to the WSO2 Admin Portal.
+2. Sign in to the Choreo Admin Portal.
 
 3. Navigate to Advanced Configurations (Settings -> Advanced).
 

@@ -34,7 +34,7 @@ The topics below explain the configurations.
     !!! info
         What is port offset?
         
-        The port offset feature allows you to run multiple WSO2 products, multiple instances of a WSO2 product, or multiple WSO2 product clusters on the same server or virtual machine (VM). The port offset defines the number by which all ports defined in the runtime, such as the HTTP/S ports, will be offset. For example, if the HTTPS port is defined as 9443 and the port offset is 1, the effective HTTPS port will be 9444.
+        The port offset feature allows you to run multiple Choreo products, multiple instances of a Choreo product, or multiple Choreo product clusters on the same server or virtual machine (VM). The port offset defines the number by which all ports defined in the runtime, such as the HTTP/S ports, will be offset. For example, if the HTTPS port is defined as 9443 and the port offset is 1, the effective HTTPS port will be 9444.
 
 
 2.  Sign in to the Choreo IS Management Console UI (e.g., `https://localhost:9444/carbon)`. 
@@ -58,7 +58,7 @@ The topics below explain the configurations.
              If not, only users in the current tenant domain (the one you are defining the service provider in) will be allowed to sign in to the Web application and you have to register new service providers for all Web applications (Developer Portal and API Publisher in this case) from each tenant space separately. 
              </br>For example, let's say you have three tenants as TA, TB, and TC and you register the service provider in TA only. If you tick the **SaaS Application** option, all users in TA, TB, TC tenant domains will be able to sign in. Otherwise, only users in TA will be able to sign in.
   
-        -   Because the servers in a multi-tenanted environment interact with all tenants, all nodes should share the same user store. Therefore, make sure you have a shared registry (JDBC mount, WSO2 Governance Registry, etc.) instance across all nodes.
+        -   Because the servers in a multi-tenanted environment interact with all tenants, all nodes should share the same user store. Therefore, make sure you have a shared registry (JDBC mount, Choreo Governance Registry, etc.) instance across all nodes.
 
      You are navigated to the detailed configuration page.
 
@@ -115,7 +115,7 @@ Similarly, add the Identity Server as an identity provider configurations in `ht
        ./api-manager.sh
    ```
  
-2.  Sign in to the WSO2 API Management Console UI (e.g. `https://localhost:9443/carbon)`.
+2.  Sign in to the Choreo API Management Console UI (e.g. `https://localhost:9443/carbon)`.
 
 3.  Select **Add** under the **Identity Providers** menu.
 
@@ -189,7 +189,7 @@ Similarly, add the Identity Server as an identity provider configurations in `ht
     The Single Sign-On (SSO) with OpenID Connect (OIDC) is enabled by default in the portals of Choreo API Manager, eliminating the need for additional configuration.</br>
     Configure SAML SSO with Choreo Identity Server (Choreo IS) only if you have specific requirements, such as integrating API Manager portals into an existing SAML SSO setup. This is applicable when you have other applications using SSO through Choreo IS and SAML, and you need to include the API Manager portals as part of the same SAML SSO group. 
 
-1.  Sign in to the WSO2 API Management Console UI (`https://localhost:9443/carbon)`.
+1.  Sign in to the Choreo API Management Console UI (`https://localhost:9443/carbon)`.
 
 2.  List the service providers, and click **Edit** on the relevant application for the Publisher, Developer Portal, or Admin Portal.
 

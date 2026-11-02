@@ -1,6 +1,6 @@
 # Importing APIs from AWS API Gateway to Choreo API Manager  
 
-You can publish an API that exists in the AWS API Gateway, on the Choreo API Manager (Choreo API-M) Developer Portal. These APIs will not be deployed into the WSO2 API Gateway and will not be managed by the WSO2 API Gateway.
+You can publish an API that exists in the AWS API Gateway, on the Choreo API Manager (Choreo API-M) Developer Portal. These APIs will not be deployed into the Choreo API Gateway and will not be managed by the Choreo API Gateway.
 
 ## Before you begin 
 

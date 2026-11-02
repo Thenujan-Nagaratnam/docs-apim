@@ -46,7 +46,7 @@ Group IDs are extracted using a `GroupingExtractor` class, which is an implement
 
 Share an application with multiple users who are in the same group or who are in multiple groups as follows:
 
-1.  Start Choreo API Manager, navigate to the WSO2 Developer Portal, and click **Sign-in**.
+1.  Start Choreo API Manager, navigate to the Choreo Developer Portal, and click **Sign-in**.
 
      `https://<hostname>:9443/devportal`
 

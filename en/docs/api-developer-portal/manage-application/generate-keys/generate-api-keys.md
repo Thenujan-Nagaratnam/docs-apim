@@ -11,7 +11,7 @@ When an Application Developer registers an Application in the Developer Portal, 
 
 Follow the instructions below to generate/renew application keys:
 
-1.  Sign in to WSO2 API Developer Portal (`https://<hostname>:9443/devportal`).
+1.  Sign in to Choreo API Developer Portal (`https://<hostname>:9443/devportal`).
             
 2.  Click **Applications** to navigate to the applications listing page and click on the respective application for which you want to generate keys.
 
@@ -68,7 +68,7 @@ The following are the associated options when enabling PKCE.
 
 Follow the instructions below to generate keys using Okta as the Key Manager:
 
-1. Sign in to WSO2 API Developer Portal (`https://<hostname>:9443/devportal`).
+1. Sign in to Choreo API Developer Portal (`https://<hostname>:9443/devportal`).
 
 2. Click **Production Keys** or **Sandbox Keys** based on the environment for which you need to generate keys.
       
@@ -93,7 +93,7 @@ Follow the instructions below to generate keys using Okta as the Key Manager:
 
 Follow the instructions below to generate keys using the Keycloak as the Key Manager:
 
-1. Sign in to WSO2 API Developer Portal (`https://<hostname>:9443/devportal`).
+1. Sign in to Choreo API Developer Portal (`https://<hostname>:9443/devportal`).
 
 2. Click **Production Keys** or **Sandbox Keys** based on the environment for which you need to generate keys.
       

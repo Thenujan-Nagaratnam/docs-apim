@@ -18,7 +18,7 @@ This pattern deploys a dedicated Classic Gateway alongside the All-in-One node, 
 
     1. **An external database** — H2 is not supported. Set up an external database before deploying.
     2. **A custom Docker image** — for the All-in-One node, with the JDBC driver for your database.
-    3. **Database schema initialised** — run the WSO2 schema scripts against both databases before the pods start.
+    3. **Database schema initialised** — run the Choreo schema scripts against both databases before the pods start.
 
     Detailed steps for each of the above are explained in the sections below.
 
@@ -45,8 +45,8 @@ The table below lists the minimum CPU and memory each node must provide, based o
     | Tool | Purpose | Install Guide |
     | ---- | ------- | ------------- |
     | `kubectl` | Kubernetes CLI for managing cluster resources | [Install](https://kubernetes.io/docs/tasks/tools/) |
-    | `helm` (v3) | Package manager for deploying WSO2 Helm charts | [Install](https://helm.sh/docs/intro/install/) |
-    | `docker` | Required to build and push custom WSO2 images | [Install](https://docs.docker.com/get-docker/) |
+    | `helm` (v3) | Package manager for deploying Choreo Helm charts | [Install](https://helm.sh/docs/intro/install/) |
+    | `docker` | Required to build and push custom Choreo images | [Install](https://docs.docker.com/get-docker/) |
 
 2. Verify all tools are installed and check their versions:
 
@@ -70,9 +70,9 @@ The table below lists the minimum CPU and memory each node must provide, based o
 
     All nodes should show a `Ready` status.
 
-### Step 3 — Add the WSO2 Helm Repository
+### Step 3 — Add the Choreo Helm Repository
 
-1. Add the WSO2 Helm repository and update it:
+1. Add the Choreo Helm repository and update it:
 
     ```bash
     helm repo add wso2 https://helm.wso2.com && helm repo update
@@ -149,7 +149,7 @@ Pattern 2 requires a custom Docker image for the All-in-One node with the JDBC d
 
 !!! note "Choosing a base image"
     - **DockerHub** (`wso2/wso2am:4.7.0`) — packages the GA release. Suitable for evaluation and development.
-    - **WSO2 Private Registry** (`registry.wso2.com/wso2-apim/am:4.7.0.0`) — includes WSO2 Updates and is recommended for production. Requires an active [WSO2 Subscription](https://wso2.com/subscription).
+    - **Choreo Private Registry** (`registry.wso2.com/wso2-apim/am:4.7.0.0`) — includes Choreo Updates and is recommended for production. Requires an active [Choreo Subscription](https://wso2.com/subscription).
 
 1. Create a directory for the custom image:
 
@@ -237,7 +237,7 @@ The Helm chart mounts a Kubernetes secret named `apim-keystore-secret` as a volu
     ```
 
 !!! note
-    The commands above use the default WSO2 keystores which are suitable for evaluation only. For production-level keystore setup, refer to [Configuring Keystores in Choreo API Manager]({{base_path}}/install-and-setup/setup/security/configuring-keystores/configuring-keystores-in-wso2-api-manager/).
+    The commands above use the default Choreo keystores which are suitable for evaluation only. For production-level keystore setup, refer to [Configuring Keystores in Choreo API Manager]({{base_path}}/install-and-setup/setup/security/configuring-keystores/configuring-keystores-in-wso2-api-manager/).
 
 ### Step 8 — Deploy the All-in-One { #step-8 }
 
@@ -454,7 +454,7 @@ All configurations in this section are made by editing your `values-aio.yaml` or
 !!! note
     Once all changes are in place, deploy using [Deploy with Custom Values](#section-6).
 
-The Helm charts for Choreo API Manager are available in the [WSO2 Helm Chart Repository](https://github.com/wso2/helm-apim/tree/4.7.x).
+The Helm charts for Choreo API Manager are available in the [Choreo Helm Chart Repository](https://github.com/wso2/helm-apim/tree/4.7.x).
 
 !!! note "Resource Naming Convention"
     Kubernetes resources created by the Helm charts follow this naming pattern:
@@ -557,7 +557,7 @@ All available configuration options for each Helm chart are documented in their 
 
 #### 3.1 Mount Keystore and Truststore { #section-3-1 }
 
-In [Step 7](#step-7), you created `apim-keystore-secret` using the default WSO2 keystores extracted from the Docker image. Those are self-signed certificates suitable for evaluation only.
+In [Step 7](#step-7), you created `apim-keystore-secret` using the default Choreo keystores extracted from the Docker image. Those are self-signed certificates suitable for evaluation only.
 
 For production-level keystore setup, refer to [Configuring Keystores in Choreo API Manager]({{base_path}}/install-and-setup/setup/security/configuring-keystores/configuring-keystores-in-wso2-api-manager/). Then recreate the secret with your own certificates:
 
@@ -662,7 +662,7 @@ You can also use `apictl` to encrypt secrets. For further guidance, refer to [En
 
 #### 3.3 Configure SSL
 
-For WSO2 recommended SSL best practices when exposing services outside the cluster, refer to the [WSO2 container guide](https://github.com/wso2/container-guide/blob/master/route/Routing.md#configuring-ssl).
+For Choreo recommended SSL best practices when exposing services outside the cluster, refer to the [Choreo container guide](https://github.com/wso2/container-guide/blob/master/route/Routing.md#configuring-ssl).
 
 #### 3.4 Configure JWKS URL
 

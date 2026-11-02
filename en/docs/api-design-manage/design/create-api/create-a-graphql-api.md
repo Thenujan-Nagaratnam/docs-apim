@@ -20,7 +20,7 @@ Follow the instructions below to design a GraphQL API.
 
 Now, you have successfully created and configured a GraphQL API. 
 
-Next, let's deploy your API in the [WSO2 API Gateway]({{base_path}}/api-design-manage/deploy-and-publish/deploy-on-gateway/deploy-api/deploy-an-api/) and [Publish your API]({{base_path}}/api-design-manage/deploy-and-publish/publish-on-dev-portal/publish-an-api/).
+Next, let's deploy your API in the [Choreo API Gateway]({{base_path}}/api-design-manage/deploy-and-publish/deploy-on-gateway/deploy-api/deploy-an-api/) and [Publish your API]({{base_path}}/api-design-manage/deploy-and-publish/publish-on-dev-portal/publish-an-api/).
 
 ### GraphQL operations
 

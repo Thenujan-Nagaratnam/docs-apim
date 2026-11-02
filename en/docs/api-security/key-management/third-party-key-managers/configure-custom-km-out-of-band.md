@@ -169,4 +169,4 @@ Use the token endpoint of your external authorization server to generate an acce
 
 ### Invoke the API
 
-Use the obtained access token to invoke the API through the WSO2 API Gateway.
+Use the obtained access token to invoke the API through the Choreo API Gateway.

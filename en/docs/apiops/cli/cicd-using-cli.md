@@ -68,7 +68,7 @@ For more information on deploying an API in the Choreo API-M, see the [Quick Sta
 
 For this example, let us use the [Swagger Petstore - OpenAPI 3.0](https://petstore3.swagger.io/). 
 
-  1.  Sign in to the WSO2 API Publisher.
+  1.  Sign in to the Choreo API Publisher.
 
       `https://<hostname>:9443/publisher` (e.g., `https://localhost:9443/publisher`)
   
@@ -386,7 +386,7 @@ You can use the following alternative approach to promote a single API via CI/CD
 
     The above command will detect the target environment and provision the API to it.
 
-3.  Sign in to the WSO2 API Publisher.
+3.  Sign in to the Choreo API Publisher.
 
     `https://<hostname>:9444/publisher` (e.g., `https://localhost:9444/publisher`)
 
@@ -642,4 +642,4 @@ Now, you know the building blocks of creating a CI/CD pipeline using apictl. By 
 an automated pipeline for API promotion between environments using either one of the latter mentioned approaches. 
 
 !!! More
-    Next let us use the above knowledge to create a [Jenkins CI/CD Pipeline with WSO2 API Management for a Dev First Approach]({{base_path}}/install-and-setup/setup/api-controller/building-jenkins-ci-cd-pipeline-for-dev-first-approach/).
+    Next let us use the above knowledge to create a [Jenkins CI/CD Pipeline with Choreo API Management for a Dev First Approach]({{base_path}}/install-and-setup/setup/api-controller/building-jenkins-ci-cd-pipeline-for-dev-first-approach/).

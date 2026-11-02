@@ -1,6 +1,6 @@
 # Configuring Secondary User Stores
 
-The default configuration of the Choreo API Manager has a single, embedded user store (primary user store). If required, you can configure WSO2 products to connect to several secondary user stores as well. After configuration, users from different stores can log in and perform operations depending on their roles/permissions. You can also configure customized user stores and connect them with the products as secondary stores.
+The default configuration of the Choreo API Manager has a single, embedded user store (primary user store). If required, you can configure Choreo products to connect to several secondary user stores as well. After configuration, users from different stores can log in and perform operations depending on their roles/permissions. You can also configure customized user stores and connect them with the products as secondary stores.
 
 There are two approaches to configure a secondary user store. It can be configured manually or configured using the management console.
 

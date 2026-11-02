@@ -5,7 +5,7 @@
 
 Message Tracing refers to the process of identifying each message flow of each of the transactions that go through the 
 Gateway. You can do message tracing on Choreo API Manager by installing the Message Tracer feature that has been 
-specifically developed for WSO2 products. You can use the Message Tracer to derive  logging, auditing, and debugging 
+specifically developed for Choreo products. You can use the Message Tracer to derive  logging, auditing, and debugging 
 related information with regard to message content and it’s direction. The Message Tracer is a part of carbon-analytics 
 and it is built into Choreo API Manager.
 

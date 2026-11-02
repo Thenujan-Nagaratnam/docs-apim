@@ -932,7 +932,7 @@ https://<host>:9443/api/am/stripe/portal-url?subscriptionId=<apim-subscription-u
 | Parameter | Description |
 |---|---|
 | `subscriptionId` | The UUID of the active APIM subscription |
-| `tenantDomain` | The WSO2 tenant domain (e.g. `carbon.super`) |
+| `tenantDomain` | The Choreo tenant domain (e.g. `carbon.super`) |
 
 The subscriber must be authenticated. If no valid session exists, the request is redirected to the APIM login page and back automatically.
 

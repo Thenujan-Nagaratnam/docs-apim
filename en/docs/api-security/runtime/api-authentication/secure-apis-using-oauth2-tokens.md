@@ -1,6 +1,6 @@
 # Securing APIs using OAuth2 Access Tokens
 
-APIs published on WSO2 API Gateway can be secured by OAuth 2.0, which is the de facto standard for access delegation in the REST API world. Any client application invoking an OAuth2 secured API needs to have a valid subscription to that particular API and present a valid OAuth2.0 Access Token when invoking it. For more information on how to subscribe to an application to an API and generate credentials for it, see [Subscribe to an API]({{base_path}}/api-developer-portal/manage-subscription/subscribe-to-an-api/).
+APIs published on Choreo API Gateway can be secured by OAuth 2.0, which is the de facto standard for access delegation in the REST API world. Any client application invoking an OAuth2 secured API needs to have a valid subscription to that particular API and present a valid OAuth2.0 Access Token when invoking it. For more information on how to subscribe to an application to an API and generate credentials for it, see [Subscribe to an API]({{base_path}}/api-developer-portal/manage-subscription/subscribe-to-an-api/).
 
 After you have got the required credentials, namely the consumer key and consumer secret for your application, you (application users) can obtain access tokens to invoke the APIs that are subscribed under the given application. Choreo API Manager offers a set of OAuth2 grant types for obtaining access tokens depending on the type of the access token owner, type of the application, and the trust relationship with the application.
 For more information, see [OAuth2 Grant Types]({{base_path}}/api-security/key-management/authentication/grant-types/overview/).
@@ -77,7 +77,7 @@ Follow the instructions below to change the value of the authorization header 
 
 2.  Restart the Choreo API Manager server to reload the changes.
 
-3.  If you have already published and deployed APIs, sign in to the WSO2 API Publisher (`https://<hostname>:9443/publisher`) and save and redeploy those APIs.
+3.  If you have already published and deployed APIs, sign in to the Choreo API Publisher (`https://<hostname>:9443/publisher`) and save and redeploy those APIs.
 
 ### Customize per tenant
 

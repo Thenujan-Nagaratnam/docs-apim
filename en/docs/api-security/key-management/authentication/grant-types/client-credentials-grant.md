@@ -13,9 +13,9 @@ The client can request an access token using only its client credentials with th
 
 ## Invoking the Token API to generate the tokens
 
-### Step 1 - Access the WSO2 Developer Portal
+### Step 1 - Access the Choreo Developer Portal
 
-Sign in to the WSO2 Developer Portal (`https://<hostname>:9443/devportal`).
+Sign in to the Choreo Developer Portal (`https://<hostname>:9443/devportal`).
 
 ### Step 2 - Enable the Client Credentials grant type
 

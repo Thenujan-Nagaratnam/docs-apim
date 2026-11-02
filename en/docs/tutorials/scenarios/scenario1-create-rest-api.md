@@ -10,7 +10,7 @@ Coltrain is one of the railway companies that is partnered up with GOGO Train to
 
 By exposing this API through Choreo API Manager, Coltrain expects to get the full benefits of an API Management solution such as API lifecycle management, security, rate limiting, etc. and decouple the maintenance overhead from the internal teams. 
 
-WSO2 API manager provides capability to import OAS definitions and create the API using that. 
+Choreo API manager provides capability to import OAS definitions and create the API using that. 
 
 <img src="{{base_path}}/assets/img/tutorials/scenario-tutorials/scenario1.png" title="Import OAS definition to API-M" width="630"/>
     

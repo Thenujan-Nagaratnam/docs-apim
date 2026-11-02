@@ -11,7 +11,7 @@ Let's download an OpenAPI as a Postman collection and try it out using Postman.
 
 Follow the instructions below to download an OpenAPI as a Postman collection:
 
-1.  Sign in to the WSO2 Developer Portal.
+1.  Sign in to the Choreo Developer Portal.
 
      `https://<hostname>:9443/devportal`
 

@@ -2,9 +2,9 @@
 
 Java Management Extensions (JMX) is a technology that lets you implement management interfaces for Java applications. A management interface, as defined by JMX, is composed of named objects called MBeans (Management Beans). MBeans are registered with a name (an ObjectName) in an MBeanServer. To manage a resource or many resources in your application, you can write an MBean defining its management interface and register that MBean in your MBeanServer. The content of the MBeanServer can then be exposed through various protocols, implemented by protocol connectors, or protocol adapters.
 
-## Configuring JMX in a WSO2 product
+## Configuring JMX in a Choreo product
 
-JMX is enabled in WSO2 products by default, which ensures that the JMX server starts automatically when you start a particular product.  Additionally, you can enable JMX separately for the various datasources that are used by the product. Once JMX is enabled, you can log in to the JConsole tool and monitor your product as explained in the [next section](#monitoring-a-choreo-product-with-jconsole).
+JMX is enabled in Choreo products by default, which ensures that the JMX server starts automatically when you start a particular product.  Additionally, you can enable JMX separately for the various datasources that are used by the product. Once JMX is enabled, you can log in to the JConsole tool and monitor your product as explained in the [next section](#monitoring-a-choreo-product-with-jconsole).
 
 ### Configuring JMX ports for the server
 
@@ -42,13 +42,13 @@ You can enable JMX for a datasource by adding the `jmx_enable` property with val
     jmx_enable = "true"
     ```
 
-## Monitoring a WSO2 product with JConsole
+## Monitoring a Choreo product with JConsole
 
 JConsole is a JMX-compliant monitoring tool, which comes with the Java Development Kit (JDK). You can find this tool inside your `<JDK_HOME>/bin` directory. 
 
-### Starting the WSO2 product with JMX
+### Starting the Choreo product with JMX
 
-First, start the WSO2 product:
+First, start the Choreo product:
 
 1.  Open a command prompt and navigate to the `<API-M_HOME>/bin` directory.
 2.  Execute the product startup script (`api-manager.sh` for Linux and `api-manager.bat` for Windows) to start the server.
@@ -69,7 +69,7 @@ Once the product server is started, you can start the JConsole tool as follows:
     
 3.  Enter the connection details in the above screen as follows:
     
-     1.  Enter the **JMX server URL** in the **Remote Process** field. This URL is published on the command prompt when you start the WSO2 server as explained [above](#starting-the-choreo-product-with-jmx).
+     1.  Enter the **JMX server URL** in the **Remote Process** field. This URL is published on the command prompt when you start the Choreo server as explained [above](#starting-the-choreo-product-with-jmx).
 
         !!! info
             If you are connecting with a remote IP address instead of localhost, you need to bind the JMX service to the externally accessible IP address by adding the following system property to the product startup script stored in the `<API-M_HOME>/bin` directory (`api-manager.sh` for Linux and `api-manager.bat` for Windows). For more information, read [Troubleshooting Connection Problems in JConsole](https://newbedev.com/debugging-jconsole-connection-failed).
@@ -204,17 +204,17 @@ If you have [JMX enabled for a datasource connected to the product](#enabling-jm
 
 ### Using the Product-specific MBeans
 
-The WSO2 product that you are using may have product-specific MBeans enabled for monitoring and managing specific functions. See the documentation for your product for detailed instructions on such product-specific MBeans.
+The Choreo product that you are using may have product-specific MBeans enabled for monitoring and managing specific functions. See the documentation for your product for detailed instructions on such product-specific MBeans.
 
-## Monitoring a WSO2 product with Jolokia
+## Monitoring a Choreo product with Jolokia
 
 [Jolokia](https://jolokia.org) is a JMX-HTTP bridge, which is an alternative to JSR-160 connectors. It is an agent-based approach that supports many platforms. In addition to basic JMX operations, it enhances JMX monitoring with unique features like bulk requests and fine-grained security policies.
 
-Follow the steps below to use Jolokia to monitor a WSO2 product.
+Follow the steps below to use Jolokia to monitor a Choreo product.
 
 1.  Download [Jolokia OSGi Agent](https://jolokia.org/download.html). (These instructions are tested with the Jolokia OSGI Agent version 1.7.2 by downloading the `jolokia-osgi-1.7.2.jar` file.)
 2.  Add it to the `<API-M_HOME>/repository/components/dropins/` directory.
-3.  Start the WSO2 product server.
+3.  Start the Choreo product server.
 
      Once the server starts, you can read MBeans using Jolokia APIs. The following are a few examples.
 
@@ -226,4 +226,4 @@ Follow the steps below to use Jolokia to monitor a WSO2 product.
          
      -   Reading Heap Memory: `http://localhost:9763/jolokia/read/java.lang:type=Memory/HeapMemoryUsage`
 
-     For more information on the JMX MBeans that are available in WSO2 products, see [Monitoring a WSO2 product with JConsole](#using-the-serviceadmin-mbean).
+     For more information on the JMX MBeans that are available in Choreo products, see [Monitoring a Choreo product with JConsole](#using-the-serviceadmin-mbean).

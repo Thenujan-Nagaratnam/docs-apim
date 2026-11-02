@@ -12,7 +12,7 @@ In Choreo API Manager, managing Global Level Policies within the gateway infrast
 
 Follow the instructions provided below to create a gateway policy:
 
-1. Sign in to the WSO2 API Publisher.
+1. Sign in to the Choreo API Publisher.
 
     `https://<hostname>:9443/publisher`
 

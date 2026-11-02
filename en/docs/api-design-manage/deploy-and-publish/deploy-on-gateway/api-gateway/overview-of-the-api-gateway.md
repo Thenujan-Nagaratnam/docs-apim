@@ -2,7 +2,7 @@
 
 [![API-M overview]({{base_path}}/assets/img/learn/apim-overview.png){: style="width:60%"}]({{base_path}}/assets/img/learn/apim-overview.png)
 
-**WSO2 Classic Gateway** provides a runtime and a backend component (an API proxy) for API calls. It secures, protects, manages, and scales API calls by intercepting API requests and applying policies, such as throttling and security, using handlers and managing API statistics.
+**Choreo Classic Gateway** provides a runtime and a backend component (an API proxy) for API calls. It secures, protects, manages, and scales API calls by intercepting API requests and applying policies, such as throttling and security, using handlers and managing API statistics.
 
 Upon validation of a policy, the Gateway passes Web service calls to the actual backend. If the service call is a token request, the Gateway passes it directly to the Key Manager.
 

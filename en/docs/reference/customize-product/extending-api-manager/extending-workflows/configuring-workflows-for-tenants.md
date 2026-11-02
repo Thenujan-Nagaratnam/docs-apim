@@ -15,7 +15,7 @@ In this guide, the API Manager and EI use the same user store by sharing the sam
 [![]({{base_path}}/assets/attachments/103334719/103334720.png)]({{base_path}}/assets/attachments/103334719/103334720.png)
 
 !!! warning
-    **If you are using WSO2 BPS3.2.0**, please copy the `<APIM_HOME>/repository/components/patches/patch0009` folder to the `<BPS_HOME>/repository/components/patches` folder and restart the BPS server for the patch to be applied. This patch has a fix for a bug that causes the workflow configurations to fail in multi-tenant environments.
+    **If you are using Choreo BPS3.2.0**, please copy the `<APIM_HOME>/repository/components/patches/patch0009` folder to the `<BPS_HOME>/repository/components/patches` folder and restart the BPS server for the patch to be applied. This patch has a fix for a bug that causes the workflow configurations to fail in multi-tenant environments.
 
     This patch is built into the BPS version 3.5.0 onwards.
 

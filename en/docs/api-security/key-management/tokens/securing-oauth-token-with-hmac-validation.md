@@ -3,8 +3,8 @@
 Implementing security measures in order to prevent the possible attacks is a need in using enterprise software. Keyed-Hash Message Authentication Code (HMAC) validation is such measure which involved a cryptographic hash function and used to verify both the data integrity and authentication of a Message as with any Message Authentication code. In this tutorial you will use the HMAC to validate the OAuth tokens created in Choreo API Manager and Choreo Identity Server.
 
 -   [Preventing miss-use of OAuth Tokens](#SecuringOAuthTokenwithHMACValidation-Preventingmiss-useofOAuthTokens)
--   [Choreo IS Extension - OAuth Token Generator Extension](#SecuringOAuthTokenwithHMACValidation-WSO2ISExtension-OAuthTokenGeneratorExtension)
--   [Choreo API Manager extension - HMAC and timestamp verification handler](#SecuringOAuthTokenwithHMACValidation-WSO2APIManagerextension-HMACandtimestampverificationhandler)
+-   [Choreo IS Extension - OAuth Token Generator Extension](#SecuringOAuthTokenwithHMACValidation-ChoreoISExtension-OAuthTokenGeneratorExtension)
+-   [Choreo API Manager extension - HMAC and timestamp verification handler](#SecuringOAuthTokenwithHMACValidation-ChoreoAPIManagerextension-HMACandtimestampverificationhandler)
 
 #### Preventing miss-use of OAuth Tokens
 
@@ -54,7 +54,7 @@ You can engage this handler by adding following entry before **\#foreach($handle
 ```
 
 !!! info
-Refer [Writing Custom Handlers](https://docs.wso2.com/display/AM210/Writing+Custom+Handlers) for understanding how to develop and engage WSO2 API handler extensions. Find the code for APIM handler in GitHub in [oauth-hmac-extension](https://github.com/lahirus/oauth-hmac-extension/blob/master/src/main/java/com/sample/lahiru/wso2/hmac/handler/HMACTokenValidatorHandler.java) .
+Refer [Writing Custom Handlers](https://docs.wso2.com/display/AM210/Writing+Custom+Handlers) for understanding how to develop and engage Choreo API handler extensions. Find the code for APIM handler in GitHub in [oauth-hmac-extension](https://github.com/lahirus/oauth-hmac-extension/blob/master/src/main/java/com/sample/lahiru/wso2/hmac/handler/HMACTokenValidatorHandler.java) .
 
 
 This custom handler verifies the HMAC of the token before it tries to authenticate using default authentication handler, which will be an expensive operation usually. It will also make sure the token is not expired. These verification will avoid any API calls to Choreo API Manager, in case of the token is expired or HMAC is invalid.

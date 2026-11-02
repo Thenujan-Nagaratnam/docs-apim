@@ -54,7 +54,7 @@ To set up the API Manager component, see the following topics.
 <table>
 <tr>
     <th>
-        <a href="{{base_path}}/administer/updating-wso2-api-manager">Applying WSO2 WUM Updates</a>
+        <a href="{{base_path}}/administer/updating-wso2-api-manager">Applying Choreo WUM Updates</a>
     </th>
     <td>
         Explains how to get the latest updates that are available for a particular release of the API Manager.
@@ -401,7 +401,7 @@ To upgrade to the current API Manager component from a previous version refer [U
             <a href="{{base_path}}/install-and-setup/setup/reference/product-compatibility">Product Compatibility</a>
         </th>
         <td>
-            Provides details relating to the compatibility of the API Manager component with different operating systems and JDKs, databases, key managers, web browsers, and other WSO2 products.
+            Provides details relating to the compatibility of the API Manager component with different operating systems and JDKs, databases, key managers, web browsers, and other Choreo products.
         </td>
     </tr>
     <tr>

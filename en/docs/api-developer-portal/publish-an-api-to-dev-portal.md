@@ -115,7 +115,7 @@ Before publishing, ensure the following requirements are met:
 
 ## Publishing Third-party APIs
 
-Choreo API Manager supports publishing APIs that are deployed on external gateways. These APIs are listed in the Developer Portal for discovery but are not proxied through WSO2 Gateway.
+Choreo API Manager supports publishing APIs that are deployed on external gateways. These APIs are listed in the Developer Portal for discovery but are not proxied through Choreo Gateway.
 
 For detailed instructions on adding and configuring third-party APIs, see [Add a Third-party API]({{base_path}}/api-design-manage/deploy-and-publish/publish-on-dev-portal/third-party-api-support/).
 

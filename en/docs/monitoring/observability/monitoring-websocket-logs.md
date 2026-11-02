@@ -194,7 +194,7 @@ with port and Remote address ("R") with port.</td>
 
 ## General Debug Logs
 
-Debugs logs are provided in WSO2 Websocket implementation as similar to other code implementations. Among
+Debugs logs are provided in Choreo Websocket implementation as similar to other code implementations. Among
 them, `WebSocketClientHandler` debug logs important as they are more specifically organized to debug issues in Websocket
 API invocations. The information logged in the `WebSocketClientHandler` debug logs includes, all headers of websocket connection call,
 local/remote address, backend url, frame messages, etc.

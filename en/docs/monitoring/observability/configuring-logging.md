@@ -230,4 +230,4 @@ Audit Logs are used for tracking the sequence of actions that affect a particula
 
 ## API Logs
 
-API Logs are used for tracking requests and responses going through the WSO2 API Gateway. API Logs are disabled by default and can be enabled per API using Devops REST API or APICTL. For instructions on how to configure and use API Logs in Choreo API Manager, see [Monitoring API Logs]({{base_path}}/monitoring/observability/monitoring-api-logs/).
+API Logs are used for tracking requests and responses going through the Choreo API Gateway. API Logs are disabled by default and can be enabled per API using Devops REST API or APICTL. For instructions on how to configure and use API Logs in Choreo API Manager, see [Monitoring API Logs]({{base_path}}/monitoring/observability/monitoring-api-logs/).

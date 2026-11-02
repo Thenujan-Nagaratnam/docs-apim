@@ -88,9 +88,9 @@ Kong Gateway on Kubernetes requires PEM-format certificates. Therefore, you need
 
     [![add pem to key manager for kong]({{base_path}}/assets/img/deploy/add-pem-to-key-manger-for-kong.png){: style="width:90%"}]({{base_path}}/assets/img/deploy/add-pem-to-key-manger-for-kong.png)
 
-## Step 3 : Set up WSO2 Kong Gateway Agent
+## Step 3 : Set up Choreo Kong Gateway Agent
 
-Use Helm to install the WSO2 Common Agent for Kong. You can use the [Helm chart](https://github.com/wso2-extensions/apim-gw-connectors/tree/main/common-agent/helm) provided in the repository to setup the agent.
+Use Helm to install the Choreo Common Agent for Kong. You can use the [Helm chart](https://github.com/wso2-extensions/apim-gw-connectors/tree/main/common-agent/helm) provided in the repository to setup the agent.
 
 When configuring the agent, update the following parameters in the `values.yaml` file:
 

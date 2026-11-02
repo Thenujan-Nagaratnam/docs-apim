@@ -17,7 +17,7 @@
 # Project information
 site_name: Choreo API Manager Documentation
 site_description: Documentation for Choreo API Manager
-site_author: WSO2
+site_author: Choreo
 site_url: https://apim.docs.wso2.com/en/4.7.0/
 
 # Repository
@@ -451,7 +451,7 @@ nav:
             - Adding and Managing Policies: api-gateway/platform-gateway/adding-and-managing-policies.md
             - Gateway Registration and Deployment: api-gateway/platform-gateway/gateway-registration-and-deployment.md
         - Classic Gateway (Universal):
-            - Overview of the WSO2 Classic Gateway: api-gateway/overview-of-the-api-gateway.md
+            - Overview of the Choreo Classic Gateway: api-gateway/overview-of-the-api-gateway.md
             - Deploy an API to Gateway: api-gateway/deploy-api-to-gateway.md
             - Response Caching: api-gateway/response-caching.md
             - Pass End User Attributes to the Backend: api-gateway/passing-enduser-attributes-to-the-backend-via-api-gateway.md
@@ -709,8 +709,8 @@ nav:
         - Governance:
             - Rule Validator: reference/governance/rule-validator/rule-validator.md
             - Ruleset Catalog:
-                - WSO2 API Management Guidelines: reference/governance/wso2-api-management-guidelines.md
-                - WSO2 REST API Design Guidelines: reference/governance/wso2-rest-api-design-guidelines.md
+                - Choreo API Management Guidelines: reference/governance/wso2-api-management-guidelines.md
+                - Choreo REST API Design Guidelines: reference/governance/wso2-rest-api-design-guidelines.md
                 - OWASP Top 10: reference/governance/owasp-top-10.md
             - API YAML Representation: reference/governance/api-yaml-representation.md
             - API Documentation YAML Representation: reference/governance/api-doc-yaml-representation.md
@@ -778,7 +778,7 @@ nav:
         - Guides:
             - Message Flow in the API Manager Gateway: reference/guides/message-flow-in-the-api-manager-gateway.md
             - Accessing API Manager by Multiple Devices Simultaneously: reference/guides/accessing-api-manager-by-multiple-devices-simultaneously.md
-            - Directory Structure of WSO2 Products: reference/guides/directory-structure-of-wso2-products.md
+            - Directory Structure of Choreo Products: reference/guides/directory-structure-of-wso2-products.md
         - Common Runtime and Configuration Artifacts: reference/common-runtime-and-configuration-artifacts.md
         - Default Product Ports: reference/default-product-ports.md
         - Product Compatibility: reference/product-compatibility.md

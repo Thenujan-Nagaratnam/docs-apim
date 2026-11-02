@@ -60,4 +60,4 @@ First, enable the approval workflow executor for application update.
 
      ![Application pending details]({{base_path}}/assets/img/learn/application-pending-details.png)
 
-7. Go back to the Applications page in the WSO2 Developer Portal and see the updated application, the status has to be either ACTIVE or UPDATE REJECTED.
+7. Go back to the Applications page in the Choreo Developer Portal and see the updated application, the status has to be either ACTIVE or UPDATE REJECTED.

@@ -1,6 +1,6 @@
 # Deploying Choreo API Manager on Google Cloud GKE
 
-This guide provides a step-by-step approach to deploying Choreo API Manager on Google Kubernetes Engine (GKE). This deployment follows the standard WSO2 Kubernetes architecture, extended to use Google Cloud-specific services such as Cloud SQL for databases and Artifact Registry for container image storage.
+This guide provides a step-by-step approach to deploying Choreo API Manager on Google Kubernetes Engine (GKE). This deployment follows the standard Choreo Kubernetes architecture, extended to use Google Cloud-specific services such as Cloud SQL for databases and Artifact Registry for container image storage.
 
 !!! info
     This deployment aligns with the standard deployment models described in [Choreo API Manager Deployment Patterns]({{base_path}}/install-and-setup/setup/kubernetes-deployment/kubernetes/kubernetes-overview/#deployment-patterns) and [API-M Deployment with All-in-One HA Setup]({{base_path}}/install-and-setup/setup/kubernetes-deployment/kubernetes/am-pattern-1-all-in-one-ha/).
@@ -11,7 +11,7 @@ This guide provides a step-by-step approach to deploying Choreo API Manager on G
   - [Contents](#contents)
   - [Prerequisites](#prerequisites)
     - [Google Cloud Requirements](#google-cloud-requirements)
-    - [WSO2 Requirements](#choreo-requirements)
+    - [Choreo Requirements](#choreo-requirements)
   - [Architecture Overview](#architecture-overview)
   - [Step 1: Create and Prepare the GKE Cluster](#step-1-create-and-prepare-the-gke-cluster)
   - [Step 2: Install Envoy Gateway API Controller](#step-2-install-envoy-gateway-api-controller)
@@ -25,7 +25,7 @@ This guide provides a step-by-step approach to deploying Choreo API Manager on G
   - [Step 5: Generate Keystore and Truststore](#step-5-generate-keystore-and-truststore)
   - [Step 6: Deploy Helm Charts](#step-6-deploy-helm-charts)
     - [Connect to GKE Cluster](#connect-to-gke-cluster)
-    - [Add WSO2 Helm Repository](#add-choreo-helm-repository)
+    - [Add Choreo Helm Repository](#add-choreo-helm-repository)
     - [Create Kubernetes Secret for Keystores](#create-kubernetes-secret-for-keystores)
     - [Configure values.yaml](#configure-valuesyaml)
     - [Deploy the Helm Chart](#deploy-the-helm-chart)
@@ -49,10 +49,10 @@ Before deploying Choreo API Manager on Google Cloud GKE, ensure you have the fol
 - [gke-gcloud-auth-plugin](https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl#install_plugin) installed for `kubectl` authentication with GKE
 - Cloud SQL for PostgreSQL/MySQL provisioned
 
-### WSO2 Requirements
+### Choreo Requirements
 
 - Access to Choreo API Manager (APIM) Docker images
-- Kubernetes deployment artifacts (Helm charts or YAML manifests from the WSO2 docs repository)
+- Kubernetes deployment artifacts (Helm charts or YAML manifests from the Choreo docs repository)
 - Knowledge of:
     - API-M database schemas
     - Deployment patterns
@@ -61,7 +61,7 @@ Before deploying Choreo API Manager on Google Cloud GKE, ensure you have the fol
 
 ## Architecture Overview
 
-This deployment follows the standard WSO2 Kubernetes architecture, extended to use Google Cloud-specific services:
+This deployment follows the standard Choreo Kubernetes architecture, extended to use Google Cloud-specific services:
 
 - Envoy Gateway (Gateway API) exposes the APIs and portals
 - Cloud SQL for PostgreSQL/MySQL hosts API Manager databases
@@ -247,9 +247,9 @@ gcloud container clusters get-credentials apim-cluster --region us-central1 --pr
     gcloud components install gke-gcloud-auth-plugin
     ```
 
-### Add WSO2 Helm Repository
+### Add Choreo Helm Repository
 
-Add the WSO2 Helm chart repository:
+Add the Choreo Helm chart repository:
 
 ```bash
 helm repo add wso2 https://helm.wso2.com && helm repo update
@@ -334,7 +334,7 @@ wso2:
 ```
 
 !!! tip "Advanced Configuration"
-    Choreo APIM offers extensive configuration options. You can review the full `values.yaml` file in the [WSO2 Helm APIM repository](https://github.com/wso2/helm-apim). For example:
+    Choreo APIM offers extensive configuration options. You can review the full `values.yaml` file in the [Choreo Helm APIM repository](https://github.com/wso2/helm-apim). For example:
 
       - The chart uses Gateway API by default. To switch to a different routing controller such as the native GKE Gateway Controller, the templated Gateway API resources can be disabled under `kubernetes.gatewayAPI`
       - Setting `gcp.enabled: true` in the helm-chart enables GCP-specific Helm resources. It activates two optional sub-features:

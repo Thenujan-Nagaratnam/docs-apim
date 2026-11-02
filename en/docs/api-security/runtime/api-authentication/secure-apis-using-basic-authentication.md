@@ -4,7 +4,7 @@ Basic authentication is a simple HTTP authentication scheme in which the request
 schemes. In addition to using these schemes individually, it is also possible to use 
 the OAuth2 and Basic schemes at the same time. 
 
-The subsequent sections explain how you can work with Basic Authentication on the WSO2 API Gateway.
+The subsequent sections explain how you can work with Basic Authentication on the Choreo API Gateway.
 
 ## Enabling Basic Authentication for an API
 Basic Authentication is an API level configuration. Please sign in to the API Publisher and click on the API that you need to configure the 
@@ -15,7 +15,7 @@ the Basic Authentication as follow.
 
 ## Understanding multiple authentication schemes
 
-The WSO2 API Gateway is able to authenticate requests using Mutual SSL, Basic, OAuth2 and API Key authentication schemes. 
+The Choreo API Gateway is able to authenticate requests using Mutual SSL, Basic, OAuth2 and API Key authentication schemes. 
 In addition to using these schemes  individually, it is also possible to use the multiple schemes at the same time.
 
  

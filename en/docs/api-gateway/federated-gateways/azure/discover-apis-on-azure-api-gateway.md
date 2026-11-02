@@ -80,4 +80,4 @@ Follow the instructions given below to configure Azure API Gateway as a Federate
 
 !!!note
     Choreo API Manager currently does not support subscription keys for Azure API invocation. If you need to try out the API from Choreo API Manager, disable the `subscription required` option in the API's settings tab on Azure.
-    If you have enabled the `validate-jwt` policy from Azure, then you can provide the token from WSO2 side in the try out portal.
+    If you have enabled the `validate-jwt` policy from Azure, then you can provide the token from Choreo side in the try out portal.

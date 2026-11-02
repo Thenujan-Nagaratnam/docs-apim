@@ -66,7 +66,7 @@ Follow the instructions given below to configure Azure API Gateway as a Federate
 By default, APIs will be deployed in Azure without any security. But the capability to enable jwt validation is provided out of the box. Adding the Azure OAuth2 policy from the Choreo API Manager's publisher portal as an API level or operation level policy will enable the `validate-jwt` policy of the same type (Operation level or API level) in Azure API Management side. You will need to provide an Open ID configuration endpoint URL from where Open ID configuration metadata can be obtained (A well known URL), with which jwt tokens provided with the API invocation will be validated.
 
 
-1. In WSO2 API Publisher portal, navigate to the `Policies` section of the API created in Step 4 and move to the API level policies tab.
+1. In Choreo API Publisher portal, navigate to the `Policies` section of the API created in Step 4 and move to the API level policies tab.
 
 2. Attach the Azure OAuth2.0 policy to the API. Here you will have to provide the OpenID URL .
 
@@ -100,4 +100,4 @@ By default, APIs will be deployed in Azure without any security. But the capabil
     Please note that only REST APIs are supported for deployment to Azure API Gateway.
 
 !!!note
-    Out of the policies that are supported by Azure, Choreo Labs supports enable-jwt (which is the aforementioned OAuth policy), set-header, rate-limit, and CORS. They behave the same as their Azure counterparts. Adding an Azure policy to a flow in an Azure API in WSO2 Publisher portal will add the same to Azure when deployed.
+    Out of the policies that are supported by Azure, Choreo Labs supports enable-jwt (which is the aforementioned OAuth policy), set-header, rate-limit, and CORS. They behave the same as their Azure counterparts. Adding an Azure policy to a flow in an Azure API in Choreo Publisher portal will add the same to Azure when deployed.

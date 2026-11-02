@@ -28,7 +28,7 @@ validation-engine-example
 
 ### Implement the ValidationEngine Interface
 
-Create the `SpectralValidationEngine` class based on the [official WSO2 SpectralValidationEngine implementation](https://github.com/wso2/carbon-apimgt/blob/master/components/governance/org.wso2.carbon.apimgt.governance.engine/src/main/java/org/wso2/carbon/apimgt/governance/engine/SpectralValidationEngine.java).
+Create the `SpectralValidationEngine` class based on the [official Choreo SpectralValidationEngine implementation](https://github.com/wso2/carbon-apimgt/blob/master/components/governance/org.wso2.carbon.apimgt.governance.engine/src/main/java/org/wso2/carbon/apimgt/governance/engine/SpectralValidationEngine.java).
 
 ```java
 package org.wso2.carbon.apimgt.governance.engine;

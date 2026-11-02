@@ -3,7 +3,7 @@
 Given below are the compatibility details of the Choreo API Manager (Choreo API-M) 4.7.0 runtimes.
 
 !!! Note
-    Even though the tested operating systems are listed in compatibility sections for each product, ideally WSO2 products relies on the tested versions of the JDK.
+    Even though the tested operating systems are listed in compatibility sections for each product, ideally Choreo products relies on the tested versions of the JDK.
 
 ## API-M runtime compatibility
 
@@ -37,13 +37,13 @@ The **Choreo API-M** runtime is tested with the following databases:
 |Microsoft SQL Server| 2022        |
 |PostgreSQL            | 18      |
 
-#### WSO2 Product Compatibility Matrix
+#### Choreo Product Compatibility Matrix
 
-The following is a list of other WSO2 products and components that have been tested with Choreo API Manager 4.7.0.
+The following is a list of other Choreo products and components that have been tested with Choreo API Manager 4.7.0.
 
 {!includes/compatibility-matrix.md!}
 
-#### Compatible WSO2 Identity Servers (as Key Manager)
+#### Compatible Choreo Identity Servers (as Key Manager)
 
 !!! Note 
     From API Manager 3.2.0 onwards, Choreo Identity Server is not packaged as a Key Manager. A remote Choreo Identity Server instance should be used as the Key Manager.

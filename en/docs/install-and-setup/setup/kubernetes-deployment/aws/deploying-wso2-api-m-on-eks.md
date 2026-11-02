@@ -1,6 +1,6 @@
 # Deploying Choreo API Manager on AWS EKS
 
-This guide provides a step-by-step approach to deploying Choreo API Manager on Amazon Elastic Kubernetes Service (EKS). This deployment follows the standard WSO2 Kubernetes architecture, extended to use AWS-specific services such as Amazon RDS/Aurora for databases and Application Load Balancer (ALB) for ingress.
+This guide provides a step-by-step approach to deploying Choreo API Manager on Amazon Elastic Kubernetes Service (EKS). This deployment follows the standard Choreo Kubernetes architecture, extended to use AWS-specific services such as Amazon RDS/Aurora for databases and Application Load Balancer (ALB) for ingress.
 
 !!! info
     This deployment aligns with the standard deployment models described in [Choreo API Manager Deployment Patterns]({{base_path}}/install-and-setup/setup/kubernetes-deployment/kubernetes/kubernetes-overview/#deployment-patterns) and [API-M Deployment with All-in-One HA Setup]({{base_path}}/install-and-setup/setup/kubernetes-deployment/kubernetes/am-pattern-1-all-in-one-ha/).
@@ -11,7 +11,7 @@ This guide provides a step-by-step approach to deploying Choreo API Manager on A
   - [Contents](#contents)
   - [Prerequisites](#prerequisites)
     - [AWS Requirements](#aws-requirements)
-    - [WSO2 Requirements](#choreo-requirements)
+    - [Choreo Requirements](#choreo-requirements)
   - [Architecture Overview](#architecture-overview)
     - [AWS Deployment Architecture](#aws-deployment-architecture)
     - [Choreo API Manager Deployment Architecture](#choreo-api-manager-deployment-architecture)
@@ -28,7 +28,7 @@ This guide provides a step-by-step approach to deploying Choreo API Manager on A
     - [Import Certificate to Truststore](#import-certificate-to-truststore)
   - [Step 5: Deploy Helm Charts](#step-5-deploy-helm-charts)
     - [Connect to EKS Cluster](#connect-to-eks-cluster)
-    - [Add WSO2 Helm Repository](#add-choreo-helm-repository)
+    - [Add Choreo Helm Repository](#add-choreo-helm-repository)
     - [Create Kubernetes Secret for Keystores](#create-kubernetes-secret-for-keystores)
     - [Configure values.yaml](#configure-valuesyaml)
     - [Deploy the Helm Chart](#deploy-the-helm-chart)
@@ -58,10 +58,10 @@ Before deploying Choreo API Manager on AWS EKS, ensure you have the following pr
 - [AWS CLI](https://aws.amazon.com/cli/) configured with appropriate credentials
 - Amazon RDS or Aurora PostgreSQL/MySQL database provisioned
 
-### WSO2 Requirements
+### Choreo Requirements
 
 - Access to Choreo API Manager (APIM) Docker images
-- Kubernetes deployment artifacts (Helm charts or YAML manifests from the WSO2 docs repository)
+- Kubernetes deployment artifacts (Helm charts or YAML manifests from the Choreo docs repository)
 - Knowledge of:
     - API-M database schemas
     - Deployment patterns
@@ -70,7 +70,7 @@ Before deploying Choreo API Manager on AWS EKS, ensure you have the following pr
 
 ## Architecture Overview
 
-This deployment follows the standard WSO2 Kubernetes architecture, extended to use AWS-specific services:
+This deployment follows the standard Choreo Kubernetes architecture, extended to use AWS-specific services:
 
 - A single ALB Ingress exposes the APIs and portals
 - Amazon RDS/Aurora hosts API Manager databases
@@ -239,9 +239,9 @@ Configure `kubectl` to connect to your EKS cluster:
 aws eks update-kubeconfig --region us-east-1 --name apim
 ```
 
-### Add WSO2 Helm Repository
+### Add Choreo Helm Repository
 
-Add the WSO2 Helm chart repository:
+Add the Choreo Helm chart repository:
 
 ```bash
 helm repo add wso2 https://helm.wso2.com && helm repo update
@@ -320,7 +320,7 @@ wso2:
 ```
 
 !!! tip "Advanced Configuration"
-    Choreo APIM offers extensive configuration options. You can review the full `values.yaml` file in the [WSO2 Helm APIM repository](https://github.com/wso2/helm-apim). For example:
+    Choreo APIM offers extensive configuration options. You can review the full `values.yaml` file in the [Choreo Helm APIM repository](https://github.com/wso2/helm-apim). For example:
     
     - The chart uses NGINX Ingress by default. To switch to AWS ALB, update the `kubernetes.ingress` section
     - AWS-specific configurations can be found under the `aws` section

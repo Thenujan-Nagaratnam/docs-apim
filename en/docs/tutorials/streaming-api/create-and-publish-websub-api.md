@@ -129,7 +129,7 @@ A public URL should be forwarded to `localhost:9021`, so that your local server 
 
 3. Configure the WebHook.
 
-     1. Go back to the WSO2 API Publisher, click **Topics** to navigate to the Topics page, and expand the **/issues** topic. 
+     1. Go back to the Choreo API Publisher, click **Topics** to navigate to the Topics page, and expand the **/issues** topic. 
      
      2. Copy the **Callback URL**.
 
@@ -183,7 +183,7 @@ A public URL should be forwarded to `localhost:9021`, so that your local server 
 
 ### Step 4 - Publish the WebSub/WebHook API
 
-1. Go to WSO2 API Publisher. 
+1. Go to Choreo API Publisher. 
 
 2. Click **Lifecycle** to navigate to the API lifecycle.
 

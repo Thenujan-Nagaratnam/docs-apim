@@ -2,7 +2,7 @@
 
 When you run multiple runtimes on the same server or virtual machines (VMs), you must change their default ports with an `offset` value to avoid port conflicts. An offset defines the number by which all ports in the runtime (e.g., HTTP/S ports) are increased. 
 
-For example, if the default HTTP port is 9763 and the offset is 1, the effective HTTP port changes to 9764. For each additional WSO2 product instance running on the same machine, you set the port offset to a unique value.
+For example, if the default HTTP port is 9763 and the offset is 1, the effective HTTP port changes to 9764. For each additional Choreo product instance running on the same machine, you set the port offset to a unique value.
 
 There are two ways to set a port offset: update the server configuration or pass the port offset during server startup. See the instructions given below to port offset the three runtimes of Choreo API Manager.
 

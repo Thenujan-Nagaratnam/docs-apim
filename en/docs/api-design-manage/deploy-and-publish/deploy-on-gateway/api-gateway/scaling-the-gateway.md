@@ -14,7 +14,7 @@ For more information, see [Key cache]({{base_path}}/administer/product-configura
 
 ### Scaling Gateways and Traffic Managers
 
-Based on performance tests conducted at WSO2 Labs, a single Traffic Manager (TM) can handle approximately 20,000 events per second under standard conditions. The recommended deployment ratio is 10 API Gateways per TM to maintain optimal performance. These results were obtained using 5 APIs, 10 Applications, and the default throttling policies shipped with Choreo API Manager.
+Based on performance tests conducted at Choreo Labs, a single Traffic Manager (TM) can handle approximately 20,000 events per second under standard conditions. The recommended deployment ratio is 10 API Gateways per TM to maintain optimal performance. These results were obtained using 5 APIs, 10 Applications, and the default throttling policies shipped with Choreo API Manager.
 
 **Things to Consider When Deploying the TM:**
 

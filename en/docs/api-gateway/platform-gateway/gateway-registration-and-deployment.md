@@ -31,7 +31,7 @@ As an alternative to the Admin Portal, you can declare a Platform Gateway direct
 
     | Parameter | Required | Description |
     |---|---|---|
-    | `registration_token` | Yes | The gateway's registration token, in `<token-id>.<plain-token>` format. Choose any value for `<token-id>` (for example a UUID) and `<plain-token>` (for example a random string) - you are defining the token, not copying one from the Admin Portal. Use this same value as `GATEWAY_REGISTRATION_TOKEN` when you configure the gateway. Reference it with WSO2's `$env{...}` syntax (as shown above) instead of a literal value, especially if `deployment.toml` is checked into version control (for example under GitOps). |
+    | `registration_token` | Yes | The gateway's registration token, in `<token-id>.<plain-token>` format. Choose any value for `<token-id>` (for example a UUID) and `<plain-token>` (for example a random string) - you are defining the token, not copying one from the Admin Portal. Use this same value as `GATEWAY_REGISTRATION_TOKEN` when you configure the gateway. Reference it with Choreo's `$env{...}` syntax (as shown above) instead of a literal value, especially if `deployment.toml` is checked into version control (for example under GitOps). |
     | `url` | Yes | The URL where the gateway will be accessible, for example `https://<gateway-host>:<gateway-port>`. |
     | `name` | No | Environment name shown in the Control Plane. Defaults to an ID derived from `registration_token`. |
     | `display_name` | No | Display name shown in the Admin Portal and Publisher Portal. Defaults to `name`. |

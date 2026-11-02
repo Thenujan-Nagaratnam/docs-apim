@@ -2,7 +2,7 @@
 
 To install and set up the API-M servers:
 
-1.  Download the WSO2 API Control Plane, WSO2 Classic Gateway (Universal) and WSO2 Traffic Manager component distributions from the [Choreo API Manager website](https://wso2.com/api-manager/).
+1.  Download the Choreo API Control Plane, Choreo Classic Gateway (Universal) and Choreo Traffic Manager component distributions from the [Choreo API Manager website](https://wso2.com/api-manager/).
 
 ### Step 2 - Install and configure the databases
 
@@ -27,7 +27,7 @@ For more information, see [Creating SSL Certificates](../../../../install-and-se
 
 ### Step 5 - Configure API-M Analytics
 
-API Manager Analytics is delivered via the API Manager Analytics cloud solution. You need to configure the WSO2 Classic Gateway distribution to publish analytics data to the cloud.
+API Manager Analytics is delivered via the API Manager Analytics cloud solution. You need to configure the Choreo Classic Gateway distribution to publish analytics data to the cloud.
 
 See the instructions on [configuring the Gateway](../../../../monitoring/api-analytics/moesif-analytics/moesif-integration-guide/) with the cloud-based analytics solution.
 
@@ -155,7 +155,7 @@ Follow the instructions given below to configure the Gateway node so that it can
 
 7. Follow the steps given below to configure High Availability (HA) for the Classic Gateway:
 
-    1. Create a copy of the WSO2 Classic Gateway node that you just configured. This is the second node of the Gateway cluster.
+    1. Create a copy of the Choreo Classic Gateway node that you just configured. This is the second node of the Gateway cluster.
 
     2. Configure a load balancer fronting the two Gateway nodes in your deployment. For instructions, see [Configuring the Proxy Server and the Load Balancer](../../../../install-and-setup/setup/setting-up-proxy-server-and-the-load-balancer/configuring-the-proxy-server-and-the-load-balancer).
 

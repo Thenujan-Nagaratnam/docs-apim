@@ -28,7 +28,7 @@ AI Analytics shows the Outbound analytics data that are specific to AI APIs. Thi
 
 Choreo API Manager supports multiple platforms to monitor and analyze API traffic. This includes:
 
-- [**WSO2 Moesif Analytics**](moesif-analytics/moesif-integration-guide.md) - Default analytics platform integrated with Choreo API Manager. A Powerful platform to monitor and analyze API traffic.
+- [**Choreo Moesif Analytics**](moesif-analytics/moesif-integration-guide.md) - Default analytics platform integrated with Choreo API Manager. A Powerful platform to monitor and analyze API traffic.
 - [**ELK Based Analytics**](on-prem/elk-installation-guide.md) - Native support for Elasticsearch, Logstash, and Kibana (ELK) stack to monitor and analyze API traffic.
 - [**OpenSearch Based Analytics**](on-prem/opensearch-installation-guide.md) - Native support for OpenSearch to monitor and analyze API traffic.
 - [**DataDog Based Analytics**](on-prem/datadog-installation-guide.md) - Integration with DataDog to monitor and analyze API traffic.

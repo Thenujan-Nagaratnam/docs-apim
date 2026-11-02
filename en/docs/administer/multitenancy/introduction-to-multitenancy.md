@@ -2,7 +2,7 @@
 
 The goal of multitenancy is to maximize resource sharing by allowing multiple users (tenants) to log in and use a single server/cluster at the same time, in a tenant-isolated manner. That is, each user is given the experience of using his/her own server, rather than a shared environment. Multitenancy ensures optimal performance of the system's resources such as memory and hardware and also secures each tenant's personal data.
 
-You can register tenant domains using the Management Console of WSO2 products.
+You can register tenant domains using the Management Console of Choreo products.
 
 !!! info
     When multitenancy is enabled and a tenant becomes inactive for a long period of time, the tenant is unloaded from the server's memory. By default, the time period is 30 minutes. After that, the tenant has to log in again before sending requests to the server.
@@ -23,14 +23,14 @@ You can register tenant domains using the Management Console of WSO2 products.
 
 ### Architecture
 
-The multi-tenant architecture of WSO2 products allows you to deploy Web applications, Web services, ESB mediators, mashups etc. in an environment that supports the following:
+The multi-tenant architecture of Choreo products allows you to deploy Web applications, Web services, ESB mediators, mashups etc. in an environment that supports the following:
 
 -   **Tenant isolation:** Each tenant has its own domain, which the other tenants cannot access.
 -   **Data isolation:** Each tenant can manage its data securely in an isolated manner.
 
 A tenant is an isolated domain. The users within this domain can manage their own data and perform their own transactions without being affected by actions carried out in other domains.
 
-These domains are allocated server space from the complete server space of a WSO2 product instance which is referred to as the *super tenant*.
+These domains are allocated server space from the complete server space of a Choreo product instance which is referred to as the *super tenant*.
 
 The super tenant as well as each individual tenant has its own configuration and context module.
 
@@ -57,7 +57,7 @@ Choreo Carbon supports the following method for sharing resources among tenants:
 
 ### Tenant loading policy
 
-Lazy loading is a design pattern used specifically in cloud deployments to prolong the initialization of an object or artifact until it is requested by a tenant or an internal process. In WSO2 products based on Carbon 4.4.0 or later versions, you have the option of setting the required tenant loading policy by enabling either **Lazy Loading** or **Eager Loading** of tenants. Additionally, you can separately control the loading policy for web applications and axis2 services deployed in your tenants using the **GhostDeployment** setting.
+Lazy loading is a design pattern used specifically in cloud deployments to prolong the initialization of an object or artifact until it is requested by a tenant or an internal process. In Choreo products based on Carbon 4.4.0 or later versions, you have the option of setting the required tenant loading policy by enabling either **Lazy Loading** or **Eager Loading** of tenants. Additionally, you can separately control the loading policy for web applications and axis2 services deployed in your tenants using the **GhostDeployment** setting.
 
 See [Configuring the Tenant Loading Policy](https://docs.wso2.com/display/ADMIN44x/Configuring+the+Tenant+Loading+Policy) for more information.
 

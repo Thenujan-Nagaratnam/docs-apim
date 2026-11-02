@@ -2,7 +2,7 @@
 
 Choreo API Manager supports discovering APIs from Kong Gateway and managing them through its Control Plane. It comes prepackaged with a built-in Kong Gateway connector, which enables the discovery of APIs deployed in Kong Gateway.
 
-APIs published in the Kong Dev Portal are automatically discovered as APIs in Choreo API Manager. In addition, gateway services deployed in Kong Gateway that are not linked to any published APIs are also discovered and listed as APIs in the WSO2 Publisher Portal.
+APIs published in the Kong Dev Portal are automatically discovered as APIs in Choreo API Manager. In addition, gateway services deployed in Kong Gateway that are not linked to any published APIs are also discovered and listed as APIs in the Choreo Publisher Portal.
 
 Follow the steps below to configure Kong Gateway as a Federated API Gateway for API discovery.
 
@@ -86,8 +86,8 @@ Follow the steps below to configure Kong Gateway as a Federated API Gateway for 
     If you configure **JWT Plugin** for the service in Kong Gateway, you can invoke the API using the JWT token. 
 
 !!!note
-    If you configure **Ratelimit Plugin** for the service in Kong Gateway, you need to onboard same ratelimit policy in WSO2 Admin Portal under advance policies.
-    Ex: If the configured ratelimit policy is 10 requests per minute, you need to onboard a WSO2 ratelimit policy with the name 10PerMin in WSO2 Admin Portal.
+    If you configure **Ratelimit Plugin** for the service in Kong Gateway, you need to onboard same ratelimit policy in Choreo Admin Portal under advance policies.
+    Ex: If the configured ratelimit policy is 10 requests per minute, you need to onboard a Choreo ratelimit policy with the name 10PerMin in Choreo Admin Portal.
 
 !!!note
     Please note that no subscriptions are required for the APIs deployed to Kong API Gateway.

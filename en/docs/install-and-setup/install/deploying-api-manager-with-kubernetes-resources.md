@@ -13,7 +13,7 @@ Follow the instructions below to use Kubernetes (K8s) and Helm resources for con
     
     - An already setup [Kubernetes cluster](https://kubernetes.io/docs/setup/#learning-environment).<br><br>
     
-    - Install [NGINX Ingress Controller](https://kubernetes.github.io/ingress-nginx/deploy/). Please note that Helm resources for WSO2 product
+    - Install [NGINX Ingress Controller](https://kubernetes.github.io/ingress-nginx/deploy/). Please note that Helm resources for Choreo product
       deployment patterns are compatible with NGINX Ingress Controller Git release [`nginx-0.22.0`](https://github.com/kubernetes/ingress-nginx/releases/tag/nginx-0.22.0).
 
 1.  Checkout the Helm Resources for Choreo API Manager Git repository using `git clone` :
@@ -29,7 +29,7 @@ Follow the instructions below to use Kubernetes (K8s) and Helm resources for con
     !!! note
         The default product configurations for deployment of Choreo API Manager are available [here](https://github.com/wso2/helm-apim/tree/all-in-one-4.7.0-1/all-in-one) folder. Change the configurations, as necessary.
 
-    Open the `<HELM_HOME>/all-in-one/values.yaml` and provide the following values for WSO2 Subscription Configurations.
+    Open the `<HELM_HOME>/all-in-one/values.yaml` and provide the following values for Choreo Subscription Configurations.
     
      
     | Parameter                                                                   | Description                                                                               | Default Value               |

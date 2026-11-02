@@ -10,15 +10,15 @@
             <th>Compatible Version(s)</th>
         </tr>
         <tr>
-            <td colspan="2">WSO2 API Control Plane</td>
+            <td colspan="2">Choreo API Control Plane</td>
             <td>4.7.0</td>
         </tr>
         <tr>
-            <td colspan="2">WSO2 Classic Gateway (Universal)</td>
+            <td colspan="2">Choreo Classic Gateway (Universal)</td>
             <td>4.7.0</td>
         </tr>
         <tr>
-            <td colspan="2">WSO2 Traffic Manager</td>
+            <td colspan="2">Choreo Traffic Manager</td>
             <td>4.7.0</td>
         </tr>
         <tr>
@@ -26,7 +26,7 @@
             <td>1.3.0</td>
         </tr>
         <tr>
-            <td colspan="2">WSO2 Immutable Gateway</td>
+            <td colspan="2">Choreo Immutable Gateway</td>
             <td>3.2.10</td>
         </tr>
         <tr>

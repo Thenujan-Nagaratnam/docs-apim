@@ -103,7 +103,7 @@ If an existing access token is not found, the OAuth2 component creates a new acc
 
 !!! Attention "Going Forward"
 
-    Previously, WSO2 recommended asynchronous token persistence for certain scenarios. However, we have empirically found out that synchronous token persistence has a better overall performance in general. Hence, asynchronous token persistence support will be deprecated in future versions.
+    Previously, Choreo recommended asynchronous token persistence for certain scenarios. However, we have empirically found out that synchronous token persistence has a better overall performance in general. Hence, asynchronous token persistence support will be deprecated in future versions.
 
 
 ### Recovery flow for token persistence

@@ -6,9 +6,9 @@ For routing, OpenShift supports `Route` objects (native to OpenShift), Envoy Gat
 
 !!! warning "OpenShift deployment requires the following before deploying:"
 
-    1. **A custom Docker image** — with GID 0 group-write permissions and the JDBC driver for your database. Standard WSO2 images will fail to start on OpenShift.
+    1. **A custom Docker image** — with GID 0 group-write permissions and the JDBC driver for your database. Standard Choreo images will fail to start on OpenShift.
     2. **An external database** — required for distributed deployments (P1–P5). The All-in-One pattern (P0) can use the embedded H2 database for evaluation purposes.
-    3. **Database schema initialised** — if using an external database, run the WSO2 schema scripts against both databases before the pods start.
+    3. **Database schema initialised** — if using an external database, run the Choreo schema scripts against both databases before the pods start.
 
 ---
 
@@ -22,8 +22,8 @@ For routing, OpenShift supports `Route` objects (native to OpenShift), Envoy Gat
     | ---- | ------- | ------------- |
     | `oc` | OpenShift CLI for managing cluster resources | [Install](https://docs.openshift.com/container-platform/latest/cli_reference/openshift_cli/getting-started-cli.html) |
     | `kubectl` | Kubernetes CLI (used alongside `oc`) | [Install](https://kubernetes.io/docs/tasks/tools/) |
-    | `helm` (v3) | Package manager for deploying WSO2 Helm charts | [Install](https://helm.sh/docs/intro/install/) |
-    | `docker` | Required to build and push custom WSO2 images | [Install](https://docs.docker.com/get-docker/) |
+    | `helm` (v3) | Package manager for deploying Choreo Helm charts | [Install](https://helm.sh/docs/intro/install/) |
+    | `docker` | Required to build and push custom Choreo images | [Install](https://docs.docker.com/get-docker/) |
 
 2. Verify all tools are installed:
 
@@ -70,9 +70,9 @@ For routing, OpenShift supports `Route` objects (native to OpenShift), Envoy Gat
     Creating an OpenShift project automatically creates the corresponding Kubernetes namespace and switches the current context to it.
 
 
-### Step 3 — Add the WSO2 Helm Repository { #step-3 }
+### Step 3 — Add the Choreo Helm Repository { #step-3 }
 
-1. Add the WSO2 Helm repository and update it:
+1. Add the Choreo Helm repository and update it:
 
     ```bash
     helm repo add wso2 https://helm.wso2.com && helm repo update
@@ -80,7 +80,7 @@ For routing, OpenShift supports `Route` objects (native to OpenShift), Envoy Gat
 
 ### Step 4 — Build an OpenShift-Compatible Docker Image { #step-4 }
 
-Standard WSO2 images run as a fixed UID (`wso2carbon`, UID 802). OpenShift injects a random UID at runtime, so any directories the server writes to must have **group-write permissions with root group (GID 0) ownership**.
+Standard Choreo images run as a fixed UID (`wso2carbon`, UID 802). OpenShift injects a random UID at runtime, so any directories the server writes to must have **group-write permissions with root group (GID 0) ownership**.
 
 !!! note "Why GID 0?"
     OpenShift assigns a random UID to the container process but always uses GID 0 (root group). By granting group-write access to the root group, the container can write to its directories regardless of which UID OpenShift assigns. See [Red Hat's guide to OpenShift and UIDs](https://www.redhat.com/en/blog/a-guide-to-openshift-and-uids) and [group ownership and file permission](https://developers.redhat.com/blog/2020/10/26/adapting-docker-and-kubernetes-containers-to-run-on-red-hat-openshift-container-platform#group_ownership_and_file_permission) for more detail.
@@ -100,7 +100,7 @@ Standard WSO2 images run as a fixed UID (`wso2carbon`, UID 802). OpenShift injec
 
     === "Production (external database)"
 
-        WSO2 images do not include a JDBC driver. Add the driver for your database:
+        Choreo images do not include a JDBC driver. Add the driver for your database:
 
         ```dockerfile
         FROM wso2/wso2am:4.7.0
@@ -179,7 +179,7 @@ The Helm chart mounts a Kubernetes secret named `apim-keystore-secret` as a volu
 
 !!! note
     - Make sure to create the secret inside the namespace which will be used for installing the API Manager.
-    - The commands above use the default WSO2 keystores which are suitable for evaluation only. For production-level keystore setup, refer to [Configuring Keystores in Choreo API Manager]({{base_path}}/install-and-setup/setup/security/configuring-keystores/configuring-keystores-in-wso2-api-manager/).
+    - The commands above use the default Choreo keystores which are suitable for evaluation only. For production-level keystore setup, refer to [Configuring Keystores in Choreo API Manager]({{base_path}}/install-and-setup/setup/security/configuring-keystores/configuring-keystores-in-wso2-api-manager/).
 
 
 ### Step 7 — Deploy the All-in-One { #step-7 }
@@ -355,7 +355,7 @@ kubernetes:
 | `openshift.enabled: true` | Enables OpenShift-specific filesystem adjustments during deployment |
 | `runAsUser: null` | Lets OpenShift assign its random UID instead of the image's fixed UID |
 | `enableAppArmor: false` | AppArmor is not supported on OpenShift |
-| `seLinux.enabled: false` | Leave off unless your cluster has SELinux policies configured for WSO2 |
+| `seLinux.enabled: false` | Leave off unless your cluster has SELinux policies configured for Choreo |
 | `configMaps.scripts.defaultMode: "0457"` | Startup scripts mounted as a ConfigMap need execute permission |
 
 ### 2. Distributed Deployments { #section-2 }
