@@ -4,7 +4,7 @@ An API Consumer is typically an application developer who may be internal or ext
 
 API consumers discover and access APIs from the **Developer Portal** of your Choreo API Manager as shown below.
 
-<img src="{{base_path}}/assets/img/get_started/architecture/developer-portal-overview.png" alt="developer portal of wso2 api manager">
+<img src="{{base_path}}/assets/img/get_started/architecture/developer-portal-overview.png" alt="developer portal of choreo api manager">
 
 See [Publish an API to Developer Portal]({{base_path}}/api-developer-portal/publish-an-api-to-dev-portal/) to learn how to publish APIs to the Developer Portal.
 

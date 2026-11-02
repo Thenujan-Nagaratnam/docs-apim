@@ -113,8 +113,8 @@ You can add rate limiting limits with different parameters to the conditions by 
     <b>Claim value </b> : Value to be checked in the corresponding claim. (allows regex patterns as well)
 
     <b> Invert condition </b> : Whether to take the throttle decision based on the equality of the values.
-    Example: If the claim name is "iss" value is "wso2" and "invert condition" is off - Requests having "wso2" as "iss" claim will be throttled.
-    If the claim name is "iss" value is "wso2" and "invert condition" is on - Requests not having "wso2" as "iss" claim will be throttled.
+    Example: If the claim name is "iss" value is "choreo" and "invert condition" is off - Requests having "choreo" as "iss" claim will be throttled.
+    If the claim name is "iss" value is "choreo" and "invert condition" is on - Requests not having "choreo" as "iss" claim will be throttled.
     </div>
 
     !!! note

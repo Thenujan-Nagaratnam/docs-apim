@@ -8,8 +8,8 @@ Follow the instructions below to configure Choreo Identity Server (Choreo IS) as
 - [Step 1 - Download and install Choreo IS](#step-1-download-and-install-choreo-is)
 - [Step 2 - Optionally, configure port offset for Choreo IS](#step-2-optionally-configure-port-offset-for-choreo-is)
 - [Step 3 - Install and configure the databases](#step-3-install-and-configure-the-databases)
-- [Step 4 - Configure Choreo IS with Choreo API-M](#step-4-configure-choreo-is-with-wso2-api-m)
-- [Step 5 - Configure Choreo API-M with the Choreo IS](#step-5-configure-choreo-api-m-with-the-wso2-is)
+- [Step 4 - Configure Choreo IS with Choreo API-M](#step-4-configure-choreo-is-with-choreo-api-m)
+- [Step 5 - Configure Choreo API-M with the Choreo IS](#step-5-configure-choreo-api-m-with-the-choreo-is)
 - [Step 6 - Optionally, configure High Availability (HA) for the Identity Server](#step-6-optionally-configure-high-availability-ha-for-the-identity-server)
 - [Step 7 - Start the Identity Server(s)](#step-7-start-the-identity-servers)
 
