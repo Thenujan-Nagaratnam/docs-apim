@@ -4154,7 +4154,7 @@ versions = ["1.0.0", "1.1.0"]
                             <code>[apim.platform_gateway]</code>
                             
                             <p>
-                                Configuration for Platform Gateway, a lightweight gateway distribution used for hybrid API Platform deployments.
+                                Configuration for Platform Gateway, a lightweight gateway distribution used for hybrid API Management deployments.
                             </p>
                         </div>
                         <div class="params-wrap">

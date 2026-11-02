@@ -4,7 +4,7 @@ This guide walks you through setting up a Platform Gateway in your environment. 
 
 ## Overview
 
-The Platform Gateway is a lightweight gateway distribution intended for hybrid API Platform deployments where the gateway runtime stays in your own infrastructure, while API design, deployment, and visibility are handled centrally through the Control Plane.
+The Platform Gateway is a lightweight gateway distribution intended for hybrid API Management deployments where the gateway runtime stays in your own infrastructure, while API design, deployment, and visibility are handled centrally through the Control Plane.
 You can also deploy gateway policies to APIs running on Platform Gateway through Policy Hub.
 
 Platform Gateway uses a subscription-less model: there is no Application or Subscribe step. Access to an API deployed on Platform Gateway is governed entirely by the security policies (API Key, JWT/OAuth, Basic Auth, and so on) you attach to it through Policy Hub.
@@ -126,7 +126,7 @@ For detailed API creation steps, see [Create a REST API]({{base_path}}/api-desig
 https://raw.githubusercontent.com/wso2/bijira-samples/refs/heads/main/reading-list-api/openapi.yaml
 ```
 
-5. Select the gateway type as **API Platform Gateway**.
+5. Select the gateway type as **API Management Gateway**.
    
     ![Select Gateway Type](../../assets/img/api-gateway/platform-gateway/select-gateway-type.png)
 
