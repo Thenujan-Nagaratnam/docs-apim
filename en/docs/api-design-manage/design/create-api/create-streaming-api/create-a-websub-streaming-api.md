@@ -135,7 +135,7 @@ Now, you have successfully created and configured a Streaming API. Next, let's [
 
 ## End-to-end tutorial
 
-Learn more by trying out an end-to-end tutorial on <a href="{{base_path}}/tutorials/streaming-api/create-and-publish-websub-api">Creating and Publishing a WebSub API</a>, which uses the default Streaming Provider that works with Choreo API Manager, namely the WSO2 Streaming Integrator.
+Learn more by trying out an end-to-end tutorial on <a href="{{base_path}}/tutorials/streaming-api/create-and-publish-websub-api">Creating and Publishing a WebSub API</a>, which uses the default Streaming Provider that works with Choreo API Manager, namely the Choreo Streaming Integrator.
 
 ## See Also
 

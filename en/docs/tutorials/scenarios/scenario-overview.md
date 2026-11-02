@@ -16,7 +16,7 @@ Docker and Docker compose need to be installed. Please refer [https://docs.docke
 - Technologies used : 
     - Choreo API Manager 4.1.0 or higher
     - Choreo Micro Integrator
-    - WSO2 Streaming Integrator
+    - Choreo Streaming Integrator
     - Sample backends and clients written in Spring boot and hosted in Tomcat
     - MySQL
 
